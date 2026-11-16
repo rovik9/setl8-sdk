@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "inspection_date": "2026-11-02",
+  "lev": {
+    "head": "b4bfab346bc4569aa9cec548d69f39f2b292091e",
+    "historical_abi_revision": "2c70883ac805f02844530cab5989a98f769ef73e",
+    "git_diff_paths_checked_unchanged": ["programs/setl8-lev-trading", "crates/evaluator/src/codec.rs", "crates/journal-types"],
+    "tracked_worktree_changes_at_inspection": false
+  },
+  "vault": {"head": "4ca958c7b958a3de2e07cc9060cf3a4a93060396", "tracked_worktree_changes_at_inspection": false},
+  "shared": {"head": "3b0580c47979387e03f11c280d93a5870c66cd3e", "tracked_worktree_changes_at_inspection": false},
+  "handoff_sha256": "d6272ac2e7f84fcdb904490bf1c9935de117313f0771a56ceee86365363651fd",
+  "origin_receipt_result_sha256": "a0a2dac9a04b1c430b5bbfd993b062de2f7107abbdafcb0e6b17cea905fa7566",
+  "runtime_imported": false,
+  "contract_builds_or_modifications": false,
+  "note": "Historical manifests retain exact immutable snapshots. Current heads are inspection evidence, not an automatic repin or independently verified deployed image attestation."
+}

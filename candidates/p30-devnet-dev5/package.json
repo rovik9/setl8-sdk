@@ -1,0 +1,20 @@
+{
+  "name": "setl8-sdk-workspace",
+  "version": "0.1.0-dev.5",
+  "private": true,
+  "type": "module",
+  "workspaces": ["packages/typescript"],
+  "engines": { "node": "22.23.2", "npm": "10.9.8" },
+  "scripts": {
+    "build": "npm run build --workspace @setl8/sdk",
+    "test": "npm run build && node --test packages/typescript/test/*.test.mjs",
+    "check:fixtures": "python3 tools/evidence.py check && python3 tools/lifecycle_evidence.py check && python3 tools/lifecycle_vectors.py check && python3 tools/extended_evidence.py check && python3 tools/extended_vectors.py check && python3 tools/journal_evidence.py check && python3 tools/journal_vectors.py check && python3 tools/journal_instructions.py check && python3 tools/full_bindings.py check && python3 tools/full_vectors.py check && python3 tools/full_vault_vectors.py check",
+    "test:parity": "npm run build && python3 tools/parity.py && python3 tools/lifecycle_parity.py && python3 tools/extended_parity.py && python3 tools/journal_parity.py && python3 tools/full_parity.py && node tools/transaction-parity.mjs",
+    "test:browser": "node tools/browser-smoke.mjs",
+    "test:p30:parity": "python3 tools/p30_evidence.py check && python3 tools/p30_vectors.py check && node tools/p30-parity.mjs",
+    "check:p30": "npm run build && cargo test --locked -p setl8-sdk --test p30_devnet && node --test packages/typescript/test/p30.test.mjs && npm run test:p30:parity",
+    "check": "npm run check:fixtures && cargo test --locked && npm test && npm run test:parity && npm run test:p30:parity && npm run test:browser && cargo fmt -p setl8-sdk -- --check && cargo clippy --locked -p setl8-sdk --all-targets -- -D warnings"
+  },
+  "devDependencies": { "typescript": "5.7.3", "esbuild": "0.25.12" }
+}
+

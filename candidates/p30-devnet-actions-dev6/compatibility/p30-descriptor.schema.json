@@ -1,0 +1,190 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Reviewed P30 devnet descriptor, schema 1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "profileId",
+    "wireInterfaceId",
+    "cluster",
+    "genesisHash",
+    "levProgramId",
+    "levImageSha256",
+    "levImageSize",
+    "vaultProgramId",
+    "vaultImageSha256",
+    "vaultImageSize",
+    "vaultAdminA",
+    "vaultAdminB",
+    "levAdminA",
+    "levAdminB",
+    "upgradeAuthority",
+    "feeWallet",
+    "vaultSl8Wallet",
+    "usdcMint",
+    "usdtMint",
+    "config",
+    "ruleset",
+    "registry",
+    "vaultState",
+    "usdcPool",
+    "usdtPool",
+    "historicalLevAbiRevision",
+    "vaultSourceRevision",
+    "sharedSourceRevision",
+    "ownerRevisionObserved",
+    "ownerDeploymentJsonSha256",
+    "ownerDeploymentMdSha256",
+    "ownerDemoMdSha256",
+    "observedSlot",
+    "observedAtUtc",
+    "attestation"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "1"
+    },
+    "profileId": {
+      "type": "string",
+      "const": "p30-devnet-2026-10-31-v1"
+    },
+    "wireInterfaceId": {
+      "type": "string",
+      "const": "setl8-sdk-dev-v1"
+    },
+    "cluster": {
+      "type": "string",
+      "const": "devnet"
+    },
+    "genesisHash": {
+      "type": "string",
+      "const": "EtWTRABZaYq6iMfeYKouRu166VU2xqa1wcaWoxPkrZBG"
+    },
+    "levProgramId": {
+      "type": "string",
+      "const": "HmkvQfgCMnihGzdZE1FTKVacZN76JS9bfEu2QBJBAdvY"
+    },
+    "levImageSha256": {
+      "type": "string",
+      "const": "03b0333240a531af718f297d803d512efaf2cb5cd1edf21712e0734e179343ee"
+    },
+    "levImageSize": {
+      "type": "string",
+      "const": "862704"
+    },
+    "vaultProgramId": {
+      "type": "string",
+      "const": "qmeDsSeK7eFSU8aNoqLFJxZstoMA3EgMrcsuMFjsF2Z"
+    },
+    "vaultImageSha256": {
+      "type": "string",
+      "const": "ef6bbe719c466006795c43eb1cf708a9e1fec42c92b4e29e7c66a9bf61a0f15c"
+    },
+    "vaultImageSize": {
+      "type": "string",
+      "const": "535712"
+    },
+    "vaultAdminA": {
+      "type": "string",
+      "const": "HiB78C1x7TMsHzkAzvxwaVGvkFCPFdxy4WzcV2NmE9i2"
+    },
+    "vaultAdminB": {
+      "type": "string",
+      "const": "2hdsCzasnWDo96STaZYNWaFUoHWt5qLQGrMTwGqU5HtH"
+    },
+    "levAdminA": {
+      "type": "string",
+      "const": "AbJ7iwVVrZHjkVgHmuKgUVdYW3qVRjLZNKnKECYR6Shf"
+    },
+    "levAdminB": {
+      "type": "string",
+      "const": "BFbW5FYZTkUcJdxcxCDW4XM9rz4kgb4VatYEKR1bfitJ"
+    },
+    "upgradeAuthority": {
+      "type": "string",
+      "const": "GxDJcsyKDk7iS3eAhDGigsTWmuBvzY5z8WkNhVPP2a9p"
+    },
+    "feeWallet": {
+      "type": "string",
+      "const": "98j1TXdxt77vsDVcLmABWyMP2bWXVoYqRg85nGVGvcth"
+    },
+    "vaultSl8Wallet": {
+      "type": "string",
+      "const": "HiB78C1x7TMsHzkAzvxwaVGvkFCPFdxy4WzcV2NmE9i2"
+    },
+    "usdcMint": {
+      "type": "string",
+      "const": "2kBKxj3TYz2UbQfVcJ5xBbWscC5hrALq7MLzJi3c1fTx"
+    },
+    "usdtMint": {
+      "type": "string",
+      "const": "9qfVj2AgFpWVM4jowh2nNkQHcjKECPhJnWbkW9y71BVo"
+    },
+    "config": {
+      "type": "string",
+      "const": "BySmg4NH3BJfBgZcPFSGJP3acRmqySGE2LvNk8GUF8xn"
+    },
+    "ruleset": {
+      "type": "string",
+      "const": "NFByy5LbVEvHCuEcuC1WVpZ5ModpNQb4nEXYdNhBTmj"
+    },
+    "registry": {
+      "type": "string",
+      "const": "FUVukP8gz8kpxXXt3UbE4C3UCAcp31gRMqEacQvUP9pv"
+    },
+    "vaultState": {
+      "type": "string",
+      "const": "G7qpP8L2kXGP7VYuvhioEQLEuWxUngxDmxqxEqnpUCbT"
+    },
+    "usdcPool": {
+      "type": "string",
+      "const": "UjqJZRCALei1whzfLJbX3J5p22hRyYrVF7v3xNPiKPi"
+    },
+    "usdtPool": {
+      "type": "string",
+      "const": "HEhuquTgApHjVcAxtJ1HoURfru9WU8T9fUqhVGTRsuvF"
+    },
+    "historicalLevAbiRevision": {
+      "type": "string",
+      "const": "2c70883ac805f02844530cab5989a98f769ef73e"
+    },
+    "vaultSourceRevision": {
+      "type": "string",
+      "const": "4ca958c7b958a3de2e07cc9060cf3a4a93060396"
+    },
+    "sharedSourceRevision": {
+      "type": "string",
+      "const": "3b0580c47979387e03f11c280d93a5870c66cd3e"
+    },
+    "ownerRevisionObserved": {
+      "type": "string",
+      "const": "dd0303c7aa6abd0a085cd3380ee9db2bba32c59b"
+    },
+    "ownerDeploymentJsonSha256": {
+      "type": "string",
+      "const": "ccce15b4f0d25b5e6a93c43813f0d553cae4c02ea6cd702de54c3ea5aa4ecf54"
+    },
+    "ownerDeploymentMdSha256": {
+      "type": "string",
+      "const": "672918a353e41fb76d7728d3893dde49dd1b5a63a152818237f6966d554dce3c"
+    },
+    "ownerDemoMdSha256": {
+      "type": "string",
+      "const": "dc841ff6fe6fd56ae11532dd950a48c72bc4fc035e74a63ef0a0c9eb5655fdc0"
+    },
+    "observedSlot": {
+      "type": "string",
+      "const": "517136109"
+    },
+    "observedAtUtc": {
+      "type": "string",
+      "const": "2026-10-31T12:34:38Z"
+    },
+    "attestation": {
+      "type": "string",
+      "const": "historical-rpc-observation-only"
+    }
+  }
+}

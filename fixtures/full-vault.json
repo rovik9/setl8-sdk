@@ -1,0 +1,3341 @@
+{
+  "accounts": [
+    {
+      "address": "Kmgoqhp18pYWq8RMttiyivJznQAtVsmRW97pUuwnX1j",
+      "bump": 255,
+      "data": "6fc82f18ea984b8567892d8d16a1cc4d15bbe759fb0bb3a82f6c87ff4c3a31d8762017df70f633ef01000000ffffffffffffffff6f98d61a589e299d1855000000000000000000acadb0cdb65a84980000000000d373ef6a2daf0aef0000000000000080ffffffffffffffffffb92886537edf399001f460abb6253f215c10fdf6770a7f682c654185110830af694148036d87a48cc2627d7167776dc3356c2760ae4915a12dfc8187ac2ae68fd3290e93f56c5f4b0d078951bc14af3835d97714dd29557a2b87a39eae088da466f5d9d80f4f98f2e99f06b98584b34654ca353d6c1024a1f986da718dc70591b3ba2c566d21097c2f6af8a39e1830c3fb09cd7e3b386d317985cf53fd4835a48f9f12e95bf9a43b1d191cea87beee3c24f0d4503f3fb19489c5bbf094244f072bf8091070b7e7877c3b554487cfcd5b02103738f9fa2633f1a78698a215dca610ab1806c95e0913b390070c2a68e08fc67d2b53b1f7796b853af90f961a72e7d266617ec9c5b73bc1e8260ead64ffc7b519a556b57f3dce6667181c0a662e1182fa7ebb5d8c78820b840cb2336612f349f2fdade6dc956e5f5dfc93ecd923912acc314f7c151c03ed4df80ef194f17093c409ec4d02d8b3ca830e13c1d4a6b1dbdb482a563b8408c7dae10c6a5275f935d9eb3b9d33dfd29aa7cfb7dee4142d4681aca110d1b532b0afd3f9d399a4e8e9b1eeff666a79b9db20d89a5b885b1825194215c6a654f78cace10f2235c0f9cfcf6e8c529ae37119cc41a389c8e7cc0a936810c80b9493cf10cdf0d17456ba3b60e5bff656576933e5381ff7fb0ebe573e81abddf08c9343a26fe3a445b17fabd0b68d17274e7b7dfb9ce262a66b8d",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": false,
+          "bump": "255",
+          "challengeSizes": [
+            {
+              "cost": "11324756839244404847",
+              "size": "18446744073709551615"
+            }
+          ],
+          "feeSplitBps": "21784",
+          "maxPayoutCount": "0",
+          "pauseReason": "0",
+          "pausedSince": "-1221971739275201581",
+          "productProgramId": "7yAKCPSABeHUpcySMMNCxwx4FK1yUDiHh2NVjKErRYKG",
+          "resetPriceBps": [],
+          "totalPausedSecs": "-9223372036854775808",
+          "totalRequestedAmount": "18446744073709551615",
+          "totalRequestsEmitted": "10990008731872308652"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "default"
+    },
+    {
+      "address": "HYLkEFZraY9zMnCzVCNhgU6McGQZroNVTgcdjGxmFiGg",
+      "bump": 254,
+      "data": "6fc82f18ea984b851401d6366f2af078f29b89b83341b93ddd2b06c3aa459b2dd66bf6468fa485032000000098b83ab30ca03ed300000000000000000000000000000000ffffffffffffffffffffffffffffffffe6c00cf78d2ed5257d353cba2cacb59200000000000000000000000000000000ffffffffffffffffffffffffffffffff4e2bdc1fc5622370dfe5275a87dacc9e00000000000000000000000000000000ffffffffffffffffffffffffffffffff0f45c4656ae2249b3114621e8ee7507d00000000000000000000000000000000ffffffffffffffffffffffffffffffff82f69901b6fc32dd910007cc9ce5ad7000000000000000000000000000000000ffffffffffffffffffffffffffffffffb6b458ac3bbcca2394cf78a62ef432ee00000000000000000000000000000000ffffffffffffffffffffffffffffffff52a0b55d57ad82ad20e6ad33549851c500000000000000000000000000000000fffffffffffffffffffffffffffffffff3715bf625bb14b56e63acca7cc6ba6900000000000000000000000000000000ffffffffffffffffffffffffffffffffc44c6df1e6de159229757378ca62162300000000000000000000000000000000ffffffffffffffffffffffffffffffffb80e0967a05aa9a3cec620dda5dcbb2800000000000000000000000000000000ffffffffffffffffffffffffffffffffadba26442bbb217c0e3ead027125d71b00000000000000000000000000000000ffffffffffffffff0000ffffffffffffffff01000000000000000001000000ffff010000000000000080ffffffffffffff7f4abaa82892ccfc20fe00d54f63004ae15f70fbddd0d15f",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": true,
+          "bump": "254",
+          "challengeSizes": [
+            {
+              "cost": "0",
+              "size": "15221779766965876888"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "2726136336712777958",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "10571545008425153917"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "8080410755215403854",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "11442761028109592031"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "11179309121642185999",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "9029971850458960945"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "15939079889858721410",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "8119398164819542161"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "2579080701103617206",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "17164049611060989844"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "12502746106279862354",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "14218312985997076000"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "13048259792120541683",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "7618619958929154926"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "10526564787522718916",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "2528316862558860585"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "11793056744216268472",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "2935182187099637454"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "8944636129435892397",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "2006113326323285518"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            }
+          ],
+          "feeSplitBps": "0",
+          "maxPayoutCount": "18446744073709551615",
+          "pauseReason": "1",
+          "pausedSince": "-9223372036854775808",
+          "productProgramId": "2M6n9YctR9kBohoVsGAQRiF7Arr7ueUuKYgz8f9sehGN",
+          "resetPriceBps": [
+            "65535"
+          ],
+          "totalPausedSecs": "9223372036854775807",
+          "totalRequestedAmount": "2376999631464217162",
+          "totalRequestsEmitted": "0"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "localnet"
+    },
+    {
+      "address": "28CEyEc2rq8uCj5cDvqaG3fSJnKCCjbH1ipSjczRd4MV",
+      "bump": 249,
+      "data": "6fc82f18ea984b85c6f29ac836b4451b59a66a18fc3bc3e6a024023714ef3a87bb2461be99fca9d100000000ffff21d6e3175a947bb800ffffffffffffffff08000000579a0000ffff8a290000ffffa8bf000002ffffffffffffff7f23f09f4fd37273450000000000000000f99de80a13832c70543d29fd5e2859f4e98627465ed163b03710c135a262e8ebf92d35df1492617432e0c34f72be3bfdd562cec6543a627663191e298daf34ebd041d9700336ce23598f7f3406d4d02ba9f91a5c72c7ffeb1b1f18d72a4c3d304a5b74703bd7226cf5c9d613e3a9704b105434897d6ae8460608202e48659c32a595343b693ab069948576f27ba5c60e2003e6adb83c3bc655f9bf4530c73bda1b4991e06eba4c2ca60607bfe08863e906c4406d77dc39b6ec13b4c450a409e907c575c4e79d585aec3dff6810959f8f8cf0a4b82aaf6ce274ba81d1fd4b257908412a57cb6dce0fe6409459750f7ebbf4ee9dceb49f441c687711a9aa19a40fee768d23c04130b38b24a0b9960043575ba9d3f9a3528575b6bcda892680072414ef87f3d40b06312c562dab86e8ad9cabd2155435cca37b4e57e464dd033d96178eaa06f19b61a1d5863005e89e6cf530a5456f8af55ae2002a144a001eead320aea6fa103f41a1b95833a639c9c3e8651bcee903f27cc6b4e44360a737bb96927600faf3ad03769507d6cde3c0be9d6614c1ea2a0b7e609d8cb04512a1bd133f0fb4d1313da0d44d3c19622d89a6946a32280137d9821286f6aafb7f6e3662a7533d7f354787209ed66bdc866d2371aee62304033559b8678529c1b40610993fff7f8132455afa11357778cbef3bb1f33f4b3de7778e78c4c041d1cf109624a9",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": false,
+          "bump": "249",
+          "challengeSizes": [],
+          "feeSplitBps": "65535",
+          "maxPayoutCount": "13293381839782925857",
+          "pauseReason": "2",
+          "pausedSince": "9223372036854775807",
+          "productProgramId": "EPcHXSRSoMyiuDoBCX6wh5eNdzxJ36hEKr7YNYqjkf9J",
+          "resetPriceBps": [
+            "39511",
+            "0",
+            "65535",
+            "10634",
+            "0",
+            "65535",
+            "49064",
+            "0"
+          ],
+          "totalPausedSecs": "5004469862838300707",
+          "totalRequestedAmount": "0",
+          "totalRequestsEmitted": "18446744073709551615"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "default"
+    },
+    {
+      "address": "EiyHEJk72QEN91ct8C1yJ4aTZtZ3hxKMMpjQpkprk4xV",
+      "bump": 254,
+      "data": "6fc82f18ea984b85d700c1624d23e15a431bca511168183b89eef84acf6d4d2e717637cde32d698601000000ffffffffffffffff4c13b00173fba0fe104900000000000000000162bdfd293fb2386e00000000008324ab6d92c6a8610000000000000080fffffffffffffffffeea3d975f313c12e61b82c1c4a3726c2975b2378bcfde9784eeeb68af8c82e85b62e7141cc73f7d219e3d76cbd2d2de0d9c0b7e50911a4291ec79b0ac7fc477017d4df3091ca9404d6b0f8daaefb3f07449c781a734b9806ed357d208e7ab4cc58fde320d854b51ef04053fd526ff0174dac44e1fd02410b5fca8fdb83a91241b41c559aa8b1b36dc1c7ccf4181bae0497baf9a907a40e4c81d1369101a82213a76c8eae87e4a91e79f8cc1056300336114fe974b40bc8ab6fef743458c200b8c4314ef602c5fc232ebadac0f3b57bdfb2dfca253b503fb1e07711852c3d82f5b9fb2f657edbd8ffd22c76780d97c0c94ec4989d063c6cc2a1ea5fec95b8e255eab09c316a73e113abce348a1b5f5a94accf04ccd8ef6f86e151b6bf45fdcd78b868f1b06dd2887edf37a25fc2444664558e7d65d9cebd950aed230f0eb586e4bd3748853c301d171410480bcbc8ac2846bf23ebfd51ee05d9c8d291a55e2f0f5ebbc2e2b0e101af8d876b22f647370bd66e5adda348d833f0066463bfad5c9569a3ef9a074b27022dba9f5a55f212330897bbcb1bdd844b199d7e64e1089d92b5e3606becdbe679c63261b91d8f89c7b9f40074c8cec371a8db677e04477d21ac4a34feb49a4eb456a4ad1ade5982b86c7cfd910c239271c3bf6ce2bb1d30bf4cb73f5146c1662d67a2342c81a3ebb89e2c391537ee35a66a8e6ff66bac434ac",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": true,
+          "bump": "254",
+          "challengeSizes": [
+            {
+              "cost": "18347941353275528012",
+              "size": "18446744073709551615"
+            }
+          ],
+          "feeSplitBps": "18704",
+          "maxPayoutCount": "0",
+          "pauseReason": "0",
+          "pausedSince": "7037092749973857411",
+          "productProgramId": "FUHKjvRHbWFm3L4cJx9qz2NuEEE3fUVVzmrK6WvAfDx1",
+          "resetPriceBps": [],
+          "totalPausedSecs": "-9223372036854775808",
+          "totalRequestedAmount": "18446744073709551615",
+          "totalRequestsEmitted": "7942293927225048418"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "localnet"
+    },
+    {
+      "address": "426Uf2ssjAGDHBGA2EDGrtNbvPzcBw9EVCtsiCFMpyYw",
+      "bump": 255,
+      "data": "6fc82f18ea984b85ffc25c33d8a910ff7bed12e4119768ec35db28405ee6be64e5f4e040772328ee20000000304ff56f68417e6500000000000000000000000000000000ffffffffffffffffffffffffffffffff8b4decb32a8c4c5073b249b0a315f05300000000000000000000000000000000ffffffffffffffffffffffffffffffff6f45791a3e29939e2c530aee015d2b2700000000000000000000000000000000ffffffffffffffffffffffffffffffff98d3b6b9dc4ee2956d33cae603787e9e00000000000000000000000000000000ffffffffffffffffffffffffffffffff8bc0c7ae1f7f3f3e2699f43e3a50b57100000000000000000000000000000000ffffffffffffffffffffffffffffffff510c1957ec46a6d211d9affd47fdcbba00000000000000000000000000000000ffffffffffffffffffffffffffffffff277ceeb92ec2de5cb21070be8467ce0c00000000000000000000000000000000ffffffffffffffffffffffffffffffff37c22f7633e264b5a3c5df537bdd48be00000000000000000000000000000000ffffffffffffffffffffffffffffffff16865615dd3412e183602c44dbe717e400000000000000000000000000000000ffffffffffffffffffffffffffffffffdee108984c4966b011f8bdbf7aec56f400000000000000000000000000000000ffffffffffffffffffffffffffffffff05794d0fd94caa538209988f573c9bdf00000000000000000000000000000000ffffffffffffffff0000ffffffffffffffff00000000000000000001000000ffff010000000000000080ffffffffffffff7f5cb2cefb0b73946dff255614bd24659dff03412e7106e9",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": false,
+          "bump": "255",
+          "challengeSizes": [
+            {
+              "cost": "0",
+              "size": "7313354761707015984"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "5786153736299367819",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "6048358092340048499"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "11426522026277946735",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "2822451854347752236"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "10800281566303409048",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "11420697663210402669"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "4485443527937343627",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "8193543308165028134"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "15178897574986320977",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "13460130396967524625"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "6691999602262834215",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "922788793485889714"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "13070820729190072887",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "13711452587287365027"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "16218083332264986134",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "16435860294039527555"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "12710927591616864734",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "17606519805198596113"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "6028715546337179909",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "16112538438617008514"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            }
+          ],
+          "feeSplitBps": "0",
+          "maxPayoutCount": "18446744073709551615",
+          "pauseReason": "1",
+          "pausedSince": "-9223372036854775808",
+          "productProgramId": "JDNrejiNCYd4V8rNbCGQ8dwbZmmy5bx7MGhHCEfChmnV",
+          "resetPriceBps": [
+            "65535"
+          ],
+          "totalPausedSecs": "9223372036854775807",
+          "totalRequestedAmount": "7896062541993783900",
+          "totalRequestsEmitted": "0"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "default"
+    },
+    {
+      "address": "CGVAW4VJKaYWuBmRYipjRe5SSuTbUW6YY86n2PZ7MGky",
+      "bump": 255,
+      "data": "6fc82f18ea984b85e818969e66d5b70c64a5359e07311fecf4b535262bffa5c013d2ad224846841e00000000ffff8c2a420dd0d9721f01ffffffffffffffff0800000084780000ffff83000000ffffd583000002ffffffffffffff7f1552c974cd59d8b90000000000000000ff04af98dc20465253794ae076615c8482f9d10fabf2d557bd5161a26a676ce3ff661a926dfd2bae9b2149f90030dc2b9fb4437362bd90111cbd1e5aa7805229dc943394ba85993c863f7e0bf862507550be99615401ec7480da5cab0b972c59b90a391a130abd7e857b96f03d10b3bfeeac6390734451d72173569c25e8374e3035e4728990288427e932f8aad8134b20c34ece608ead3d4dc365b3968efa7c1d2ead5a69524aa586ebc7a951d94d2b61564fce556e3b42e606987a5fc8a940bb4d05a3599a12da0a9f303182382ef4d84bd0baab700d4e7a777fe4205a9ed4745102b2ff4ee08f787bc43cd278c7acfb7c712add0ff5d71cf4039f24febca7746cbba2d4e1245b5ff043e5df85b8096d424e42718a225bb9b77440b24121e8ae5e0b1630b3891e8fa79977798b4023c4c9d9764248a13eb49944e084fe51dd7e5686a766514c989782844d28c5d7770778dcf1d2298c55bec7a42e2a675763048a9369191e8344bb3f800763f8669be70a287c61ed35015b1b16bd6c4b448daf05e242af512dd896e7511a4e22755b9572c6f11b70371df0b2b734c16087537daa8b553d62c0a531408c088d871f56128095eaed55f0565eb054142cdc86929903a388662052bf71856758e1d4e364a136ca5f66f3bf80629ab55010453621978413a1f49313ed6a91b807d22ed9fb9a1621f7bb5a055d4614c9708f1cf63868",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": true,
+          "bump": "255",
+          "challengeSizes": [],
+          "feeSplitBps": "65535",
+          "maxPayoutCount": "2266113050119645836",
+          "pauseReason": "2",
+          "pausedSince": "9223372036854775807",
+          "productProgramId": "Gd1LFfeWBzLqoE1hsviWFbpvb568NCzqJVjVDd6Pu7Ch",
+          "resetPriceBps": [
+            "30852",
+            "0",
+            "65535",
+            "131",
+            "0",
+            "65535",
+            "33749",
+            "0"
+          ],
+          "totalPausedSecs": "-5055191842760863211",
+          "totalRequestedAmount": "0",
+          "totalRequestsEmitted": "18446744073709551615"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "localnet"
+    },
+    {
+      "address": "CUhbvfLaCwNCScWrZyBCQkLSH2wTWSrARUcPGvYSSCg8",
+      "bump": 254,
+      "data": "6fc82f18ea984b850a024af996814b09792cfea5689d0f3897d87951c2ee2ef52fd80ee326d5bfd501000000ffffffffffffffff97b5e716c1b9f48136ce0000000000000000004d37cb3a267b520b0000000000a4d75e9b64b4239f0000000000000080fffffffffffffffffe828b49646f84410d9d013d94ece6a85840a91a80baf4f644b63aa2d4d5edaa4796356285be5c6d14a10ce6f0cb9bec26dd811c51cee6c2e48cf9ddddf4a8520bc99894f9970d6f9acf8a1dd9abd554beee67fa7056db88e52f707a31b4171b1159ec1d3779088fbe927d47053a25de047a776d3bc84217e5a46a2233d313f5b95e463063722e341248f47ea780a3ff02b11fb309f7e58d90042563e2932fd2e3f0eeb2b1f5fa30cd3dd4d7ba4541cd5b6488e2b14e2dd9d90d38deb344c45acf01de4012a228955b3336e9481f248ce40180a41b49bd503bb67059cbd751d60c885b4957873d46db24202befba6206f9a37b57bcff2155effc32117465868bb3941c94c466d26c7d9e8ab8b86254533137f7568db6b26862487dd62a2e1f449a01ddb0f11264c6d394c442fb6105d677a667a2f36a729ab0c2b952ebd68d85009e0ee66c2df14274ed9c2cb3b86d8824033a9c09a607fa3f30ca750b1fa197fd94b786aaca44b4b4fe99f96f745cd57465405f28b91c2f92dbf8eb76ef70821dd7c2f64f6a9617fa3fe0035df0d389f323357a922e68835b575f5175280addb9ec80ea3a14090427fb45452690d28e768a6b868f1e0fdbb1b3919ebbf3e93c2e43c3625f53bcdbc4b8a8b20f29af1a140c7cceb0030047ab3de48613981aff074f70092fa477a9325c5d7e09fccc935c8a8fcb341e52616e8d48d046fe3d5f89",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": false,
+          "bump": "254",
+          "challengeSizes": [
+            {
+              "cost": "9364313764174214551",
+              "size": "18446744073709551615"
+            }
+          ],
+          "feeSplitBps": "52790",
+          "maxPayoutCount": "0",
+          "pauseReason": "0",
+          "pausedSince": "-6979536653297723484",
+          "productProgramId": "g575Za5fr87o8eVwWtYBCeyqig3CbXL9WSmWgeCq4Da",
+          "resetPriceBps": [],
+          "totalPausedSecs": "-9223372036854775808",
+          "totalRequestedAmount": "18446744073709551615",
+          "totalRequestsEmitted": "815849886632851277"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "default"
+    },
+    {
+      "address": "AZxgAc35UpVFnsbYy3YADh6s61tZzZrdHq8xvBZvYKtN",
+      "bump": 255,
+      "data": "6fc82f18ea984b85c91a1357d08a0595dbb11138a3cbf8c959e4f2df66e6c8b3ad0b4e78f6cacca32000000013151b02a2d1537400000000000000000000000000000000ffffffffffffffffffffffffffffffffaa51a008007db6f60eea441c8f0e2a0300000000000000000000000000000000ffffffffffffffffffffffffffffffff9a195923c15c735b9233e053e804539800000000000000000000000000000000ffffffffffffffffffffffffffffffffbfd452283ce79e60b91c0e320389bfc900000000000000000000000000000000ffffffffffffffffffffffffffffffffc433dc4fbe8016adce882b77c167f69a00000000000000000000000000000000ffffffffffffffffffffffffffffffff3290189791ec803188ed840069adf1cf00000000000000000000000000000000ffffffffffffffffffffffffffffffff8424453c1b87c7e0f7f365dd710c864200000000000000000000000000000000ffffffffffffffffffffffffffffffff65789876ad5419aed11572fa9b03218e00000000000000000000000000000000ffffffffffffffffffffffffffffffff0290323dc28fce8a237fef8b7e0a07ee00000000000000000000000000000000ffffffffffffffffffffffffffffffff34781c6e7e337a4ffcdc29459abba64c00000000000000000000000000000000fffffffffffffffffffffffffffffffffa38e401a10e9f85bba1c30999d441c000000000000000000000000000000000ffffffffffffffff0000ffffffffffffffff01000000000000000001000000ffff010000000000000080ffffffffffffff7fb4b7aabbfd5d5acdff4f14abf34fa5187f685f384c5b9b",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": true,
+          "bump": "255",
+          "challengeSizes": [
+            {
+              "cost": "0",
+              "size": "8382273825216861459"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "17777534018189808042",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "228010738953021966"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "6589712664364652954",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "10976122112718156690"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "6962256319521936575",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "14537488768992943289"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "12472297772921140164",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "11166226406737414350"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "3567111014926815282",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "14983948101730233736"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "16197063135906309252",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "4793532536567755767"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "12545151341013006437",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "10241470996073813457"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "10002089886849601538",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "17151689244493709091"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "5726946494261262388",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "5523308264276221180"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "9628430613025667322",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "13853587682527257019"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            }
+          ],
+          "feeSplitBps": "0",
+          "maxPayoutCount": "18446744073709551615",
+          "pauseReason": "1",
+          "pausedSince": "-9223372036854775808",
+          "productProgramId": "EY21VxCF2KAeDVwZ2Whv4ftHHoMRFMu6K6nDawZ1KDU6",
+          "resetPriceBps": [
+            "65535"
+          ],
+          "totalPausedSecs": "9223372036854775807",
+          "totalRequestedAmount": "14797242870035822516",
+          "totalRequestsEmitted": "0"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "localnet"
+    },
+    {
+      "address": "DaokvtkK582dXnPWK7U14N1oVSegey7dazonfNaJn28z",
+      "bump": 255,
+      "data": "6fc82f18ea984b858c593bb404c9199fb6a43a3eec83255dcc582c7813d1a0c05fbdd92c399f78a300000000ffffeb3905fbdb89fd5800ffffffffffffffff0800000070360000ffffa6f00000ffff75fc000002ffffffffffffff7fece8bc5658ca03020000000000000000ffe23b05bf6761ded6f2425f32bdae61da6e0562757588eca17c2935053fc5abf061118cb7e17c961c026782ac214d87547edb436efb249f2cac90aa89d47be5fa92a8dc45836b286f44d18aa896329c79c40caa05a1344bef963e0d31668a7264dfb7a8fa882674df82344a8c230779c7b94f19c13460df6b5e38a676c78133bd0d7413748b64d896d013ef913f9420a82e4ea4ec57a7763e8e075498a958d426d0d5c10112b76363c28ca3a56392641176e640b25a00fc4636b63476ed0a26d0562625274b170e61537865e6bf69225c4cc6b78f4c4e839a5daf10b0aaf4ec3e638dc6ecda73a776fa07c232ed0e7099137d14fd2f8892d04129ef21c5aaf931c12ae8f1e856d0f2b4921092ddd514a29350cfb4cc1a4493f051c2c7e7e344927ab392102982755da827577e5968438207011d6bbff3c39a1ed73c9a2b3fa74e9f7931a4617e7f5bddbf06c3d400d02693f95980dcea96958b3e9144ed37a66d96a4bc0c8fc6869ab8be49d866875a3cab44e6df3cc6c643a68865334970ccff2634ca2e5cc9a8b7d89e2ed73728634dddc9bfafba5638684b3736ba236008dc24353ad64f517d2ddcfa1bb1a991e2e767dc1d676fac4f19c4a284ca82cba893229d81d02ad64bb2be6b801acab4e80cb5d6c84036a2b8d0647354c3bcc9b206b30f7e32adaf98e661fb8c1e7aae9560ac01dafa15deb1663b61d7ed6d6bf325",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": false,
+          "bump": "255",
+          "challengeSizes": [],
+          "feeSplitBps": "65535",
+          "maxPayoutCount": "6412433022347721195",
+          "pauseReason": "2",
+          "pausedSince": "9223372036854775807",
+          "productProgramId": "ASrzmXYSTD4yPPPMi7aXFJfSQZU5QsYBeyxSjGJwYmyk",
+          "resetPriceBps": [
+            "13936",
+            "0",
+            "65535",
+            "61606",
+            "0",
+            "65535",
+            "64629",
+            "0"
+          ],
+          "totalPausedSecs": "145182093767141612",
+          "totalRequestedAmount": "0",
+          "totalRequestsEmitted": "18446744073709551615"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "default"
+    },
+    {
+      "address": "Ann3hED4CDFTJrAxFJYVXFjZYGpbuWBZEbb6S1J13kDh",
+      "bump": 254,
+      "data": "6fc82f18ea984b85cacdd9c4ac69d22062d1febcfb89a2de4c8738d2b0c0607e8fcb45f662f179ad01000000ffffffffffffffff2f22798bdb8b41f3030400000000000000000189d7e6a02642f68d0000000000b267a7128fcf1e230000000000000080fffffffffffffffffebbbd2eb346385cce87eab1a92419af2677c178a258cc33f561f96c26af8f5e6f8cadb3cff038377da52b01cbc78d19421acf369cf786e4cf6c70be81a6a83eac908718c914c72453204033d79c96ca398e9aafd00bdecc4696d76d536f4dbca01b9504e84ee6ebf2c7a79e23acf6f3d7bbb64e13d9283df2876daa8775761f9f8ebf359667297333eb551145cd57236f30844095d65732f75785955e6d85d9c91ad0be033e92d97d20055fdd8718ae7b51b1ebaac11d63cb5e9ab75a7402cc3cbc0b0903eb30ceeefc88a06db2115591973cbcb4eb2b217922a2af66a3d5c4485adb10108bdf0731cb1e48c96c5e22fd2f36edc84301dddd7244847ca5861f8be44e8091768f462b81bb2bd428dc94ca85c38f40a260fe6a040e480415683a35af340b6c955d333b82b72e1e5cb5a79064a5b22cba5a816aa3d4930ff5cb6bab2b5a8e2eea5015fbc93de4566472ad652ce664f5c2a44c2f3e8f2e8d2a02a0d79531f02c1b89857843628d8681178fe01958c994ea2a02a631c2a1a9cf383125705fb4cd80d86beef5ac443cda6920b77e894fbc7b0735a1b8f0c50b2f897a9704d640e6ef9f2d1ac93fa44f101a1c5e74e2177b96e59c4710cd895f3b5fbf0d97f51d96793b5caef7bd0431a6f4090961662364d625654a3b2248c4b4294edaa754c85f433eecec80e64cd953a4ed1d79b3be0c7b8345ca39a45f9f2690c512",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": true,
+          "bump": "254",
+          "challengeSizes": [
+            {
+              "cost": "17528444999756751407",
+              "size": "18446744073709551615"
+            }
+          ],
+          "feeSplitBps": "1027",
+          "maxPayoutCount": "0",
+          "pauseReason": "0",
+          "pausedSince": "2530688254029031346",
+          "productProgramId": "EefQoHuexa2CNsr24VdbqxXSBArbE3K5Kr3DPdQcHiSp",
+          "resetPriceBps": [],
+          "totalPausedSecs": "-9223372036854775808",
+          "totalRequestedAmount": "18446744073709551615",
+          "totalRequestsEmitted": "10229436337294333833"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "localnet"
+    },
+    {
+      "address": "EyUg5s9189deHfRQFsVGVei4C1VnrZx63nLBHEnidwNX",
+      "bump": 255,
+      "data": "6fc82f18ea984b85796e31278b33d280e2441245ed77516f5a85ec76af396e1564b298739ad5eeed2000000024de2c68515abe8900000000000000000000000000000000ffffffffffffffffffffffffffffffff4fb756386a73c6aff9b017b5a4930f0000000000000000000000000000000000ffffffffffffffffffffffffffffffffd83da6194e616194e37b6a0da28e43f600000000000000000000000000000000fffffffffffffffffffffffffffffffff4a8b53939a9cfb7a1127f40ea7cccda00000000000000000000000000000000ffffffffffffffffffffffffffffffff841dff6ec82e523f9d582a270d273bec00000000000000000000000000000000ffffffffffffffffffffffffffffffff91cd4f924e5629310e96361655b5ba9300000000000000000000000000000000ffffffffffffffffffffffffffffffffa3340317203c754c9671521faa1a3adf00000000000000000000000000000000ffffffffffffffffffffffffffffffff33f1ca4fb1ed2a122123dc8cf943ecb900000000000000000000000000000000ffffffffffffffffffffffffffffffff8c960c293e46a0be708d4157d0d995c400000000000000000000000000000000ffffffffffffffffffffffffffffffffa6317237700437f3d9babd83f4065d3500000000000000000000000000000000ffffffffffffffffffffffffffffffff4e9b5a4b00cdd73c4e4fe086157db32200000000000000000000000000000000ffffffffffffffff0000ffffffffffffffff00000000000000000001000000ffff010000000000000080ffffffffffffff7f158fd90cb86d7b67ffb7d07398c4517e264841425d1419",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": false,
+          "bump": "255",
+          "challengeSizes": [
+            {
+              "cost": "0",
+              "size": "9925469934457773604"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "12665937902075033423",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "4384460272808185"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "10691933978419936728",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "17745183783430814691"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "13244991092366354676",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "15766113741063525025"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "4562760810870283652",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "17022242154022066333"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "3542457477365747089",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "10645020046293112334"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "5509375827680375971",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "16085198337079406998"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "1309119987508244787",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "13397157730609537825"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "13736056096270620300",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "14165467691804102000"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "17525481354948653478",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "3845237304096307929"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "4384198163416390478",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "2500479749531389774"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            }
+          ],
+          "feeSplitBps": "0",
+          "maxPayoutCount": "18446744073709551615",
+          "pauseReason": "1",
+          "pausedSince": "-9223372036854775808",
+          "productProgramId": "9B1naSDM2V3iGyWdT2uW53kr8hafkinAGDg1qEDvP3U8",
+          "resetPriceBps": [
+            "65535"
+          ],
+          "totalPausedSecs": "9223372036854775807",
+          "totalRequestedAmount": "7456674245298982677",
+          "totalRequestsEmitted": "0"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "default"
+    },
+    {
+      "address": "HqpQjLGddYXfgu8WzUeU6DWZXC3GN5WNAqqKe1qa2Hof",
+      "bump": 254,
+      "data": "6fc82f18ea984b85b74f90a314839cdacfec285fa4bf26c9b2d274b8788b3523d007b426b0bd072c00000000ffffb28f8ed9503bac5a01ffffffffffffffff0800000088730000fffffd320000ffffd11f000002ffffffffffffff7f208a38c310db6b5a0000000000000000fe2e3f677f520f46f8b19efede19d5d7082ebc9e8cdc4ae7c7a819220202fc33653db759449a79ced93b73221fcd78133d5201cf622b339f1e2aa364e0d51fef3cb1d504fedc9c051f696e41978e564ea4b1294f36cc0073073c221d63bd2913be36f702eeb775f6318c3cc299c8ba989b03881b062bad304df2fb9114ade7c7f936fc2f4597a75f8967595871dd3fe7d7a7758bb8509dbad148a9e2b42749fe3ca1be374516acb39b6873f5e4c00c251592fc2a6012d7ddb6da4a99c6593073c65327c637d8cd54740620f901d5320689242e198a2f4cc33979e3cbb903ada0352da9551241cea54ee85d171c3421d9057526d6cbc10bb4a57c656a23d19d8d6b8de7638835ac3b9ce80ba8571e6ffabd68fd8507f0fa952bb9bcce2356911a5b1110de2510424fafb72657da1f47663bc2f774c57df30f785b5694ca3abbf82c0417f2e3b36fb2d2c1ff2533c6b40f39ed13b1cee8427e84b0555ce3d5ab044598dcfe41f06f7e2079a2d9eb1091c5a30e8035ad9afda18aef21361654309f2cb79e6c15448cb60e40c675e68d547732faa618fc686dfed9dbe12b5dba190a584b10338ebbbbde307d937101f59ed84afa739cc9c7ffc66cc49dad9c13e2115fb765a3808d539fc9350c9956707a04c5d676c8fbfe9d18f79944579b16f850d7ba6208c697cb81f24c708cb3dca8ba80144b30f163107ea91a18043727df0bab",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": true,
+          "bump": "254",
+          "challengeSizes": [],
+          "feeSplitBps": "65535",
+          "maxPayoutCount": "6533662377841168306",
+          "pauseReason": "2",
+          "pausedSince": "9223372036854775807",
+          "productProgramId": "DLZydWPQHGtjFNkBhrupjWgUtHLiC88ye12NXAqardPh",
+          "resetPriceBps": [
+            "29576",
+            "0",
+            "65535",
+            "13053",
+            "0",
+            "65535",
+            "8145",
+            "0"
+          ],
+          "totalPausedSecs": "6515542150962776608",
+          "totalRequestedAmount": "0",
+          "totalRequestsEmitted": "18446744073709551615"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "localnet"
+    },
+    {
+      "address": "876i5wzvaeLNsgwcrHgGXWBHaXTqKA5TL4Y5fosJrub4",
+      "bump": 255,
+      "data": "6fc82f18ea984b8516434cdfdeb72858fe8ba8746312bbd7b682662da3a35eed79f2891b6752552b01000000ffffffffffffffff591fd1eadc403fb388eb000000000000000000f79db69ce824344200000000004ad0cf57294703a30000000000000080ffffffffffffffffffe18fe41126b90d16984c2c718c0305607b41c0fb071ddbc020fa1830a889a7089f389831afc4eb693930e6795bbc20c3aa0468c761cdb034f6066484acf69fbcb11a75b64d23646523fb348332c84722a138f5c7ea5b1b1b6223d7d874d3c7e6c8017419bd6893f658b6dcbd428f34a82daf857533c838b0d49f040fcbf7616efb73aac0131faf062f2b8ba30cc2c7fcf65ffe14eb57767059efa43c9fb16675109c4becb824d43b4e1562101e4d586e3e260c00862d6fa90cf479321dcbc6e276d3aa80ad8783425db94ca967e4e03a18f6a8bb5020f18fbb735319635af39ec212a9a64185a516a22217dd89682516fb9b3d91566a82454f8ccdac30d8142b9ff18a569d7718967f79ad08fc8cec1fe7053b1dd8c50ba5404896eda3cc764adf83221cb6c2be8a4a55bbe29d24ae677939cdd518d456436284b1647dd56d3ed2dee423636a7566d6a2ec747aeb9faa9e01c6d442a6e20a539a84b148d0114d6380f04f5faf9612bfb944f828e89eb2315aee67a2a52e7c8c56742af96610b84fac02e245437008123378559fdd76895955d6a9d715d3b326772a1f6a4daefc76f832b45571d72f0875b133095220d19f97f3f85d378487de252106e70987afb8e99ae255b3ab5097822248a62749da64563c29baa9f9661c0c45babda003aee7e8c7f51df189d6374d46eec4674edf93220f9d54d3667a4398769152ea478f",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": false,
+          "bump": "255",
+          "challengeSizes": [
+            {
+              "cost": "12916113573898428249",
+              "size": "18446744073709551615"
+            }
+          ],
+          "feeSplitBps": "60296",
+          "maxPayoutCount": "0",
+          "pauseReason": "0",
+          "pausedSince": "-6700433577704697782",
+          "productProgramId": "2VuVRbPszqnVwLB45z8wf3LY6JaLLjTBND7jr9VNNwcE",
+          "resetPriceBps": [],
+          "totalPausedSecs": "-9223372036854775808",
+          "totalRequestedAmount": "18446744073709551615",
+          "totalRequestsEmitted": "4770478486772424183"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "default"
+    },
+    {
+      "address": "48rAjPNJBXoxqcKL7e7QYk4N92xNFpa5Sg4N7BRQDo6e",
+      "bump": 255,
+      "data": "6fc82f18ea984b85db78c7be28a3e980d2f5f0d8a077199cf538c16bec6935c24227f75bc4e58f5720000000f5352833d3300b3a00000000000000000000000000000000ffffffffffffffffffffffffffffffff82afdf6979ac84ae8e5024de814b21e800000000000000000000000000000000ffffffffffffffffffffffffffffffff3229f59549e017ba0a711b1c87ca724800000000000000000000000000000000ffffffffffffffffffffffffffffffffb45eb6fada1b214fb4926fa4f91943c000000000000000000000000000000000ffffffffffffffffffffffffffffffffac92375372c468941d912bdf3bb4666000000000000000000000000000000000ffffffffffffffffffffffffffffffff4b545600ab0770f644dd9a900ec3a35100000000000000000000000000000000ffffffffffffffffffffffffffffffff58dc205935847dbf4017d8c81cccb64100000000000000000000000000000000ffffffffffffffffffffffffffffffff2fe215d7068362b3c9cb6978443ea44000000000000000000000000000000000ffffffffffffffffffffffffffffffffd5b7822d9309ff16f7e943751703f43600000000000000000000000000000000ffffffffffffffffffffffffffffffff7dfc24860324c5da516b5d1da1b5af3e00000000000000000000000000000000ffffffffffffffffffffffffffffffffc18662bd4b67e914c67a9e13f57a7aa900000000000000000000000000000000ffffffffffffffff0000ffffffffffffffff01000000000000000001000000ffff010000000000000080ffffffffffffff7fde65abe4c30ccea0ff468a14184740c040d4e33925a3a6",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": true,
+          "bump": "255",
+          "challengeSizes": [
+            {
+              "cost": "0",
+              "size": "4182490362598143477"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "12575365696992554882",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "16726733512180519054"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "13409433022172047666",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "5220457599716782346"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "5701869230550834868",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "13853945438718104244"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "10694013310492709548",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "6946437644505813277"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "17757701761748325451",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "5882760005599026500"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "13798330197996526680",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "4735196482227410752"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "12926037945908322863",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "4657916378406833097"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "1657053715624015829",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "3959793371652024823"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "15764045668234361981",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "4517028654862920529"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "1506849125329700545",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "12212208532583250630"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            }
+          ],
+          "feeSplitBps": "0",
+          "maxPayoutCount": "18446744073709551615",
+          "pauseReason": "1",
+          "pausedSince": "-9223372036854775808",
+          "productProgramId": "Fmj74SYNWYmJBMuBqMqzUDSeCxn5pg7DEWMfctZ3csLi",
+          "resetPriceBps": [
+            "65535"
+          ],
+          "totalPausedSecs": "9223372036854775807",
+          "totalRequestedAmount": "11587212926765458910",
+          "totalRequestsEmitted": "0"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "localnet"
+    },
+    {
+      "address": "58rPffFzhC8vTzhyfHpkhHbvoxS2F9ei7RkaaaZSQHND",
+      "bump": 250,
+      "data": "6fc82f18ea984b856a5e256c0f9f592906a6e6be451ac790f5414a0f0dbe96206860bc0158df2ba000000000fffffb100427d08635f000ffffffffffffffff080000000edb0000ffffa8390000ffffe56c000002ffffffffffffff7fff2c65883e218f5c0000000000000000fab1a7f82ed370507f063ef158517275881e785833198a8a9598ca7cc3fcb0de4742ea6f802977ec0fff7c151ce744e1c5c304cc0eca6cef7e22c0f01e66ba0d4a7e1abe2cbf32ea90c61b6f50236027162ac85a92e46faf42a3107e98453c00ff08349f805925344f2716529e268c2cac336ed07250b204ae5f4867a22743a5051a11d37e99d39e99f2616381876b7e63a40c9b889f09115b10366c40988b1ad4430458c612a31e03910f235d26361ab024348bf2ff058e344b4633290fb167de4c8af3e8f731f64e12cb95fff69eb4a3f9de67cc9e00abf13c60b364f713ac3d027e0527e74878b50aa47f6c29bfc1de4f441f8c763275096ee4f53fb001958f47f7f8f5456aa07dc4074f97c16c84018370a9cd11bad87e73412fa21d9534d8963ef41f061c993b343b6342772106c9c6f969206f35d5c420dbb896407eaa9c8c5b6d9aabf36ed704072f802edd3abb17ff51d6c287b6c17e84aed54d70aa9a45854b1b1ded5586089901c393531034c91fee32a8a4eead7867c42dc145158c1f96c1eaf3c7d50ad9dd00079a1f29a10c92c2ddae20c8f1d1329b2a1676ddd5f7e7289dcc51ddd2e7acbc416c1e1eaaad44b8000dbce88e987f65ff9f24c9b595658c4d382e3838eab001246cda1d2bfa91e3b86ca544365e2cb475413499d990a290aa6a61fd242c444bf8f3fda383bafbdcc61630a7806d2b2b1d994ec9d2",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": false,
+          "bump": "250",
+          "challengeSizes": [],
+          "feeSplitBps": "65535",
+          "maxPayoutCount": "17308888971434266875",
+          "pauseReason": "2",
+          "pausedSince": "9223372036854775807",
+          "productProgramId": "8ADUoSQg9qJvKXtQhZqRokuVhuEqzrnKyHgc8NPqLPPM",
+          "resetPriceBps": [
+            "56078",
+            "0",
+            "65535",
+            "14760",
+            "0",
+            "65535",
+            "27877",
+            "0"
+          ],
+          "totalPausedSecs": "6669586125619014911",
+          "totalRequestedAmount": "0",
+          "totalRequestsEmitted": "18446744073709551615"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "default"
+    },
+    {
+      "address": "G96j3gkvb9p8fyaoxmaS3FrEkrX6hNhsiJiVpU6Cfy8s",
+      "bump": 254,
+      "data": "6fc82f18ea984b85a2322d87679055c6375d1f34be19a2b0186e06e9f143920c3fe3838a772fffb001000000ffffffffffffffff7edfb5a398a47c1371b4000000000000000001612026020d0e32ca0000000000bae0112a37f189ee0000000000000080fffffffffffffffffe50660814c35d1ac77a87c1a419569aee0df26b51cda31a32609caac97669c06a7c62bd173234e28c1e293735d58588b735a5114d7c53a8aaa0502e6f9c7d42307efe7f6da6f2d23aa36ea15a9d4054471988393ddfb19021394253661e10c3b0ea2d3fff11d14d528799544d790a763ddad5688e805f66614007d364394d92cf83d785393035066d81947a1e3b18e4b8b1b3b8873d4432f93edc5123ca51251f45fcc9f1991297a1d2ed05bd760c970f97317469525557b5bf38ad2494ea40ca52137d8949d1cf2a3a590cb311df7a59a7276a20598e8e136148b0f671389c1df8e0511e5650ff00808efc5afecad992077eece97d74c88c216a7856c78d501a3c0ecadb343e9187c7a4f50c15c0661dc18b3676aab8e5defbfeb94a66777f3604f1d9049955d0740a49d5790e68d0f0c920bff44761c9e1d8971c8d3a24e022750e0b0064a1fcad31b59144f9322dc56464f9319c8ca9289c6b72694297720ec7dbb56d11f8c6a3a678263d73b7a51586b61ed1123b77ff8d743f2153133d0be3dc63c8f6ae352a49290b2c54cd5be9dedb146def9dc92504d10050a860630371e98a5ecd25fc9c961968c4bfff49652acac80dde0867dff5d27d908302281ed992d9fcf6366b128b173b06885e4a7832f4e6b3accde77f1051b8f419181c3a2b432803353ad968d3b7a153c12dd4ca71d1c3e52687cd9955c7620b0ba12357",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": true,
+          "bump": "254",
+          "challengeSizes": [
+            {
+              "cost": "1404178159321341822",
+              "size": "18446744073709551615"
+            }
+          ],
+          "feeSplitBps": "46193",
+          "maxPayoutCount": "0",
+          "pauseReason": "0",
+          "pausedSince": "-1258209401642032966",
+          "productProgramId": "Bv9RdHdiF8wpQ77ThcajMpHdEZEu2LyeZEYERLbpT1fM",
+          "resetPriceBps": [],
+          "totalPausedSecs": "-9223372036854775808",
+          "totalRequestedAmount": "18446744073709551615",
+          "totalRequestsEmitted": "14569723193530392673"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "localnet"
+    },
+    {
+      "address": "35GgYCQAN6RL9ETi1LuS6aYxMAWAuTV2SEZkxWk4NbHM",
+      "bump": 251,
+      "data": "6fc82f18ea984b8506a762aa4bc9f6aae39275e8472b306ad0ae2355b944877408e4cf89eeb037eb200000002740dc0739edd3ba00000000000000000000000000000000ffffffffffffffffffffffffffffffff114924391b740972da44ed36b4872fd100000000000000000000000000000000ffffffffffffffffffffffffffffffff5ab6d8990c6fb762d253884ff55ffe3800000000000000000000000000000000ffffffffffffffffffffffffffffffff83fedf29ea14a9de07dce990dc047f3f00000000000000000000000000000000ffffffffffffffffffffffffffffffffb7b54450726fd358c551f21a3e38911700000000000000000000000000000000ffffffffffffffffffffffffffffffff62d5006b10e3e4c115f3332f072cfd9000000000000000000000000000000000ffffffffffffffffffffffffffffffffa44c151ae41382e571e41761acf7bb3200000000000000000000000000000000fffffffffffffffffffffffffffffffff339e7de768e782283471509998de75700000000000000000000000000000000ffffffffffffffffffffffffffffffff0f1042f10fd838bc5a0339a8a9cf2a4400000000000000000000000000000000ffffffffffffffffffffffffffffffffa953df5a30d76a124587d0eb65c8583c00000000000000000000000000000000ffffffffffffffffffffffffffffffff001f6079a7f73e59bd8f9606100b4e3200000000000000000000000000000000ffffffffffffffff0000ffffffffffffffff00000000000000000001000000ffff010000000000000080ffffffffffffff7f1b6526dc4e83beeafbf8b069b07a8295a1301c7ffa4bdf",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": false,
+          "bump": "251",
+          "challengeSizes": [
+            {
+              "cost": "0",
+              "size": "13462364540341338151"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "8217226655385798929",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "15073415685917721818"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "7113276236366394970",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "4106825417414431698"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "16044378143441550979",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "4575381091802274823"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "6400582032187241911",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "1698200373886603717"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "13971541603664319842",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "10447555119937745685"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "16537802652068957348",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "3655787842276680817"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "2483891835691809267",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "6334187089341794179"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "13562827840809996303",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "4911966671179678554"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "1327109642897019817",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "4348445780299777861"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            },
+            {
+              "cost": "6430849616599588608",
+              "size": "18446744073709551615"
+            },
+            {
+              "cost": "0",
+              "size": "3624846913537740733"
+            },
+            {
+              "cost": "18446744073709551615",
+              "size": "0"
+            }
+          ],
+          "feeSplitBps": "0",
+          "maxPayoutCount": "18446744073709551615",
+          "pauseReason": "1",
+          "pausedSince": "-9223372036854775808",
+          "productProgramId": "SyUzn7x1gnTwH7MScGEE577wujBnHZycmxLqhYpDpzv",
+          "resetPriceBps": [
+            "65535"
+          ],
+          "totalPausedSecs": "9223372036854775807",
+          "totalRequestedAmount": "16915101625174353179",
+          "totalRequestsEmitted": "0"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "default"
+    },
+    {
+      "address": "DfS5VuyEAftvA7VV7kSDAeGQ8uwMyKF154YpWKRF6MAn",
+      "bump": 255,
+      "data": "6fc82f18ea984b85013e90925ce04f89908dd9f26327550c9976b4845838a7fa48b83ba9f955061300000000ffff5b88d002b77ac3b901ffffffffffffffff08000000ce6d0000ffffb76d0000ffff7620000002ffffffffffffff7f3163c6a87c55c7d80000000000000000ffa460c52b53683ddaa85f82f73dd2fb457b10d311f99495655c0400f63de947042270cedc832caa538fbe8a6f0e63c97a6ab348b46cfc41526ca731ef940144931e1e466b22d697b4760b1e7dd8e63b19885342fbab97e15c5a30f0eaaafaf0f3cabb8831d7c03ddca98de7099189ff066f7da10540dd7f9320789d8fff86147a4b1ad4b02c4f4bd16b87eb85bb44424c745625b62d636760e123fa8eca54ede21ac0f67fe56408352287c01c17ff5014681b5f5e6149886bad29d341f8f30972a16f7235c17890436e6a6603c640215fa53177639bb2da2e6d963753765a4971df3f5a5778d2294376d527d7491cbc683e04c033ff6e3d39bdb8a084ad9378f0f4901c320a1cfe01a5ccd18d358f1fe4ff799e156d34a093ee5219dc243ebe530e6e9f10714476c658672d66808e00369cca42571080222ca2ba3794a4510e00149f4db0b3498386baadca4dfc4bd960cc921b2f1edafc2c7c0c8365c07503e8d7ae96b3b73177a9b177c066aaaf35c55ab642b6d6a146905420885a953bb255e8cd6006d207bf4777412ad80cff1dfef0567cd04d420858d294ee5dbc3b7413ad7f19033e18aba59be4cded0c82e46e9e4f4fdffaf622b161ff2ab77e3a2b924789872b416accd355a66532584bfc628af4f98c1f9988dacab44de4d3879ce67262f83cfe4fc2b2915aee941c9410b6a96cc4ea2945a43e2c2f90afeb914b0f",
+      "expected": {
+        "kind": "ProductRegistry",
+        "value": {
+          "active": true,
+          "bump": "255",
+          "challengeSizes": [],
+          "feeSplitBps": "65535",
+          "maxPayoutCount": "13385677443920070747",
+          "pauseReason": "2",
+          "pausedSince": "9223372036854775807",
+          "productProgramId": "5rjwFbjnwcF8qHgubQ4piKPUhE5sbbmPcDfUBUHEUBU",
+          "resetPriceBps": [
+            "28110",
+            "0",
+            "65535",
+            "28087",
+            "0",
+            "65535",
+            "8310",
+            "0"
+          ],
+          "totalPausedSecs": "-2826196247255817423",
+          "totalRequestedAmount": "0",
+          "totalRequestsEmitted": "18446744073709551615"
+        }
+      },
+      "kind": "ProductRegistry",
+      "profile": "localnet"
+    },
+    {
+      "address": "E3aFKEUb2SqiiYSyWgHpEHnNJkgb2wYB24fpc6P2UyFD",
+      "bump": 254,
+      "data": "7c2165119e4f1a8cfda7414c8d161c2bbeb5947bc5a4fd31c89c64e09ae100101222e99c5dda1eea0dd69f168d502749dc9e7d9d5397ea2bdcd6e52077b2d76aa6c6ed3d471b8b36ee01f365b31d4a330000000000000000ffffffffffffffff010000000000000080ffffffffffffff7f00fe",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "0",
+          "bump": "254",
+          "challengeId": "3695799100557689326",
+          "lastActivityTimestamp": "-9223372036854775808",
+          "pausedSecsSnapshot": "9223372036854775807",
+          "payoutCount": "18446744073709551615",
+          "productProgramId": "w27WyVzz2K3QNaBeJS7ZP1Y25xpGfVf6C6QFC3qYxow",
+          "resetUsed": false,
+          "status": "Graduated",
+          "traderWallet": "J5A4zLhVhg8dqZBcUxXt8Xq1sQLaXyhrU96fcFmvD63K"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "default"
+    },
+    {
+      "address": "3PqR4Xww4p8rikFVqnSBrPMQKBwHCkiFykFKC8wgiYBF",
+      "bump": 254,
+      "data": "7c2165119e4f1a8c73f8d74bcd9c73e719fe02672d30d32c2db65345cb9bf40be1617ee4aabea898d1179012a7294a27776c3e90155124032fa8ec337f5665c097eed9b9bd71b6970000000000000000ffffffffffffffff3d044cdba838993402ffffffffffffff7f585fbc8d8998a73c01fe",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "18446744073709551615",
+          "bump": "254",
+          "challengeId": "0",
+          "lastActivityTimestamp": "9223372036854775807",
+          "pausedSecsSnapshot": "4370629679942229848",
+          "payoutCount": "3790122859293836349",
+          "productProgramId": "F5D3n4dExuqqP3FwyuG1dBEhFTwcEEHqc2Doe4GtJyAv",
+          "resetUsed": true,
+          "status": "Failed",
+          "traderWallet": "8ohxmSDfWki527ULxvCh6J5SwE6PwucAxu7yYva4N56F"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "localnet"
+    },
+    {
+      "address": "8ZuYsrU97hCCdFAkynHMyxo3fAaMmFmsddYDVRm6Pqy2",
+      "bump": 255,
+      "data": "7c2165119e4f1a8c0d399e8352b442b3970ef5a2f19455221658207c5da1c238e56a251110cd269912d7a301e94ea82c8feda8adb97a5c1a4ab3a393c4ee3c93ea2892401daf3a7dfffffffffffffffffd40cb833710547d000000000000000003da98561359540a34000000000000008000ff",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "9030860983405068541",
+          "bump": "255",
+          "challengeId": "18446744073709551615",
+          "lastActivityTimestamp": "3749902381292624090",
+          "pausedSecsSnapshot": "-9223372036854775808",
+          "payoutCount": "0",
+          "productProgramId": "2GZ3q93RtcdVVgGjBb3hW1X72s4ckc3K5nAH5o2XMkQU",
+          "resetUsed": false,
+          "status": "Abandoned",
+          "traderWallet": "tdG1XGLbuie81ysvxXpKGcz4pWGvtQJChHm8aaqXBmi"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "default"
+    },
+    {
+      "address": "AJzRWu6B214ocYqpESXwWNPYsbwbx1t63tsFiTb3bRNW",
+      "bump": 255,
+      "data": "7c2165119e4f1a8c30138795f3506b6bb0f4090cf540eb348618088c20cef37832661a0706a2d53a0304db6e9547a1782b67c94387155e65061b7de6b9220250b04ca1565dfa99b8d6e82be75200fac00000000000000000ffffffffffffffff000000000000000080ffffffffffffff7f01ff",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "0",
+          "bump": "255",
+          "challengeId": "13905427155525560534",
+          "lastActivityTimestamp": "-9223372036854775808",
+          "pausedSecsSnapshot": "9223372036854775807",
+          "payoutCount": "18446744073709551615",
+          "productProgramId": "CnX6CXTRKiTePgUKq94ozyuN2wWpfnicMdhEijGubkb",
+          "resetUsed": true,
+          "status": "Active",
+          "traderWallet": "4Efqp8rUGB9b6zXCNYadCF8vcBfX3f1t1U5qS7X8EqUd"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "localnet"
+    },
+    {
+      "address": "5fsKtHZtUSN4mD8H8uZ8tTywnDckfeHqqSK1m2TN4ukN",
+      "bump": 254,
+      "data": "7c2165119e4f1a8cb439f6219aa8ac484b2781e8b8878b86bdc7d27bcc48f218d623c9bb9ecd8400ce5477d1610ae2bc111ae52a10b8474e6883c46eb3840b49b32f4576be3c1b000000000000000000ffffffffffffffffaa849e189a5d998101ffffffffffffff7ff6b257ea7c06c85e00fe",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "18446744073709551615",
+          "bump": "254",
+          "challengeId": "0",
+          "lastActivityTimestamp": "9223372036854775807",
+          "pausedSecsSnapshot": "6829715968484684534",
+          "payoutCount": "9338598218748822698",
+          "productProgramId": "EtRh19pXWLJZpaTu3F5k3F7hyzY3xXNFYRw8XWdTgQZD",
+          "resetUsed": false,
+          "status": "Graduated",
+          "traderWallet": "D8XeXVyBxgyrTSmF3mp6rV37HD95Gij1DgKTbyn3CQ8w"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "default"
+    },
+    {
+      "address": "BoYbEh5oramuE1D1gi6c4qpBECrC1fQBjZpZBEGjRw95",
+      "bump": 255,
+      "data": "7c2165119e4f1a8cc466e76d3dfbf179a3c4b76537aa3660ddd3275231810d551564b91fed60a67caf067ecb7cea349570612ed466e763cd262d6dffa63c70a3e067a74aecbd1fddffffffffffffffff9b82748eca729f3e0000000000000000028b267f0103e2c147000000000000008001ff",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "4512451565947486875",
+          "bump": "255",
+          "challengeId": "18446744073709551615",
+          "lastActivityTimestamp": "5170662349735929483",
+          "pausedSecsSnapshot": "-9223372036854775808",
+          "payoutCount": "0",
+          "productProgramId": "CnE6K4vyQ6gcuPkTd82vhYY1v8N2vzhWDBpPGRX5U2uz",
+          "resetUsed": true,
+          "status": "Failed",
+          "traderWallet": "EDfvDmoGTd5zhqviyBEje1WC4THhTbR9MaxhNza4ZSQs"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "localnet"
+    },
+    {
+      "address": "82F3hZ8iezNtwWZW4k6zLSPgVwoGcnFe73gtJiBy2oYE",
+      "bump": 253,
+      "data": "7c2165119e4f1a8c1f90ca2d316abacc71bb84010e0b5c4b7db3a97b15de7de0a6380f04e223113a58dbc26a0d51ffc35b4b9a8a047cd040e46b2b4e21ea5265bf27abb2cc92677b2e0dac8a143f5ee20000000000000000ffffffffffffffff030000000000000080ffffffffffffff7f00fd",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "0",
+          "bump": "253",
+          "challengeId": "16311544257840942382",
+          "lastActivityTimestamp": "-9223372036854775808",
+          "pausedSecsSnapshot": "9223372036854775807",
+          "payoutCount": "18446744073709551615",
+          "productProgramId": "6ysEZMuaZbJceNRDPRvExy4hHQtbfUM4cQwUkQSpBjhc",
+          "resetUsed": false,
+          "status": "Abandoned",
+          "traderWallet": "38Dh6wbrWGGrdV9Nad1LrbhM28uxHubpft367svAipqf"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "default"
+    },
+    {
+      "address": "D6Lxkc9LVfoNHDP2kMpgtezwYxpTq7MQm8oaPzSERUtW",
+      "bump": 254,
+      "data": "7c2165119e4f1a8cd8a411d56180fd8a61a8596931e3b3ed521eb4a0d3aa04d437c399c96a8b548fa20fbe26366ba00eb2a9d47d90691d4cf87229c242099ac7c7e9d094798d28910000000000000000ffffffffffffffffc97ed218ccf2531e00ffffffffffffff7f29e67201b81e70b701fe",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "18446744073709551615",
+          "bump": "254",
+          "challengeId": "0",
+          "lastActivityTimestamp": "9223372036854775807",
+          "pausedSecsSnapshot": "-5228645391730022871",
+          "payoutCount": "2185357202608520905",
+          "productProgramId": "BucyGADEZxDYSTKQSFtD9cArYDjGtX6DH9yRBjvJcioz",
+          "resetUsed": true,
+          "status": "Active",
+          "traderWallet": "FagAfyNQj11cWJajxDRdz9qRtE96VLDt6KaeHepDjUHt"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "localnet"
+    },
+    {
+      "address": "HWjUDwmuSth54PacDgF3qRZg9WB4EpYaPvfJYUk1Fw6Y",
+      "bump": 252,
+      "data": "7c2165119e4f1a8cb7676172f228673f75d4dd9b0b02456f754864b2b5a16664d88eeac2c57bf5bb41390ec5a77d3f639fc1f96950b173f0d58506421cf50d2fb99608ebaf4ef0a3ffffffffffffffff89e0580a12c0e048000000000000000001277994e0802c6ca8000000000000008000fc",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "5251408349229539465",
+          "bump": "252",
+          "challengeId": "18446744073709551615",
+          "lastActivityTimestamp": "-6310620045817644761",
+          "pausedSecsSnapshot": "-9223372036854775808",
+          "payoutCount": "0",
+          "productProgramId": "5PbxpmkQxpc8SeQ1bQLSgS5vcUF1mbuVxkfBRda4PHYW",
+          "resetUsed": false,
+          "status": "Graduated",
+          "traderWallet": "DLw3GS5MeST7gWATbtN5oxGa27Qphs55omE1xckAMDYv"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "default"
+    },
+    {
+      "address": "57dAq3VssSDBKXpboQo6tSxnHQzK3cAhcW1vAzc3BcT7",
+      "bump": 255,
+      "data": "7c2165119e4f1a8c7d5d91279720cd746d784f3f3179200cb8196bde2714877431ab303a19bce3f3834bfd072255c9b4f636bcd8bdfbf579751d4fe5e287241f701da087924e6ac8b4203a9c8721a6460000000000000000ffffffffffffffff020000000000000080ffffffffffffff7f01ff",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "0",
+          "bump": "255",
+          "challengeId": "5090793295114281140",
+          "lastActivityTimestamp": "-9223372036854775808",
+          "pausedSecsSnapshot": "9223372036854775807",
+          "payoutCount": "18446744073709551615",
+          "productProgramId": "9qXcYsrgXpc7fZFooq98KSXYJM5PkBm1qeRY9j3MzrTR",
+          "resetUsed": true,
+          "status": "Failed",
+          "traderWallet": "9SNiNjnu5iXC857WkfEkxL6Z5LmwWkrQ8EkwAbWWbv6W"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "localnet"
+    },
+    {
+      "address": "5r15T57ArDYw6g4Lb2XTaCYL1u3fg113Wj94ZBTZ3t1s",
+      "bump": 255,
+      "data": "7c2165119e4f1a8c18f5955f14c2fcf7bda3c454f6e670acbd6968f1821d684fdebc4a753d3afe75bc9f277063991e1a4a137c07312e16e588ced046b64b2cfc70f4fd82be2403800000000000000000ffffffffffffffffd67419e749d85e7403ffffffffffffff7fa5613e79e212d64900ff",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "18446744073709551615",
+          "bump": "255",
+          "challengeId": "0",
+          "lastActivityTimestamp": "9223372036854775807",
+          "pausedSecsSnapshot": "5320460773690859941",
+          "payoutCount": "8385377368131859670",
+          "productProgramId": "DhJQRW8sB8nGovkShkxGtJbrt4mRDa42LjyP8icDWxg7",
+          "resetUsed": false,
+          "status": "Abandoned",
+          "traderWallet": "2gRyqoCmQb8NTkXZJWw4xJDV4k8WYttcgcADnPB3aoLg"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "default"
+    },
+    {
+      "address": "9sn1Aky52orsCL3Dr1WHydSQRhqfGJN4s6S519fzgAyX",
+      "bump": 254,
+      "data": "7c2165119e4f1a8cadec7e488252e366afc5e3b0a88babf3437b81b376424625c619b2f8dddb75595538c792eddf4ada447bcaec1b9984cb46959b2df5a8a89566d5d00e916e01f6ffffffffffffffff842fb4afaf1c6a2500000000000000000091d1cd62c611fd38000000000000008001fe",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "2695998867827339140",
+          "bump": "254",
+          "challengeId": "18446744073709551615",
+          "lastActivityTimestamp": "4106457978990612881",
+          "pausedSecsSnapshot": "-9223372036854775808",
+          "payoutCount": "0",
+          "productProgramId": "6jfsVEoib5bghbqhK1dqJBrz6sLHAFYsDBpA9iCSc6zq",
+          "resetUsed": true,
+          "status": "Active",
+          "traderWallet": "Chvgt2FCRL9e59xLX5Cc7xo7pbW3xSeGnid3YSHky91A"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "localnet"
+    },
+    {
+      "address": "EBjeaa1ArPbrARDRPT5S5FGogFymJij1j7GgsFQVVbjU",
+      "bump": 250,
+      "data": "7c2165119e4f1a8ca675ef3e7d57ebeada18771acfa7b0049bee875c7f58d22c409eb764b347c496e3a6e081ce43a2972966b1ff319b6d438db9ba01b1c99b4d5f5fb63fbe4a7fcf8618f2c1ac11625a0000000000000000ffffffffffffffff010000000000000080ffffffffffffff7f00fa",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "0",
+          "bump": "250",
+          "challengeId": "6512787444817074310",
+          "lastActivityTimestamp": "-9223372036854775808",
+          "pausedSecsSnapshot": "9223372036854775807",
+          "payoutCount": "18446744073709551615",
+          "productProgramId": "GKf8najWq1iciMRdS4DNu9ZfkSd62pCfssFopmxEimst",
+          "resetUsed": false,
+          "status": "Graduated",
+          "traderWallet": "CCnypqzoXeLjAxwg9jWmfGDxMGokbsaXdZxc1mV216wP"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "default"
+    },
+    {
+      "address": "3svrNqwXiem5ohN5V8wNGFCmhWKNvgdw1wZRW8FCpTHs",
+      "bump": 254,
+      "data": "7c2165119e4f1a8c2fdf9f49157e105c247561a9d962fda831d83e984cd3117a0d793bce633cba42cd06b1d6495b9e1652abb201e36d1b1d51a7e8c9c0d88228fa77d9087fe4517f0000000000000000ffffffffffffffff9cb9002c0764d64502ffffffffffffff7f2caf1b19afaeb9d801fe",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "18446744073709551615",
+          "bump": "254",
+          "challengeId": "0",
+          "lastActivityTimestamp": "9223372036854775807",
+          "pausedSecsSnapshot": "-2830038823761891540",
+          "payoutCount": "5032319615598901660",
+          "productProgramId": "EoLVw7vsNA5et9ARe9pxi3ebdr93XLqjJyGcK7VJUtA2",
+          "resetUsed": true,
+          "status": "Failed",
+          "traderWallet": "4DswCMbkhCmREbqRZ4Uq6oQu5mqxaj28DCxnXdq23Q8H"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "localnet"
+    },
+    {
+      "address": "8s67ydNA6XUKoNXanAY58ru4t94ohHWPseEztSMxM524",
+      "bump": 253,
+      "data": "7c2165119e4f1a8c2d62ac43df2df65910e91759539e95f301e740f11800031b1309dab9e10ad8cbf93cfa8d416b7258a26490066bf195de8e9176028428b1716fd73d3957aca7e4ffffffffffffffffab77fbdecca4771000000000000000000306d4c597623bbf2c000000000000008000fd",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "1186598226656720811",
+          "bump": "253",
+          "challengeId": "18446744073709551615",
+          "lastActivityTimestamp": "3224361152859722758",
+          "pausedSecsSnapshot": "-9223372036854775808",
+          "payoutCount": "0",
+          "productProgramId": "HmvSuTq57877WwMkQ3PUfTmxfLtfvpc1NcoB22rW3fY7",
+          "resetUsed": false,
+          "status": "Abandoned",
+          "traderWallet": "44AcZsuDKPpt86iNsb6p326RxzSBSGPax5rWwzzWdcjC"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "default"
+    },
+    {
+      "address": "GHmcS7yfGFxjTqLrAR4CG7mtgqssTvc4uo6t22oqHhVo",
+      "bump": 254,
+      "data": "7c2165119e4f1a8c9f7c99e85b78e803d2eb0de2c7c1e3ed51cb45f71f8cf230c9a8a34aecf64814da9dd649ced6c250175ff8a387e1b4903ed4fa0a65167db31cf1efb332d6a306a7de512420719eee0000000000000000ffffffffffffffff000000000000000080ffffffffffffff7f01fe",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "0",
+          "bump": "254",
+          "challengeId": "17194304810209369767",
+          "lastActivityTimestamp": "-9223372036854775808",
+          "pausedSecsSnapshot": "9223372036854775807",
+          "payoutCount": "18446744073709551615",
+          "productProgramId": "FiPUG7qLtoqyZMHSmgCYxim56TTrCBymbzeV78ZwCGvH",
+          "resetUsed": true,
+          "status": "Active",
+          "traderWallet": "Bja2Gbm4cgfHneTQq2pBemw92s73iRpLxGT7Ep7AwMhu"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "localnet"
+    },
+    {
+      "address": "CSuytSnmsjXga616NBPu8AQAfViY8GzbhKwgiWyuC4jo",
+      "bump": 254,
+      "data": "7c2165119e4f1a8c05b17c9b50ac091614956d2fefc96261906ed5cb3f61f59e3ceef26dae17824de9fa9a237e887a5adec7c5dbcc791a56c99f6e2c7956ca0b2401dfa9cb4a39360000000000000000ffffffffffffffff0531b1cb445d119b01ffffffffffffff7fe80d98c90cec3ba500fe",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "18446744073709551615",
+          "bump": "254",
+          "challengeId": "0",
+          "lastActivityTimestamp": "9223372036854775807",
+          "pausedSecsSnapshot": "-6540374494159565336",
+          "payoutCount": "11173814700539457797",
+          "productProgramId": "GkMdPQSd2YvJMJJ2A5jLBtvszCP4cSYUj4NY8Vh8mq8H",
+          "resetUsed": false,
+          "status": "Graduated",
+          "traderWallet": "PE1W9o4TFT1qB3hijbgd5KUi6F6t4EnNG6h91YqwxbE"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "default"
+    },
+    {
+      "address": "9KTVaTb2274y5ZftRfaUcbjgXAXrLVHwVZkDGRdaB5W7",
+      "bump": 253,
+      "data": "7c2165119e4f1a8cb88f22d7e6918db1818858669ac608a5a5c00339ab56c2474feb2bb3dbaf8b7d33ee63b8949b43459221b01cb18a12ac10a845b1a2522f319ece01af04d8b89affffffffffffffff144dead80cae51ce0000000000000000027bccb8064073f687000000000000008001fd",
+      "expected": {
+        "kind": "TraderState",
+        "value": {
+          "accountSize": "14866855215128792340",
+          "bump": "253",
+          "challengeId": "18446744073709551615",
+          "lastActivityTimestamp": "-8649599315490583429",
+          "pausedSecsSnapshot": "-9223372036854775808",
+          "payoutCount": "0",
+          "productProgramId": "4VidHBQv3mq6GrgMhNr6wqNLupr7dXNdgNXy5FuZHHuK",
+          "resetUsed": true,
+          "status": "Failed",
+          "traderWallet": "DRScBtqaBfmrLTP4FQqUwCWb7ykjAtjGRgk1T33yp2DA"
+        }
+      },
+      "kind": "TraderState",
+      "profile": "localnet"
+    },
+    {
+      "address": "6RvLbu1MrVf6puHd2mURFyL4WHtTbqsismdFtVx7wxf2",
+      "bump": 255,
+      "data": "e4c452a562d2eb988d37e00ef923e04fd1ef99736b4d2735ec5961bb86062f4054768400650f6838ccc61f327fd529197ffca3e20c57ab0bbc14b79c2955c42ef865dbd2bee5b424f2155bcc2b929a8365b1911a38c326ec625e96de98dc683e2fbec612cd45244ef9e59be56c5f7669474dfac7fb479f59cb7ae80b43c58680b4c7d47f1ddc5f46d231d1793c58ff5ade94287fb719a4ec0714c358d0791e5d1a9123e3bea1c78721c64133556413050000000000000000ffffffffffffff7f361a14e4f95fcd3c0000000000000000ffffffffffffffff01b1c065b8e71bc60000000000000000ffffffffffffffff785f07c7ea9dbf460000000000000080000fa7beabec7cf1880000000000000000ffffffffffffffff18e4ab647fd8c49bff",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "0",
+          "bondWithdrawalFeesRetained": "18446744073709551615",
+          "bump": "255",
+          "cycleActive": false,
+          "cycleAvailableSnapshot": "0",
+          "cycleEligibleCount": "18446744073709551615",
+          "cycleId": "5097966934893748088",
+          "cycleOwedSnapshot": "9867805614480992015",
+          "cycleProcessedCount": "11224334212975551512",
+          "cycleStartedAt": "-9223372036854775808",
+          "floorUpdatedAt": "9223372036854775807",
+          "marketingWithdrawnUsdc": "18446744073709551615",
+          "marketingWithdrawnUsdt": "14275258223048044801",
+          "openClaimsCount": "4381263539379378742",
+          "openClaimsTotal": "0",
+          "sl8Wallet": "F9WgDE7H5QAhdgDKT69ABqCP8Z3PrFPTbSnxYdFqbUUE",
+          "usdcFloor": "365746311842088481",
+          "usdcMint": "AWFuJPKpGxs1EpF2Uve95fnDDq35NfqBCUWYy7QWyi9u",
+          "usdcPool": "HHzZ3c3vK1PtYVMBMFDfLZoob38h6VzGzLEY1CJ2tY3P",
+          "usdtFloor": "0",
+          "usdtMint": "EnMPe3z1oEnaDtjQTGhH7dJaHJG46Dx6EyTNvxrmCvLB",
+          "usdtPool": "HpVasqr79E7wQag1u7ycBuMeF8wfFBwSro4ZhPsy7vjX"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "default"
+    },
+    {
+      "address": "AwXtYwvdv9R3vK8VGx2tbpZAw3oc1K5S48DTbcKUMQSf",
+      "bump": 254,
+      "data": "e4c452a562d2eb98f33c2d84723afaa1dc37fd2c8238466d027ebeb2134935b315a1cebf2d72a07b3ca00ed6ec28f2a4087e7f96f6f3cebc18113ec1d61bbaeed597b4a8112f20ec2f89eb721a462e1cce0c65b94d44fdd0fe0beb44525372c64e0dbf91e52b8bc063051ae960cf38470d2bd1c5e1978e9ffe61d38d4c26b75b902a0c29c906d171ff5e7302ca5385b3772a4984697ddb19afd0bfdfa80f984d9d305316fac0a1d00000000000000000ffffffffffffffff7bbc580536fef2e30000000000000000ffffffffffffffff5933bf1dc7c1d0ce0000000000000000ffffffffffffffff62c1c25fd807e4340000000000000000ffffffffffffff7f010000000000000000ffffffffffffffff2f5f44a23db1b9150000000000000000fe",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "18446744073709551615",
+          "bondWithdrawalFeesRetained": "3811179810563211618",
+          "bump": "254",
+          "cycleActive": true,
+          "cycleAvailableSnapshot": "18446744073709551615",
+          "cycleEligibleCount": "1565477223761469231",
+          "cycleId": "0",
+          "cycleOwedSnapshot": "0",
+          "cycleProcessedCount": "0",
+          "cycleStartedAt": "9223372036854775807",
+          "floorUpdatedAt": "-2021273774764540805",
+          "marketingWithdrawnUsdc": "14902624227910693721",
+          "marketingWithdrawnUsdt": "0",
+          "openClaimsCount": "0",
+          "openClaimsTotal": "18446744073709551615",
+          "sl8Wallet": "JBrVfwcvVK461w8j31T7HFjG8Znt9NB6hk9gFnWx4pgP",
+          "usdcFloor": "0",
+          "usdcMint": "HNVHwf34bjjWwFFpbNfkTPUDipSV6wQJuT15nrMoxXaJ",
+          "usdcPool": "4Ca93YAkGFyEcbFe9zfytq8rCwx9FLoM5CdqXxJiuAZm",
+          "usdtFloor": "18446744073709551615",
+          "usdtMint": "55f23MuQvy1EjN7coNTjh2YC3izGExW7GsfWt9vj3MM5",
+          "usdtPool": "7fXssUxhEF5mqcvjw9fKiPiAXT8nGE7PF6thZdiJBBfn"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "localnet"
+    },
+    {
+      "address": "6RvLbu1MrVf6puHd2mURFyL4WHtTbqsismdFtVx7wxf2",
+      "bump": 255,
+      "data": "e4c452a562d2eb98496d2023a1af73f6d0af4a8967c9548e0d58aa3d3d6765ceb41051059fc1cb6b199218f7081bf208f6a79ad9c670c3b6c6a25af9c22c282fd0493d1fe6803144762cf4360556830df5eb81ee839fadff4376e860711afe66e99a6906161669d7a96016b10185060e8989e4caf9e2ba431271864e35f3ad04095fec1d5977cfe67c17fb385a710c48cbf267003f686913e8bd2c45160dc733fa92b66b01212c07ffffffffffffffffce2ead157820b7ff0000000000000080ffffffffffffffff743cf898b21003be0000000000000000ffffffffffffffff97d13d538ab4daf20000000000000000fffffffffffffffff99c90b77640246200ffffffffffffffffd92a2e1c4808b2240000000000000000ffffffffffffffffff",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "17499497808296530327",
+          "bondWithdrawalFeesRetained": "0",
+          "bump": "255",
+          "cycleActive": false,
+          "cycleAvailableSnapshot": "2644185037023357657",
+          "cycleEligibleCount": "0",
+          "cycleId": "18446744073709551615",
+          "cycleOwedSnapshot": "18446744073709551615",
+          "cycleProcessedCount": "18446744073709551615",
+          "cycleStartedAt": "7071848193508547833",
+          "floorUpdatedAt": "-9223372036854775808",
+          "marketingWithdrawnUsdc": "0",
+          "marketingWithdrawnUsdt": "18446744073709551615",
+          "openClaimsCount": "18446744073709551615",
+          "openClaimsTotal": "13691805651393068148",
+          "sl8Wallet": "9MQmJC5uAiM96FXAumjyzHB6JnTFD7VqZXRTac63krT8",
+          "usdcFloor": "18446744073709551615",
+          "usdcMint": "5wdGqn7LFXDBHDhZ61sL1kgeqWQFPCsWJnMir2mgA1QW",
+          "usdcPool": "8xJsDg5xNd9Hqh5Ne4ft6TfZA2SBYrRyjJ3bDVaz9zBY",
+          "usdtFloor": "18426232100541509326",
+          "usdtMint": "2ipQJm1pmRtgpEbLfqjrK6TCS5C6M4jDCfZJ1pzhssCF",
+          "usdtPool": "CQAtAiv6Ek5VCn8pnX23t4c8FTqvSjaxodczVSQUhUsw"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "default"
+    },
+    {
+      "address": "AwXtYwvdv9R3vK8VGx2tbpZAw3oc1K5S48DTbcKUMQSf",
+      "bump": 254,
+      "data": "e4c452a562d2eb980aa5c3d77cebae8d3d7a00c15194d627a1c1b67884176d97006bd562a89e212cb23fa03a588ecb98c6751fc8f73cb19743ebf7f1f0bdb314ec61dcaee12022d55a7d987afd9775be96bf3556439d16f34293de2c7168c39783fc11710d09e6f473f42bb3319acbc05bc7fa60e0003aa4ba14216dfa641c02a254bf36396700f1ae3f95a861d2170d46bc9aa025950dcc1aa3db43fbe9448c44107b8e2118a577cc1014db7e9f45780000000000000000ffffffffffffff7fa1b569c21f0a30a80000000000000000fffffffffffffffffa1989c1c0a365ad0000000000000000ffffffffffffffff3b504b8be812f6f30000000000000080015861285d282a211c0000000000000000ffffffffffffffffdfade8eedf1a930ffe",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "0",
+          "bondWithdrawalFeesRetained": "18446744073709551615",
+          "bump": "254",
+          "cycleActive": true,
+          "cycleAvailableSnapshot": "0",
+          "cycleEligibleCount": "18446744073709551615",
+          "cycleId": "17579258985465991227",
+          "cycleOwedSnapshot": "2026947660143419736",
+          "cycleProcessedCount": "1122270281233640927",
+          "cycleStartedAt": "-9223372036854775808",
+          "floorUpdatedAt": "9223372036854775807",
+          "marketingWithdrawnUsdc": "18446744073709551615",
+          "marketingWithdrawnUsdt": "12494572789485345274",
+          "openClaimsCount": "12119197728775976353",
+          "openClaimsTotal": "0",
+          "sl8Wallet": "CjCB6BRN4mWXQAb4ij9yYj6g72w5bTCKcKDxSjsNNaXp",
+          "usdcFloor": "8666508425134608588",
+          "usdcMint": "iZgTqFXcBjtN3yg4tYQ9rrsEGGdHyaGNYtKneDbcCkB",
+          "usdcPool": "76EmfyiVR2CxTZJ6J9uZP5uQgpFfe3iHQrX9CqXRmzi7",
+          "usdtFloor": "0",
+          "usdtMint": "Czoqo1CTdxn97ZNYGm3NJeiYg4f143rJYLeBqVRDqScc",
+          "usdtPool": "8odqCer6sozQActejPTvdW3PtmdfoRezoQS6Fkmw91vG"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "localnet"
+    },
+    {
+      "address": "6RvLbu1MrVf6puHd2mURFyL4WHtTbqsismdFtVx7wxf2",
+      "bump": 255,
+      "data": "e4c452a562d2eb981e1d18bafa744efca6a8ff708b2edb74f20c10bba2deb40f9193f3a7649b82d3ba03282dbe6c29a602edbf14bf2fb8d3221c4825c0e95cb61592a7aa32eaf926ef72770d2b7280ac27809231d0d8a4b6cdf6ba16740bc77f9cfa1116c7d10e47a3226b28b3bb11350f2dc99b26725300957d5815f16ec92b831931df2bc0d07f604aa2427e59bf2cb40a1760c6b6c9b0dae9840d14650af3f6467c72f2571c160000000000000000ffffffffffffffff69b40d84f457f3b70000000000000000ffffffffffffffff3fa057348c6fbab50000000000000000ffffffffffffffff66e6a894926d161c0000000000000000ffffffffffffff7f000000000000000000ffffffffffffffff6564b173b37c7ff70000000000000000ff",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "18446744073709551615",
+          "bondWithdrawalFeesRetained": "2023925558876366438",
+          "bump": "255",
+          "cycleActive": false,
+          "cycleAvailableSnapshot": "18446744073709551615",
+          "cycleEligibleCount": "17834110159592449125",
+          "cycleId": "0",
+          "cycleOwedSnapshot": "0",
+          "cycleProcessedCount": "0",
+          "cycleStartedAt": "9223372036854775807",
+          "floorUpdatedAt": "-5191709237728922519",
+          "marketingWithdrawnUsdc": "13094901514497400895",
+          "marketingWithdrawnUsdt": "0",
+          "openClaimsCount": "0",
+          "openClaimsTotal": "18446744073709551615",
+          "sl8Wallet": "7Ut9SXiuNeGf62UmTMP1BVAv4rKjgounHud3fCoycK1P",
+          "usdcFloor": "0",
+          "usdcMint": "32YxvHcrZmkzbSu9e8UALuVgP3Gm6LtZKQDvT8Ti2S3c",
+          "usdcPool": "H7hg3kPzTSSAyrR4DEMFAoYnWEcfnaYwaLf5htNiyqne",
+          "usdtFloor": "18446744073709551615",
+          "usdtMint": "DX7dBUj2xzTTbmEKk4PRnZPb1GF4asqCrGQDqEru2jzD",
+          "usdtPool": "Byottojcw3xxs6VpMXryM8uj7aHgpzstYHSpohpnhho4"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "default"
+    },
+    {
+      "address": "AwXtYwvdv9R3vK8VGx2tbpZAw3oc1K5S48DTbcKUMQSf",
+      "bump": 254,
+      "data": "e4c452a562d2eb98dd75d976ae913d7d7694590b88790159033914c66930eb479382b99564163c3e1c6eb6bd74471a33b91a4e62e437b651dde0d63a26b4a5742fdd1d7cb495afef2a490872a56cc7560cbe7aa0006de7ae98f2ef2c8feabe8e6bdcaf4b23c0d9ad0733828ff45972f83e7f61884c0b9bdcbd211149ca6f6bba77ad8ba43e3cb197a3210be6268b9e91a84c7a76bb3033629abc9e773519fb72e407d9aa181494b6ffffffffffffffff8e2987a4ff07e8430000000000000080ffffffffffffffffaa13d8f3cb5e0bd70000000000000000ffffffffffffffff6879d3ea278f64e00000000000000000ffffffffffffffff4c89f587bed292a701ffffffffffffffff251cdd07bc77c8cd0000000000000000fffffffffffffffffe",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "16169205963773147496",
+          "bondWithdrawalFeesRetained": "0",
+          "bump": "254",
+          "cycleActive": true,
+          "cycleAvailableSnapshot": "14828233422586846245",
+          "cycleEligibleCount": "0",
+          "cycleId": "18446744073709551615",
+          "cycleOwedSnapshot": "18446744073709551615",
+          "cycleProcessedCount": "18446744073709551615",
+          "cycleStartedAt": "-6371798807009195700",
+          "floorUpdatedAt": "-9223372036854775808",
+          "marketingWithdrawnUsdc": "0",
+          "marketingWithdrawnUsdt": "18446744073709551615",
+          "openClaimsCount": "18446744073709551615",
+          "openClaimsTotal": "15495583172960719786",
+          "sl8Wallet": "ByngWbFWZkSEQLqZ37pKAwRhLFFBrPGNf4vAxwutMAow",
+          "usdcFloor": "18446744073709551615",
+          "usdcMint": "FuVL1xetW2M2XYN6MQmtP9wn6aG1rvtwQBkci32NvebX",
+          "usdcPool": "3r4iR6qeFhALcPPGZxYBuXb834XVLpz9TWhWXwRdn3tG",
+          "usdtFloor": "4893169789696420238",
+          "usdtMint": "2uzLDrkH6WHJrPbeGhyowM7r2WvWSy1pqmU3aXx7JwJN",
+          "usdtPool": "V7QktPBwdYcxYnAkahdqyTohUFJXp8H8N1HPEingRGA"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "localnet"
+    },
+    {
+      "address": "6RvLbu1MrVf6puHd2mURFyL4WHtTbqsismdFtVx7wxf2",
+      "bump": 255,
+      "data": "e4c452a562d2eb9846eef0005af57ac99883dc2c7fcefd7a2e9d9d19bc3f0851add7c6ea60ab8491dd887b74ffc41e84db59c7985d1964c0f0e60adb2c0c285f0a115043591f82a391004888a838f0b0e900c439aa1fbe0ac0a85cbdfd5674fa95dcc6a50f213fd4ed17dbb6ee076cc4fee0602d2dc8f6a7241af0be6a0e3d653cedc5bb73ae130903ee2e6a322839c3760d99ba51d97a63fac365d06e10e1f05d94a39e7eb52518cf0dc3ade292abe50000000000000000ffffffffffffff7fcb6510d3e5e236c00000000000000000fffffffffffffffff84a4fcb02282c100000000000000000ffffffffffffffff26267786823a3077000000000000008000918f13b1c1bae7f30000000000000000ffffffffffffffff1f8a4edf230d281aff",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "0",
+          "bondWithdrawalFeesRetained": "18446744073709551615",
+          "bump": "255",
+          "cycleActive": false,
+          "cycleAvailableSnapshot": "0",
+          "cycleEligibleCount": "18446744073709551615",
+          "cycleId": "8588428821671650854",
+          "cycleOwedSnapshot": "17575221411898953617",
+          "cycleProcessedCount": "1884770891776035359",
+          "cycleStartedAt": "-9223372036854775808",
+          "floorUpdatedAt": "9223372036854775807",
+          "marketingWithdrawnUsdc": "18446744073709551615",
+          "marketingWithdrawnUsdt": "1165350396048132856",
+          "openClaimsCount": "13850507180740994507",
+          "openClaimsTotal": "0",
+          "sl8Wallet": "GLsZuHiA8jxVcyjzJCQa14STvUAisF3gX5xJwdESSZV",
+          "usdcFloor": "16549482757978525135",
+          "usdcMint": "5mtrfss3Hwxbk3EUjurrvRkw4ZSVdscsEFgYBgZGMhAQ",
+          "usdcPool": "Am2NGmyxgs1wJ8Ld4qhBtG8JTTfJkPxjVqvDfMx8iaE7",
+          "usdtFloor": "0",
+          "usdtMint": "Fumoo5s21Ngnt1yHdLs8hB6Z6onwozwomrTRgSQ6RrCJ",
+          "usdtPool": "GxWj31bqGLRJzkMgrCxGnNxnCzHQcK9xpcHfXcG6qErk"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "default"
+    },
+    {
+      "address": "AwXtYwvdv9R3vK8VGx2tbpZAw3oc1K5S48DTbcKUMQSf",
+      "bump": 254,
+      "data": "e4c452a562d2eb98cf19b8beb89e0bfe8dedafcde0fe8a73a7d3b1782311282734807a9d97f5e34456abece4da80610b7eedff900a1762d47a4b9fc726c4498327cdd5a2cb44f780af5438d1290635faed4f2b07c1e4822b7cb09d6e4125c8b95d7b621364d372eca09b08e62d16efa87b654d4e41544ce48dfb90ea1a724aecf47ebdec7478bb2ed9fa13084a87caca117df831987d88651f3c06405c3b0e3f3173abaa9e6723340000000000000000ffffffffffffffff267552dfb14bf67a0000000000000000ffffffffffffffff8c18e0811c540de20000000000000000ffffffffffffffffe875e6f03f8892fd0000000000000000ffffffffffffff7f010000000000000000ffffffffffffffff008daa5a1ad962e90000000000000000fe",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "18446744073709551615",
+          "bondWithdrawalFeesRetained": "18271816446401476072",
+          "bump": "254",
+          "cycleActive": true,
+          "cycleAvailableSnapshot": "18446744073709551615",
+          "cycleEligibleCount": "16817242665768357120",
+          "cycleId": "0",
+          "cycleOwedSnapshot": "0",
+          "cycleProcessedCount": "0",
+          "cycleStartedAt": "9223372036854775807",
+          "floorUpdatedAt": "8860352544226047270",
+          "marketingWithdrawnUsdc": "16288767908683716748",
+          "marketingWithdrawnUsdt": "0",
+          "openClaimsCount": "0",
+          "openClaimsTotal": "18446744073709551615",
+          "sl8Wallet": "FftdyKoSo3rBYxQezRXQJ4aruAhD7D1gmBkrvTf1ZEaf",
+          "usdcFloor": "0",
+          "usdcMint": "EwS9E2Wg9tUQQCwCX6cEBDHer3ftN7tYUmDmRr497hPR",
+          "usdcPool": "CoQqLdJ4sgkLwMfB5FCKs1iKkH6NMa1HchCJ54uVFBs1",
+          "usdtFloor": "18446744073709551615",
+          "usdtMint": "6qL7bQ65rbKk6F4DHVDD4y2wWfNYh6PGDpe4yG7BmfUB",
+          "usdtPool": "BowM2A65Z6xtttujqkay9g7HjViBLTmydtLSWeqTA8Zj"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "localnet"
+    },
+    {
+      "address": "6RvLbu1MrVf6puHd2mURFyL4WHtTbqsismdFtVx7wxf2",
+      "bump": 255,
+      "data": "e4c452a562d2eb98961996cb9877c7145df8498639a1fbe430a866d68a278aa0887ec4cca78f14c225dab064d5f1f3bb9a76913ec2c4f66e0633f9aa1554989ea089ad7c024038d34d01fee2cb4850c78070f84f75965a712ab4df516eec84054ecb3dd830cc3cd2d47c62e04607424d4a1a53f02241aa9f1fe9804269f3e92218063a26c4c1097f0f82601aa969c0f635a6417c8994bd29a48356ab2184581de647f7ca806d356cfffffffffffffffff4df50abe7ced5db0000000000000080ffffffffffffffff020640cb3039b1e70000000000000000ffffffffffffffff6c1db8d25d81663a0000000000000000ffffffffffffffffbc20b4cc74d76c1b00ffffffffffffffffb1be6579bb0580e30000000000000000ffffffffffffffffff",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "4208193141791530348",
+          "bondWithdrawalFeesRetained": "0",
+          "bump": "255",
+          "cycleActive": false,
+          "cycleAvailableSnapshot": "16393108946382339761",
+          "cycleEligibleCount": "0",
+          "cycleId": "18446744073709551615",
+          "cycleOwedSnapshot": "18446744073709551615",
+          "cycleProcessedCount": "18446744073709551615",
+          "cycleStartedAt": "1976191233159340220",
+          "floorUpdatedAt": "-9223372036854775808",
+          "marketingWithdrawnUsdc": "0",
+          "marketingWithdrawnUsdt": "18446744073709551615",
+          "openClaimsCount": "18446744073709551615",
+          "openClaimsTotal": "16695188175370323458",
+          "sl8Wallet": "23YRNLoFGbErZAZVeD2zCnWDuh7ZMpSgTgH8yr1kKgrP",
+          "usdcFloor": "18446744073709551615",
+          "usdcMint": "B6vnaFBpipKjgTjBrXfgtKTTFUyBwne8y3ax8TExvZiZ",
+          "usdcPool": "6BcA9TzycfMACLAwQ3F927pdS7BiDWC4PSzQM5mQtnGq",
+          "usdtFloor": "15840794758752559092",
+          "usdtMint": "3YmVgY8yDwmUNatdjV4zMABmqHmV6bWeegUhSrq9HK3Q",
+          "usdtPool": "FJTSWHv3TGxoDzhM5cau39VtyWKRjVDdvUdgfU3XmLEa"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "default"
+    },
+    {
+      "address": "AwXtYwvdv9R3vK8VGx2tbpZAw3oc1K5S48DTbcKUMQSf",
+      "bump": 254,
+      "data": "e4c452a562d2eb98c6b08395dc87ca838e9d02020a3c73e278ce892777bc56ecf8975921b8f8e352c0f82733368eb4807ffce77d2d916ebe9f758e90e1594b63c32e071b4ebc0412d23938be21287a2c31717d77535903eb1ba1ebd70f8c20d6383cfb8e4bf51bf20c83ec476357a49a25d62b93135e27456b7c153ffa1440ef59e1f721d8cbd2ad49e3442b6583b40f645c04539c43a52c4b678cd5b1d86635e6320fa8fe928c694c1cca515c9879c00000000000000000ffffffffffffff7fa1cff96e794dc2050000000000000000ffffffffffffffffa49e3f87cf4a93550000000000000000ffffffffffffffffd1f82d909d02a42f00000000000000800174f50d41ebf1e43d0000000000000000ffffffffffffffffad5801926717291afe",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "0",
+          "bondWithdrawalFeesRetained": "18446744073709551615",
+          "bump": "254",
+          "cycleActive": true,
+          "cycleAvailableSnapshot": "0",
+          "cycleEligibleCount": "18446744073709551615",
+          "cycleId": "3432871691715213521",
+          "cycleOwedSnapshot": "4459955523714676084",
+          "cycleProcessedCount": "1885063652629895341",
+          "cycleStartedAt": "-9223372036854775808",
+          "floorUpdatedAt": "9223372036854775807",
+          "marketingWithdrawnUsdc": "18446744073709551615",
+          "marketingWithdrawnUsdt": "6166354569988120228",
+          "openClaimsCount": "414979299619753889",
+          "openClaimsTotal": "0",
+          "sl8Wallet": "5yRkvsUS7HX7ZDLFBLkoZjX2Txt6hXNPRgNhToaM4NMN",
+          "usdcFloor": "13869284049740766284",
+          "usdcMint": "ENbqNhpKfwuUzodYuvCppC1Z3tGubVKK3wrPwCSm6erV",
+          "usdcPool": "F9dDyMT83WkT7ZNzbQnb57YsLrHPF6aZ6pFKZB1X1RdB",
+          "usdtFloor": "0",
+          "usdtMint": "DzGkG3gxV5FrJx6jKG6h4g1BfXaZXYTLEmP5L5pjpji9",
+          "usdtPool": "qrZp47DQG4mrkFaqittHoG1C8Lb2orzxz8pfS4zVMkG"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "localnet"
+    },
+    {
+      "address": "6RvLbu1MrVf6puHd2mURFyL4WHtTbqsismdFtVx7wxf2",
+      "bump": 255,
+      "data": "e4c452a562d2eb98205d9b746643bd36150f50ec3581abe4c887c8438c7575d964112e697b85625fe3662a529a6f5bc3ad47a748144407d28b72104de86f348356d7e05c58bc14dc25db19f7a2b029060bba27c163e804103fb65dcba3dcbf8c1acf316c023920036351b60d51a630fed263c70deb07ddbb427f5ec9888115222061d3580efcdd54027d7957ce6aca07686cbcb4dd36bac78c70cb77ec2a75a0a93d6a1193fb3f340000000000000000ffffffffffffffff80beb9d0ccd419860000000000000000ffffffffffffffff8b53182f05e39c9c0000000000000000fffffffffffffffffaad5cf40b5583900000000000000000ffffffffffffff7f000000000000000000ffffffffffffffff9e1b84bfb45d651e0000000000000000ff",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "18446744073709551615",
+          "bondWithdrawalFeesRetained": "10413260273243434490",
+          "bump": "255",
+          "cycleActive": false,
+          "cycleAvailableSnapshot": "18446744073709551615",
+          "cycleEligibleCount": "2190259824674216862",
+          "cycleId": "0",
+          "cycleOwedSnapshot": "0",
+          "cycleProcessedCount": "0",
+          "cycleStartedAt": "9223372036854775807",
+          "floorUpdatedAt": "-8783755622069191040",
+          "marketingWithdrawnUsdc": "11285144377688085387",
+          "marketingWithdrawnUsdt": "0",
+          "openClaimsCount": "0",
+          "openClaimsTotal": "18446744073709551615",
+          "sl8Wallet": "AinYXXFstiVKXw3wb1SMyEwaZU99az6UQE9jju1htfm",
+          "usdcFloor": "0",
+          "usdcMint": "3BLqKP6p9xxMefuJWGMBaQSrQuQbsXM1XWeduBYGB766",
+          "usdcPool": "3YmrqURd5NbjgWn2GxyvDN7iboZNiyDXfrQnSAJ4ZGiE",
+          "usdtFloor": "18446744073709551615",
+          "usdtMint": "GJfuNRnSE5wzfdgd14jeX5nuznmtbY5c3KD2epZRM7AT",
+          "usdtPool": "7ghdR1HCmbPPGjwGgw35T7bG8uPh8hut6Qg4FDsN3zR1"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "default"
+    },
+    {
+      "address": "AwXtYwvdv9R3vK8VGx2tbpZAw3oc1K5S48DTbcKUMQSf",
+      "bump": 254,
+      "data": "e4c452a562d2eb98d97cbe6683777025f395d106003b59795c7ccb06f461b05c656e7c7b5d83e509281f9dcb84127ea3d003afc795ea12270a572e2e800d1e246a407e9664fd48e64a6d54f75012bf27454557c5cab34b596b80e069dc124ce51a10d1017d967ad838cb98d70ceb7f7e2c31d796f6c6eb8f0a6545088ce84b9ef4cc84bf524b4f0749f40fd4e66028e1e21d16155e95dd7c8af150aed83f3dab5b1bd8d7414dfecdffffffffffffffff3cfa498efd8cf2550000000000000080ffffffffffffffffde3bdc5467c23a940000000000000000ffffffffffffffff5b12b3e0e22fb6230000000000000000ffffffffffffffff5055cd2ce6a5b00201ffffffffffffffff0689da93480699060000000000000000fffffffffffffffffe",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "2573296888567763547",
+          "bondWithdrawalFeesRetained": "0",
+          "bump": "254",
+          "cycleActive": true,
+          "cycleAvailableSnapshot": "475418144452282630",
+          "cycleEligibleCount": "0",
+          "cycleId": "18446744073709551615",
+          "cycleOwedSnapshot": "18446744073709551615",
+          "cycleProcessedCount": "18446744073709551615",
+          "cycleStartedAt": "193837191989646672",
+          "floorUpdatedAt": "-9223372036854775808",
+          "marketingWithdrawnUsdc": "0",
+          "marketingWithdrawnUsdt": "18446744073709551615",
+          "openClaimsCount": "18446744073709551615",
+          "openClaimsTotal": "10681063215323691998",
+          "sl8Wallet": "5ygcTyavyNDbvhsHQrZye99bzKoaFVCXTWTMBkSijBq6",
+          "usdcFloor": "18446744073709551615",
+          "usdcMint": "Fdyo5RzWBuYdtRwfjRsN6XJABdGKvP3TkyxeWMJUugGx",
+          "usdcPool": "61Xs5D3rq6KpCyQRgpmT8DGfWHiahdJJht6tUxZ3oQY7",
+          "usdtFloor": "6193167458229680700",
+          "usdtMint": "3hdGdwoE1dhVEhPSReVpusFTke9DrgieT8QbNyhHyzCd",
+          "usdtPool": "4phtp8i8xuDAShwqEg8mg3ndhMRszT9jcutVQ64J9ffc"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "localnet"
+    },
+    {
+      "address": "6RvLbu1MrVf6puHd2mURFyL4WHtTbqsismdFtVx7wxf2",
+      "bump": 255,
+      "data": "e4c452a562d2eb980504e2f585de122402189cfbbdb2bf3ee500ef107227d1d9a82150c7c403b5f1abfa0eaba5c4b4959181c55d4b5c2aa3afb719f34bcd8672a233fe65efec27d5742b916d668eb6dff671f65b6d667cd2f02583b8fd39adafd162dad4074dfbd9792b75c79d62af2087d42bc5040bef7f2ca520cc8fcb1feeac9fe11cae64d7bed5ec8774d638dcbafb49d699294654dd7d2b96c10d6fc1610a5d45b29007d87c012af42218f9df310000000000000000ffffffffffffff7fb34c080b2ace9c650000000000000000ffffffffffffffffcfbce90593e64d9d0000000000000000ffffffffffffffff174dbd01407c79d7000000000000008000860f84eb7e5804ff0000000000000000ffffffffffffffff58790b00c574d729ff",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "0",
+          "bondWithdrawalFeesRetained": "18446744073709551615",
+          "bump": "255",
+          "cycleActive": false,
+          "cycleAvailableSnapshot": "0",
+          "cycleEligibleCount": "18446744073709551615",
+          "cycleId": "15526577804685430039",
+          "cycleOwedSnapshot": "18375909681718890374",
+          "cycleProcessedCount": "3015006865005967704",
+          "cycleStartedAt": "-9223372036854775808",
+          "floorUpdatedAt": "9223372036854775807",
+          "marketingWithdrawnUsdc": "18446744073709551615",
+          "marketingWithdrawnUsdt": "11334969356295191759",
+          "openClaimsCount": "7321953774166625459",
+          "openClaimsTotal": "0",
+          "sl8Wallet": "FQ52aSUjnLzP25p6SPK4rYRnnmFV2J724DqLbsPcPp9q",
+          "usdcFloor": "3593864909725903361",
+          "usdcMint": "LbMtffJMZppKRZNC2WnfdgPnT4i19YYS4pwTEprz6WL",
+          "usdcPool": "8pUpqWykc35fsJwtP8ZznByitqptbEFA2m3TeBGtPWbJ",
+          "usdtFloor": "0",
+          "usdtMint": "CaKsMrGiiSqw5pqhsCBYCuEhMRzMWmjF2ryAt9JZt9f2",
+          "usdtPool": "99zmXgcCk66pqyXr4XM7ck1ehhivPTex3qxM4s5Fk3iM"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "default"
+    },
+    {
+      "address": "AwXtYwvdv9R3vK8VGx2tbpZAw3oc1K5S48DTbcKUMQSf",
+      "bump": 254,
+      "data": "e4c452a562d2eb9845041cf25c04f22491596b500a7cc83a6ce0393acf07075824e1115ee2e6fa00c1d346ffa83a1dbad3bc6a7c9c2a8d63226046155b02306ca2afe1980377bb93cb5d42b9826dc902d61dc018c3289b05498f4f5d29845893c9432ada8a76e4e5d77f006e249e04d48632a9429fb4e9e03cf5c54509bf39580e409a29fe91b9e3562026e474966d5a96c8bd7b93cd3cb3796ca5dd2da0d44b29400ca926c9d1340000000000000000ffffffffffffffff1ab2f14f9c3de32c0000000000000000ffffffffffffffff510a72a5538624050000000000000000ffffffffffffffff97981fac582a7a630000000000000000ffffffffffffff7f010000000000000000ffffffffffffffff97cdd93480a854c50000000000000000fe",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "18446744073709551615",
+          "bondWithdrawalFeesRetained": "7168088317246806167",
+          "bump": "254",
+          "cycleActive": true,
+          "cycleAvailableSnapshot": "18446744073709551615",
+          "cycleEligibleCount": "14219175192111467927",
+          "cycleId": "0",
+          "cycleOwedSnapshot": "0",
+          "cycleProcessedCount": "0",
+          "cycleStartedAt": "9223372036854775807",
+          "floorUpdatedAt": "3234496698947580442",
+          "marketingWithdrawnUsdc": "370568763167345233",
+          "marketingWithdrawnUsdt": "0",
+          "openClaimsCount": "0",
+          "openClaimsTotal": "18446744073709551615",
+          "sl8Wallet": "6oCVr2Mc4As3uPQtut62dJfoNFpEBCMCnv75irZgcD9D",
+          "usdcFloor": "0",
+          "usdcMint": "5eQmb8ugJ9ZERtSZykUdCdAYZD4HH4hmRNa63qhF22X9",
+          "usdcPool": "EgrF5tGGsokYFWkFWzkKwtzg1z6knD84j81TNB8LzzLU",
+          "usdtFloor": "18446744073709551615",
+          "usdtMint": "E3cYLxsXzptAmtm5eTF4LPmNr6Namdm5Ks6sKTdEQDLn",
+          "usdtPool": "FWCyc6LJpkqFxtetT5HJi7KXEQENQheeEF4XaCPBDw4W"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "localnet"
+    },
+    {
+      "address": "6RvLbu1MrVf6puHd2mURFyL4WHtTbqsismdFtVx7wxf2",
+      "bump": 255,
+      "data": "e4c452a562d2eb98a8fb0ea0432489e0105f380928e6ef4dc431faab6d3184e3fe5a7ef1eec3c1b6437fad338b972467fbdca88fac5da5d4a4653d1a9d4e686430e11c43df7bf0b5caf027fc94538f52523a2f536541ca7ad823417c7f4baa5c2eaedcd279ad7e28b5d4f42c0fd7a452bfb6b87cfbcf7644dde99da976322e610e7171beefe8634088320c56e06fa4bbd43718ae26ae5160731ba6da212839d3e866c1fbbff435a2ffffffffffffffff4bc45464090db82d0000000000000080ffffffffffffffffe3503d77e84d077b0000000000000000ffffffffffffffff2e48d1c72f0829490000000000000000ffffffffffffffff83b1d10fa5818e4a00ffffffffffffffff2e0b0d0cde7360530000000000000000ffffffffffffffffff",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "5271753840122742830",
+          "bondWithdrawalFeesRetained": "0",
+          "bump": "255",
+          "cycleActive": false,
+          "cycleAvailableSnapshot": "6007929300434357038",
+          "cycleEligibleCount": "0",
+          "cycleId": "18446744073709551615",
+          "cycleOwedSnapshot": "18446744073709551615",
+          "cycleProcessedCount": "18446744073709551615",
+          "cycleStartedAt": "5372373951434568067",
+          "floorUpdatedAt": "-9223372036854775808",
+          "marketingWithdrawnUsdc": "0",
+          "marketingWithdrawnUsdt": "18446744073709551615",
+          "openClaimsCount": "18446744073709551615",
+          "openClaimsTotal": "8865140052330369251",
+          "sl8Wallet": "AAeiAhBaQY9KjLB5hFA9KYFe2JWWo4Ecxv2zuYPyxGc1",
+          "usdcFloor": "18446744073709551615",
+          "usdcMint": "CNdXhzAC3TD41tVtdZd1qrnobxNQEdsyR1QYMJqXrkJ9",
+          "usdcPool": "EfBkX2p8AwSYzcyqhdSaULXCjJ3r2Nf4bgSoxk54sJEK",
+          "usdtFloor": "3294397461410661451",
+          "usdtMint": "5YVEYg9QbwVngH1HS9MkEyRDoLARLj3Q5GR3mMorVeBE",
+          "usdtPool": "DEo8aicdCAXxzAZsjcMA7HT6qkwBZXdhF6sAR1brfDZH"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "default"
+    },
+    {
+      "address": "AwXtYwvdv9R3vK8VGx2tbpZAw3oc1K5S48DTbcKUMQSf",
+      "bump": 254,
+      "data": "e4c452a562d2eb98d6ec733ff6af8c5a705f4c514350dbe34fdcf002ba42d3691a4989b4c2104b4152e17a482710aa8b05ca910016b3692a07328152647b27acdfb366a24a92c4a4b800e53aa1204d88e1dd5e834d31d6aa76da0ee274c2f9b78c14b32f4877e9488bdf8ec83b4c31573d08c7a0bd6da1394fe4038250e6880590d5c2439652254194345b9b2ef8aa1229a6c1ca9686dda5a98e803f4b75843270fa94b45ee18cabecf2c5bdc6c001830000000000000000ffffffffffffff7fe4117974713066640000000000000000ffffffffffffffff417f0f7b9e8c29130000000000000000ffffffffffffffffd173fdb7a78160eb00000000000000800106d60b1b8967690b0000000000000000ffffffffffffffffc16418d2db5c2c97fe",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "0",
+          "bondWithdrawalFeesRetained": "18446744073709551615",
+          "bump": "254",
+          "cycleActive": true,
+          "cycleAvailableSnapshot": "0",
+          "cycleEligibleCount": "18446744073709551615",
+          "cycleId": "16960698754023650257",
+          "cycleOwedSnapshot": "822302245533767174",
+          "cycleProcessedCount": "10893183697894794433",
+          "cycleStartedAt": "-9223372036854775808",
+          "floorUpdatedAt": "9223372036854775807",
+          "marketingWithdrawnUsdc": "18446744073709551615",
+          "marketingWithdrawnUsdt": "1380789373063102273",
+          "openClaimsCount": "7234523115260809700",
+          "openClaimsTotal": "0",
+          "sl8Wallet": "AyXeQ8AHTw9qkMNYvXCsCzama6SswaJfe2pwpE81mwmU",
+          "usdcFloor": "9440038253765194476",
+          "usdcMint": "FTyNB6tdupj1KTFG98B9tF6dyCmRenr9BeFpkPtyAZNx",
+          "usdcPool": "DPGot9SgPUJBxXDePwccRUgzpHpQm6BbvQi4nVB9yA5V",
+          "usdtFloor": "0",
+          "usdtMint": "6aXqzvbd9X8GWk6jDKb7YXFBj4PeCujpu3Cfgv8Qa8No",
+          "usdtPool": "AR1PN8Crtf1FC9eadtU8dUZMxKfhsjppu7WKFCFisFZi"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "localnet"
+    },
+    {
+      "address": "6RvLbu1MrVf6puHd2mURFyL4WHtTbqsismdFtVx7wxf2",
+      "bump": 255,
+      "data": "e4c452a562d2eb98df1370532452a8672fc6a974047636829e4cfa0707180cff43ec0fe8588ad8c1368788d9d4d37ad7b81cd5f7eb88d37f8c90838d2ef990427b4eafd1197f5a64e81890d9ea9cf7f826196546f6dec56b359b2d5f92dcf3f6fcf0a018baace3cc5bc9965b1d9f7e810561e71f366a58bdfd64102023047aeff6c82d7fb17d011d2d2a75a01eb9bc86c2cd11cffd8140708c12af93ff08e360f413812e903449cb0000000000000000ffffffffffffffffa7ae69f6058114e70000000000000000ffffffffffffffffaa23fe309692a2870000000000000000ffffffffffffffffa38f16a71034af9b0000000000000000ffffffffffffff7f000000000000000000ffffffffffffffff50c5af55cbd8f50a0000000000000000ff",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "18446744073709551615",
+          "bondWithdrawalFeesRetained": "11218242442930589603",
+          "bump": "255",
+          "cycleActive": false,
+          "cycleAvailableSnapshot": "18446744073709551615",
+          "cycleEligibleCount": "789775677500933456",
+          "cycleId": "0",
+          "cycleOwedSnapshot": "0",
+          "cycleProcessedCount": "0",
+          "cycleStartedAt": "9223372036854775807",
+          "floorUpdatedAt": "-1795668488805044569",
+          "marketingWithdrawnUsdc": "9773535315112108970",
+          "marketingWithdrawnUsdt": "0",
+          "openClaimsCount": "0",
+          "openClaimsTotal": "18446744073709551615",
+          "sl8Wallet": "43Ju57RtuzpRKcqYYu3MyzJr8NvPXBfh1WK3Kemx5SLi",
+          "usdcFloor": "0",
+          "usdcMint": "G1o7HUfMmXPW9BYoqMMeJDFHbTLZ6y4cjKemyMXnjxbr",
+          "usdcPool": "Gd1K6e2FB3u32wxjWgoGEp9J8VUZAPFUL3uqkPB5Q1fR",
+          "usdtFloor": "18446744073709551615",
+          "usdtMint": "4frtDtrWZZq6vMUEM3sp8egfGmRnDBSLPPimqnZPuQiX",
+          "usdtPool": "7BJPMKb6zcUiScFq96ndN8MabCQ9jPjASHTGNHeGYiui"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "default"
+    },
+    {
+      "address": "AwXtYwvdv9R3vK8VGx2tbpZAw3oc1K5S48DTbcKUMQSf",
+      "bump": 254,
+      "data": "e4c452a562d2eb98409c1a25fa1b36ff7bb9f53135210562033e6f95848012216e9272fa7cc0f6b27c6d9300b745b0c775ce5dda3f6f914000770c4eff243dd359682c352b2a213ef937cbbe27e524be7b61f29bf0706848ac419f9b0adba7e55c8b566a628cf093a5f0b1072bce384e8fdb05e49f9461ab516009d256e20cd174fb661fd4dbb321176a2fea18c196a3d0fc0bc1c374aa6e048920ede8341c830210fd06a02294f2ffffffffffffffff6828b8b163fcf8c50000000000000080ffffffffffffffff79a196aba7412c5a0000000000000000ffffffffffffffff8eea204682485c670000000000000000ffffffffffffffff9878b351f4114c6801ffffffffffffffff27ab9fdc33b969460000000000000000fffffffffffffffffe",
+      "expected": {
+        "kind": "VaultState",
+        "value": {
+          "bondPrincipalOpenTotal": "7447907608123468430",
+          "bondWithdrawalFeesRetained": "0",
+          "bump": "254",
+          "cycleActive": true,
+          "cycleAvailableSnapshot": "5073790087605496615",
+          "cycleEligibleCount": "0",
+          "cycleId": "18446744073709551615",
+          "cycleOwedSnapshot": "18446744073709551615",
+          "cycleProcessedCount": "18446744073709551615",
+          "cycleStartedAt": "7515401619214923928",
+          "floorUpdatedAt": "-9223372036854775808",
+          "marketingWithdrawnUsdc": "0",
+          "marketingWithdrawnUsdt": "18446744073709551615",
+          "openClaimsCount": "18446744073709551615",
+          "openClaimsTotal": "6497640550782902649",
+          "sl8Wallet": "2aQHnw6FjnuQAs1NqTjuFMeQms4nrzjK8QA6x9SK7hvZ",
+          "usdcFloor": "18446744073709551615",
+          "usdcMint": "5MD9iDPser33j9w1zaGRa5pAbXgsGi1AD7KzcrZsek9o",
+          "usdcPool": "Hmqs3moET9FNDyB7FZQd2KsuineJaH9HQ8mxui9e7qZL",
+          "usdtFloor": "14265429324809644136",
+          "usdtMint": "9NiTpwVKspmevuqBhRJV3gU9S1VbMdPhxCMmRaj2yyzd",
+          "usdtPool": "CAm94MNNPXB6rBJt3936YkC9554FdPVra85SXv7fvvEL"
+        }
+      },
+      "kind": "VaultState",
+      "profile": "localnet"
+    },
+    {
+      "address": "BYrAaWwM8UMWYSwTHjyXT2PS8eENxhKNNvpgjYiqNLNd",
+      "bump": 254,
+      "data": "eda1cca02997e306c5ca5176ff1e04f0240ad96e7af77c6562c83806f1042b1faa95f99e4e0ea36bf595a9c79e55864fecd55c9c4f1ccaed1aa98cfc96f48b87be54f52b62409f298f608a003a761e8dbfec58221f67cc748b2741f6f904f22a5bb82df28fd7abe10000000000000000ffffffffffffffffeaa84233d8eec8d6000000000000000000fe",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "254",
+          "createdInCycle": "15476882731799062762",
+          "kind": "0",
+          "lastSettledCycle": "0",
+          "owed": "18446744073709551615",
+          "productProgramId": "AeggTvxFYXzxRWy6UmJxiAqbfsoW9TP1M2gL8fuD6JLg",
+          "requestId": "0",
+          "traderState": "HXfFS7tF8p9L93A64gAfXLxpZ5sSyD8q4sq7TDL7hHsN",
+          "traderWallet": "EK6FNLAoQb1YHm2Uykjdp3NwNsUMdgSnn6r1AVPUgaSN"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "default"
+    },
+    {
+      "address": "7RNMeAGefVXpWjWwvpq5CbfkRJogSVbn1HHKJZsBNjQe",
+      "bump": 255,
+      "data": "eda1cca02997e3064a2bf177556ac20e72c63fb1753dc42dc9ae193d7244aba0b61c5f6664802dca5bfc80846910a6554e357cefb3b9d79b75c4d3e45a71dd58c66eb478aad1b8b5aff420a776668578b88c7eedebc40d4d96b59af843c319e44aecf21efb83d3bafffffffffffffffffa5cdd83c8ee624d0000000000000000ffffffffffffffff01ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "0",
+          "kind": "1",
+          "lastSettledCycle": "18446744073709551615",
+          "owed": "5576281833611287802",
+          "productProgramId": "CqrFmztd59CgPzt2dhct39GQX2DUea6FwhGKMmjj8D5j",
+          "requestId": "18446744073709551615",
+          "traderState": "7C5R3bFPQcszCfeQA6G8n8ZQry8dLzVGmzyd2254y92k",
+          "traderWallet": "5zY2vqvYtUkXbKDvZ3cfJ3jyKSRPGVEnHyaUYoChyMuK"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "localnet"
+    },
+    {
+      "address": "7nADBoroza6YbPCnGyhZAngQ8uxi4suBCPa51yk83VUT",
+      "bump": 255,
+      "data": "eda1cca02997e306e3a5509622996bbf4402028357a6e6e5764e90fdf7d575e8c2f46fa6b117e7e75502032b85157737b651d6883fb05a26373692f9cb3c7c1f63c5490ed5d202857efc49cc77796061a4e2869d42e3cbb10a14305c5a60ed30fed5bd59d41b58e24c5e2be36dcc3bdc0000000000000000ffffffffffffffffe6dec350ecdaea5400ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "18446744073709551615",
+          "kind": "0",
+          "lastSettledCycle": "6118943752238391014",
+          "owed": "0",
+          "productProgramId": "9YhVi1MUpdD81bDgMsNwN9t1TrMneYxSw9K5JWLWZfr1",
+          "requestId": "15869502484304846412",
+          "traderState": "6iqSBDWjeMry86yMwqMRB9u9hSRDaaYzPnp4ncoGqyKa",
+          "traderWallet": "GKdkerKb7Pyj6164zTripiDiMrSrcyXBnaNCiE9aiYrz"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "default"
+    },
+    {
+      "address": "DUueraX5ajukAa21Ba8BmSEPG6u7fwUbbg7vwKBochi9",
+      "bump": 255,
+      "data": "eda1cca02997e306b7f7854655828ae6b48a0b74bff89a23f0f567b1161f644575d6d8b8a89f6aa3d81b6a009d822f16929d116238050d7b6a2d5ad0ff778ede680df4ce609cd2e2f59e6f10626f17b5b1d11c58e1ee227727430049aa2a73973bc4c98347ef66c60000000000000000ffffffffffffffffeac8cdc98f3d9589000000000000000001ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "9913897842501339370",
+          "kind": "1",
+          "lastSettledCycle": "0",
+          "owed": "18446744073709551615",
+          "productProgramId": "HXo1Kzcv6JzUoJanLUnXYVkNXsVHicAwYqGbRYd92qPb",
+          "requestId": "0",
+          "traderState": "FYbJreJ2EUoFgkj6UGK6rLWceUt3PCN5WseKGwdJy8CR",
+          "traderWallet": "DP8WzkcsoCr3KQ7b3ZZ6PS81Tn8G5pQykfamED5nFKK8"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "localnet"
+    },
+    {
+      "address": "HQyzZE2YJncfEPFxCQ23PL8V2jt91gydJsiwgf7U9qB1",
+      "bump": 254,
+      "data": "eda1cca02997e30686776a56fdddde1927d68f2f1ea307a31312c629c1e4bbe23044c5cca1431fdf5a35328f57857df871109f2ec9d40248d7820aebbade9d6c87d738f98e43305b7914b81718b2f12b586430d5d0b9a396aa9183589e39af6a734c415cb69d32b2ffffffffffffffff2b360fcc6343d26a0000000000000000ffffffffffffffff00fe",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "254",
+          "createdInCycle": "0",
+          "kind": "0",
+          "lastSettledCycle": "18446744073709551615",
+          "owed": "7697288809033971243",
+          "productProgramId": "99ef28YNdo3aaN8o3bYqEGuaSUkXNwHxnhmGVoynSseH",
+          "requestId": "18446744073709551615",
+          "traderState": "758jyWgzGmLMkPm9YFZziFzPuVdY391vEfzRk3JZ7kpS",
+          "traderWallet": "A3uF6i5geYGJfbGif1Mw2SCc9fy2P4kUFaJC9LijDCVU"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "default"
+    },
+    {
+      "address": "4xWmbriZ93KGqkcgJyxdL8yoh4B4K23YHgaMXQTg9ywN",
+      "bump": 255,
+      "data": "eda1cca02997e30613b3d36b0c06281e49f69cdd828e48d226ea374574230b64b9678aa70ffc263d668a60b8c7fbd00e3011f99ede1e2adb175f079c0532a8c07da807cf3a4d94b62fdaf56b9d7dbd227ed5ebb9dac4beb862f7a872087de3aefd342f7f17c58ebf6f5b3f1c09f2ac370000000000000000ffffffffffffffff641eabfe086097bb01ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "18446744073709551615",
+          "kind": "1",
+          "lastSettledCycle": "13517378398324465252",
+          "owed": "0",
+          "productProgramId": "4Dooyh2fDpbYNVCSGaB9NKnD3UeSL9gNi7dTmuuVT73c",
+          "requestId": "4011847489022810991",
+          "traderState": "7uGy6ibKbq5RA3uH6ZT9MC5z7Z3weekPsquvKt8sx6Yd",
+          "traderWallet": "2KunYFiajeL1viS2e1nhFms7rCrM7irpwaVo8iDPRHjS"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "localnet"
+    },
+    {
+      "address": "E4vbTtdjJuFF8tKpfLifeXRwaLWauRK7BGxzfyPc4NXG",
+      "bump": 255,
+      "data": "eda1cca02997e306a68c1f0a2c83b9672110f20f44a78c76e50d53b916e2752af86bc66aee3998ef37f51825b8df116ff4ebe151f1ecf1e49eb39d87627a00b9ecf4bed17268587d77d0dd5a2ea0ecb0a8199641f5fbec18109fdf470c2207a5134f52045adb01ac0000000000000000ffffffffffffffffd93fa218bfe0574c000000000000000000ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "5501112581213011929",
+          "kind": "0",
+          "lastSettledCycle": "0",
+          "owed": "18446744073709551615",
+          "productProgramId": "94iEkFdnMs7LgDnrtsinVg7iu2YsLpMJxcesL7zAShqM",
+          "requestId": "0",
+          "traderState": "4mSBnqp7DS3DwMNVcJ2UbXuAgXJv9vAhPEfgTR3PVgEG",
+          "traderWallet": "CD8buMoYQL8QUeUHjrZuytWQ1pXg2akCDPVFwU6x7Myp"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "default"
+    },
+    {
+      "address": "GUZiTT6Xj8SQc89RevEFaaENLSot4FKiV5HTvkjstALX",
+      "bump": 254,
+      "data": "eda1cca02997e3068038772b3d3ccc0f4fb094ac06aad22d42936e6e31238b80b2b2263030fa106735bbd9d6acfdc268c186fa21aa4488c37a3083ad0f67cd76b1e5b82543cc7430da81023400ee9d82dc4c7cecabf787474fd617cc75473fb0260e326564752879ffffffffffffffff89cdc6dfe9b9c0330000000000000000ffffffffffffffff01fe",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "254",
+          "createdInCycle": "0",
+          "kind": "1",
+          "lastSettledCycle": "18446744073709551615",
+          "owed": "3729184905595637129",
+          "productProgramId": "FhwyVTczcdLCs6wvp9iKAKsb96LXzJBhPESSSmoGsUCp",
+          "requestId": "18446744073709551615",
+          "traderState": "4ckkApSZtQ3gLYSvs49gHZ3UUPzvwBHdYyaZYB8Htxzs",
+          "traderWallet": "9dX8B6bmGfnVGWnMj1Y9Nd9Yn7ipwLAM5SiRhqwSZdTc"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "localnet"
+    },
+    {
+      "address": "3xhNKHtuNdPxDFv9jDZ1JLFYvFgqMuAy1MkD8522o6ZP",
+      "bump": 254,
+      "data": "eda1cca02997e3069d8e554ad5c438a626039cbc80147c5227bf1910b5427bb0a1d507951954a862e78814b61fe37a23e1474af4ba7c54c27c6d096f7902f0ed6d34effae637f3242f731f2b6b14581bd7cb800507224e3b809e879e281a2f3a30af4f25b66208280935a460ddb349230000000000000000ffffffffffffffff1555134e28262f2a00fe",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "254",
+          "createdInCycle": "18446744073709551615",
+          "kind": "0",
+          "lastSettledCycle": "3039690228048811285",
+          "owed": "0",
+          "productProgramId": "4CDycTwgpB2K9H9aGt9FmXnPSXgEK2tAd8GHPSkGAa1D",
+          "requestId": "2542761228017874185",
+          "traderState": "GaoXfxwrWnSZNkT1z99pjufCT86HFa4eLTETrhztVf1V",
+          "traderWallet": "Bc2tYgaCTynd3FvDVKFPRWvD6K4zwVR5nK1fRNj9WRx5"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "default"
+    },
+    {
+      "address": "7brT7cihu4551jMYEt27LYc33Z8J4EzfT5LFMWP18Km9",
+      "bump": 254,
+      "data": "eda1cca02997e30696f5fd15ee95d3a0ad13846e85a87cfbcfdef4a2d9f33f0875e15c7b38e035eca45b58aff8a38a3d6e2c852bfdefe0f81479fbd06d548dbddd1883d29622dfff9f47e7581e877145f8f1a08995b27c8c4b08b6ecec254a72ead6e0bfed3792530000000000000000ffffffffffffffffce38a00fd18aed92000000000000000001fe",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "254",
+          "createdInCycle": "10587270929532860622",
+          "kind": "1",
+          "lastSettledCycle": "0",
+          "owed": "18446744073709551615",
+          "productProgramId": "BimR8C32LxLiQRKWECYLLfFaRfVKXgEafioF788gYBVk",
+          "requestId": "0",
+          "traderState": "C4aegXyUZf6qbs6wbte5Ley9CUXhourraLqdBTAtNeKY",
+          "traderWallet": "BAHi5XjFVCR28Xr5UcprwP6KXUBZhPbvoCdtsdVXuMMM"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "localnet"
+    },
+    {
+      "address": "H4kRRMytX7gxnJ15Wsf1bftMM4oKvn5ainsTvvsUSxqk",
+      "bump": 255,
+      "data": "eda1cca02997e306ce44f37645c2c39508fc573af78ad03c976fb7b652556cfe7cf51aae8b1fd95b07dc0122e1fe5ea71a0c49d77cf27182f4eae0a881addd97a513ac797121f348a754cfda4c62db1f3464a08008370a5f24107fa54edacb6abd0cf4a74ea254a4ffffffffffffffff7374b0771029b1e20000000000000000ffffffffffffffff00ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "0",
+          "kind": "0",
+          "lastSettledCycle": "18446744073709551615",
+          "owed": "16334882474153768051",
+          "productProgramId": "CGC6RwqKAZJDex2Y2sqcNSKdDz6WH5KYPXmqsgyE9xqy",
+          "requestId": "18446744073709551615",
+          "traderState": "XgRmBCXA2LvyE2t1MG8FVz2y77u1KDQNEcBdwZbVcs9",
+          "traderWallet": "EtBy3t4kDqXRtXw8tFhtBvPN9kuAjUBqRcuVWQsHuUug"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "default"
+    },
+    {
+      "address": "zAHAXnnt2yijK4ouyMy28vJyoED2rrWJpFiL1yNT5Z3",
+      "bump": 255,
+      "data": "eda1cca02997e306a29e46dad792c9e1926a74c6ac843f2fd985d9cfbecc1e21d90ac6adf2b43ec14583352b65a267b3340ea413eb002d40a3500aa87b7ddc788e1738415e658929d0b395816cba2df667e59af8d612e9747ce6bbd9b84dc71490ca5b4fce82be2dfbdac32e9b983a430000000000000000ffffffffffffffffddc2cb5c4ec9548b01ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "18446744073709551615",
+          "kind": "1",
+          "lastSettledCycle": "10039870807717167837",
+          "owed": "0",
+          "productProgramId": "F3gdKLNiPibnyt5C7L3L9borfWCxWuLkPuPiJACmnztt",
+          "requestId": "4844352141462330107",
+          "traderState": "5gMAyFjAZP3rKmvDsZUgj1fe4q7xFGdhHxKXKrMBYh2Q",
+          "traderWallet": "Bwo2cbDu1c2hSnhTtffRXtMZeQ4bxV4vWGHtHUyrLskt"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "localnet"
+    },
+    {
+      "address": "FT1awPAWyqRsiAkjh9c6AJ1NpE2geMK4Xhx4ofVWu5Cf",
+      "bump": 253,
+      "data": "eda1cca02997e3068ca5d10e45070d8445ddd0223dda3d411a25826ca451cea74cb8abb883c4030800dfb019ee0893ccbb6caace94d85b7e2f88b184c3e738c02d7acc78564ff3ddc74797af3bc6e0104f69c89f09f37dea3a8836bf94f555739ba5e3aa57d858540000000000000000ffffffffffffffff774b70d98535899e000000000000000000fd",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "253",
+          "createdInCycle": "11423720778796911479",
+          "kind": "0",
+          "lastSettledCycle": "0",
+          "owed": "18446744073709551615",
+          "productProgramId": "EQuT2E3bBtFtKHYRQcajAqrduoPjsrV4Sy36cfEcAo1d",
+          "requestId": "0",
+          "traderState": "14QqBWGhf6eDdWib8gEW8uFz8i1CRf3B7mzShnoEB17a",
+          "traderWallet": "AU2j9nXsGufbCGYtwyBwfMAoGg1X8nHsN8ChQsmpFB11"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "default"
+    },
+    {
+      "address": "FhdfEK3qtkKeqPW71JcATBxTijYgmNRW1VoCBFi3bYPx",
+      "bump": 255,
+      "data": "eda1cca02997e306169bb097b81c99f3470864462ede9e97560c8e02a86b820340ef1fb261a6dc723380477f6ad12fd5865d81e29f96dc3bce680ab63531ea0d83e2e514942ec4794416331b092141ef159af6ff76bd8df59f3c44882a35fc14abb6ddf7b1e70e2effffffffffffffffd953d03cc7efb9990000000000000000ffffffffffffffff01ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "0",
+          "kind": "1",
+          "lastSettledCycle": "18446744073709551615",
+          "owed": "11077148397492261849",
+          "productProgramId": "5anMhfFDQY1StZpS6z854iREpkJV81ikfj5KfbLfwTFj",
+          "requestId": "18446744073709551615",
+          "traderState": "4U3F7vkpVExWhYMdxoQ6hBKh3SoiE1KMbN8qLa9bf2xG",
+          "traderWallet": "2XFfQgbJv1oefoifvTfgCqu16i1FZX5NC3KV8VRRc2DX"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "localnet"
+    },
+    {
+      "address": "Ex7cjPcSNbRvcrhyv2udSeFN4txpiWkkdKwVRtoK4uoV",
+      "bump": 253,
+      "data": "eda1cca02997e306789cef854f44b0a679e7ae2008e8824a89d3708c351e633c56b9a6b8b1ff015c8212606cd49050c14ba24c04eb93caa051d8cb0fe0da4e3c08c10c9f46e30d29ede0fd9848221e32420b94a2637b52913dc936cb449ae4587f7b43328193474d576c4a8d8f042c840000000000000000ffffffffffffffff8a5837ff8653de7500fd",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "253",
+          "createdInCycle": "18446744073709551615",
+          "kind": "0",
+          "lastSettledCycle": "8493317786539874442",
+          "owed": "0",
+          "productProgramId": "H1acDdC155AGaLeYZuPigyibHzHNZGs2HRg8SGGdvjhn",
+          "requestId": "9523992326579055703",
+          "traderState": "9kkFgVuCpSiZQkbbLvWzN8F4rsGhryrzoQgyPrrmNia4",
+          "traderWallet": "97pifgj1aXM8sMAT4B6Xt6YvFDwmX839WHVy5amXaH2T"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "default"
+    },
+    {
+      "address": "31NDnUHsYopyzXgBoesB6zsDFptEXPQ8SJG577KxMn7t",
+      "bump": 255,
+      "data": "eda1cca02997e3067831079856f7af1ebaeba5f76941ecf4e90f70bb4d98dd9e18937344ed972bdb555097b4ec637f4e6e97556d727179a0d53b630c3ef6829101169927ff88ac6deddac2dc1d9339caa3275b366d994f36aff6452313dc26f6a4f5d94b952a6c310000000000000000ffffffffffffffff9eed6360b7ab2acf000000000000000001ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "14927932718957456798",
+          "kind": "1",
+          "lastSettledCycle": "0",
+          "owed": "18446744073709551615",
+          "productProgramId": "H1V6gCJzRmJb6458GaRDJx2QBWoeRVNzcpWNfnV3bDnY",
+          "requestId": "0",
+          "traderState": "6k2vzGgmz15EMpvkERWgUX4LhRPYW8mSdYNSUmFEUASx",
+          "traderWallet": "96BHaVd7LqDhkSwWii2qFaCkmxQMD4f9diJdL73eFdY6"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "localnet"
+    },
+    {
+      "address": "38kNQrnyP1w6nVNheqHbyK1tWTQS7r1C3oZKsh7KQgPW",
+      "bump": 253,
+      "data": "eda1cca02997e306c45d9989e7d45979fb257e76ba56579e69a5dad453e8a487f3e68367ebece048b2d34a359d85a8e311d72c7519a1c1bac6c2d0e0b7adccdbc33d8a67f901a254ded1056ebbd015f5ddd3429720732e31016559383b2af90fa45c64f126779d74fffffffffffffffffdd1bbab511dfef90000000000000000ffffffffffffffff00fd",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "253",
+          "createdInCycle": "0",
+          "kind": "0",
+          "lastSettledCycle": "18446744073709551615",
+          "owed": "18013867796139332093",
+          "productProgramId": "FznNN4gG9Uuj5YbgzryL2PAz1PtpDQPHc5zcD96kRivX",
+          "requestId": "18446744073709551615",
+          "traderState": "D34SHrE4sdBf9VBnQiG4g1Gahg8CJ6gjKvDtDbqKz7TH",
+          "traderWallet": "EDXgxLcc8FmqWuGBAqLoRhgSmZic6h3snb1SYjC25tj9"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "default"
+    },
+    {
+      "address": "GXvVcPmqccRaVCMcDEfSF8BMfYxvD3S39srUx7Qb18uZ",
+      "bump": 255,
+      "data": "eda1cca02997e30678f97d6c5677bce0d6bcf9f946ca3b12e91d2aada16d849921c3bdc528af466b986549f6cf9ead2a1bc8084fac1c8771d017d5f1902d55a3faf4fc119ba96df97b0780dd1734c88b5560e8e601404aaa2ae4178f9f77d52daa1fac573322149ab3bca6cf66b440390000000000000000ffffffffffffffff62325ed9421dfb5701ff",
+      "expected": {
+        "kind": "PayoutClaim",
+        "value": {
+          "bump": "255",
+          "createdInCycle": "18446744073709551615",
+          "kind": "1",
+          "lastSettledCycle": "6339693073405981282",
+          "owed": "0",
+          "productProgramId": "9HFnQVharqJQTJ2Q3XadTFGM6t1PqHYP3WHffZ8DUdKX",
+          "requestId": "4125495612334849203",
+          "traderState": "BFtYvsPNrwnwjTJuTgYLTmfyeJ3HwKnC73vsiN2T8iPa",
+          "traderWallet": "99EaHacjSH93GsdcjtRwFvYLaQR9ubYTcHPePhci6vMx"
+        }
+      },
+      "kind": "PayoutClaim",
+      "profile": "localnet"
+    },
+    {
+      "address": "DoiazSCBR1pq5f4MGPGgnioWKHdtR6Xu5ysad49zXF4x",
+      "bump": 255,
+      "data": "d283734428424db3956d388848e9cddd9364ffaf8d367004d14b1f80fd8b39d12aeb22dd36204dc5ffffffffffffffff2cfa5d50e908c33e114af9a94903b4ec0521a5105585c6491ff1f0719b0a2eb9000000000000000000f8d00000000000000080ff",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "255",
+          "createdAt": "-9223372036854775808",
+          "depositIndex": "18446744073709551615",
+          "depositor": "B4JLrubQs1H8HX8TpuNNyHakuXV2QjgqBJ9yKL7xGr84",
+          "interestBps": "53496",
+          "mint": "42aN1wYLvbnA3wrP1iwVzCrcpfzme7NH4JccaaNDvGWc",
+          "principal": "0",
+          "term": "SixMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "default"
+    },
+    {
+      "address": "kB89mCGhCJD2QeCKby5TBG1nSBgZtozJaN4kKDzBUCF",
+      "bump": 253,
+      "data": "d283734428424db305fe06cc74720157772242d97090938d6036e5bea3d84559a5b3859e8a163f8b633d159f16672f27696e6566313ce649501d7c964842bcbc0fc387e0d437e372f798f7eaeb14611affffffffffffffff010000ffffffffffffff7ffd",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "253",
+          "createdAt": "9223372036854775807",
+          "depositIndex": "2823588838240501091",
+          "depositor": "QPhehwAyVPDdqXKbxLP1reQ6rEBXrfXMZhom9s64AAv",
+          "interestBps": "0",
+          "mint": "86ZShgQqctDqu5mX2qmgu8dFpw1Rm8GXXD2nAktJouG5",
+          "principal": "18446744073709551615",
+          "term": "NineMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "localnet"
+    },
+    {
+      "address": "6gHDZFkdCTYSWjbxMy2Xnk3QQUKSxNwpA182d6BrU81K",
+      "bump": 254,
+      "data": "d283734428424db34bbd14c99b48bc7fc0a981129f1cc013bda63a91b735cfa51f5ecfe55268d6bb0000000000000000e1f7037f88e0e896ff682707e9c2c8699f7e8c5b15289ad3a11966f68bb3be446c1c1b70fa17554900ffffdb2e2ee79f67cac8fe",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "254",
+          "createdAt": "-3978253384352387365",
+          "depositIndex": "0",
+          "depositor": "66eoVwGgwdUfnezz1ugDjcSsK7gAiHYB27GJLJgnaq4v",
+          "interestBps": "65535",
+          "mint": "GD5C9LaGmuEQzHj12n9uFSYShaJkudgkzxQNrBhig1jR",
+          "principal": "5284156102179232876",
+          "term": "SixMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "default"
+    },
+    {
+      "address": "FUmRxzDt8cUdJ8uopJc6PFahZ4NigD2X6AZz1NQaqCpv",
+      "bump": 253,
+      "data": "d283734428424db3969ec8374b560277fc5b694a293f4298504501eea207c82aa0fe430452cc90beffffffffffffffff772a47de0df7315eed3033e0b3f453124ba5c1de2219b572ec68d118270c107000000000000000000181eb0000000000000080fd",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "253",
+          "createdAt": "-9223372036854775808",
+          "depositIndex": "18446744073709551615",
+          "depositor": "B8xan32AoaqAMFuF4kczzs3gN75cgLgZam6S6tfiZY4d",
+          "interestBps": "60289",
+          "mint": "92AujygAQCmCCAgGTKAEa9XctcHgHb8dxM6Z12PuCTbV",
+          "principal": "0",
+          "term": "NineMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "localnet"
+    },
+    {
+      "address": "2YVqp6cRfik7sCjiW5UxcXuANeNDF2eh9xwhTQTNzVr1",
+      "bump": 253,
+      "data": "d283734428424db3e05c53368cfc134b14a3e59583c698b5c1e20fba47985aea4708debdda16dc20a4d33dc2b3d088974d56ad7308a243f7d2e6d3c3e0d7b3dbe5d6b0662d6ac23d988ff0905735a862ffffffffffffffff000000ffffffffffffff7ffd",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "253",
+          "createdAt": "9223372036854775807",
+          "depositIndex": "10919206767036322724",
+          "depositor": "G6oyfmaFzbM3HhsT69aKNrpizgGjvQ7YzZpmeQPv1z4X",
+          "interestBps": "0",
+          "mint": "6Cu3wprJ3TVVWRmMzuhXGcgtQfij32yS7Zj9J1DCRYt9",
+          "principal": "18446744073709551615",
+          "term": "SixMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "default"
+    },
+    {
+      "address": "CUzdvdXkCtjYcnY6DbghFQ6Np5EjDzieSbigMMaHL7nU",
+      "bump": 254,
+      "data": "d283734428424db38170bbc01803395cafca06aed703f0fd797f007492eb0089eb18b69aee7b75df0000000000000000abed94e00191f3d1265041c89e8f22eb2a6db253716f66cac9edec468a8574c9f3c5cc06081bd96001ffffa056dbb7fe760cecfe",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "254",
+          "createdAt": "-1437643344659655008",
+          "depositIndex": "0",
+          "depositor": "9iHJ7PLg1QSi5qPgWevCYJWXaScTXVsQwP96N2tgHA5c",
+          "interestBps": "65535",
+          "mint": "Ca8qQiwQUmYq8LibV7dWFFYrWHopes2KyX9vDCX4DePA",
+          "principal": "6978638818875065843",
+          "term": "NineMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "localnet"
+    },
+    {
+      "address": "28fhandVE1cipSqSSU7KSa91KwcDxc1gauCt8VmTyyiM",
+      "bump": 251,
+      "data": "d283734428424db32dec487eff02b98a47941e2354a647e70cd658acc79a0eee1f7d9a002eefc410ffffffffffffffffe3bb8337629810305e6abca2a06ddfdbc566b90b98f5949fea01d01f6d69661b00000000000000000039e50000000000000080fb",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "251",
+          "createdAt": "-9223372036854775808",
+          "depositIndex": "18446744073709551615",
+          "depositor": "46GKMXsdD34K2UtbF8rnTC7zgE8FyTAayjNcLrtT7Gfh",
+          "interestBps": "58681",
+          "mint": "GKyPJJZVo9ppMcJbzBDGehk4uvDvqHynqhszTneyjNMp",
+          "principal": "0",
+          "term": "SixMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "default"
+    },
+    {
+      "address": "BncyVZdrfgSAJUfbaFahkjqaHtk59s859fPt9jFZUQyn",
+      "bump": 250,
+      "data": "d283734428424db3a0383d1e5f4168398fbd77b11ac420954b7a07a7cbbd368fa9ed5b85dc47eb3c95d02293af008b434f9130179911165f5e92d0338a51f4d20c17436661f420f7c891690ce716bff8ffffffffffffffff010000ffffffffffffff7ffa",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "250",
+          "createdAt": "9223372036854775807",
+          "depositIndex": "4866984576391762069",
+          "depositor": "BnRyEJkwEYvy96TobF3dbhR491rRt5Bv8dj1ZQDgKA7V",
+          "interestBps": "0",
+          "mint": "6MbcZ9AVaBRvDdn2CKiSdx3Hi8Gzn33UsNf63PT2BGBy",
+          "principal": "18446744073709551615",
+          "term": "NineMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "localnet"
+    },
+    {
+      "address": "31k5nTDhrXxwutgYot9jovVJcET7TtjoYrbSYqXU6466",
+      "bump": 255,
+      "data": "d283734428424db38205d591a33780d5501885deb74b2e359633afc8e84064d2cdbcb6f155d37c860000000000000000011d360cfd20f0e7405222545ff7c106acd74ad697ed607552cbeb13eabe62f4f47496a062556b2400ffff437282eb553c5711ff",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "255",
+          "createdAt": "1249533761339683395",
+          "depositIndex": "0",
+          "depositor": "9kZAK6gsXxQ7LjiGbFmihbzrpiBogn7YcWuSBzK79ECM",
+          "interestBps": "65535",
+          "mint": "5MF3g6wQTHMzEGzsbRyh5TDn8ZkbX8hNg7EazbZqXKh",
+          "principal": "2624285089962816756",
+          "term": "SixMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "default"
+    },
+    {
+      "address": "39Jmv8fZSgmAeLtepMd1haE6jems7X1pxfkdjv3Qa6kh",
+      "bump": 255,
+      "data": "d283734428424db3c24581155bfa68ddf8e12e7d73aa6c6ca14e11b2177e4c46d71d2110a7ef527dffffffffffffffffe0523dd076134fab966072469ad53e6d72b0bcd39645d5b131050d7d1c1b303700000000000000000102170000000000000080ff",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "255",
+          "createdAt": "-9223372036854775808",
+          "depositIndex": "18446744073709551615",
+          "depositor": "E5MZfoyLFfkqboCfZX1Ze8WpGQxUP3FbQFvMDm2YENgU",
+          "interestBps": "5890",
+          "mint": "G6f4RhCVpZiVxHGRBGt3C3tS9E4H2nEEz5Mcw1azacgW",
+          "principal": "0",
+          "term": "NineMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "localnet"
+    },
+    {
+      "address": "4jdbCp5jnN3NRdRiCJWKepr9PtFHSBmERbox7ixKTJW4",
+      "bump": 254,
+      "data": "d283734428424db3e970de52dc838041a17a2d03cb69e998d0ddeda695d99f8e3da30181316c43f512ef2664ec09ce7dfdacd3c9ac8106a45d9df01ca5dc529d4e99959101c26797a7127f8b99b92a69ffffffffffffffff000000ffffffffffffff7ffe",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "254",
+          "createdAt": "9223372036854775807",
+          "depositIndex": "9065194010840592146",
+          "depositor": "GiFpGh7JmcJUveQzGh2ynHpqqG8mPeu7AF7CfLwRQceG",
+          "interestBps": "0",
+          "mint": "J5EzpUNK1vymYH2dHbnGWp4B2G6PRKPEVHEi393Jee5v",
+          "principal": "18446744073709551615",
+          "term": "SixMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "default"
+    },
+    {
+      "address": "AGdGjFgjynLxH17XEiyoGFX5QqZYt5RDgUwPhsd8tuso",
+      "bump": 253,
+      "data": "d283734428424db36c30b68c1fe00d0b2a1e380db3eae1aea97e6dbc65575e605f1595d327ffffdd0000000000000000140667cd6a3cc006e8833fcbfab6f380536ce89eb7f0e8a88fa09005ef58d4f7469298f84334c1e801ffffc5dc7cf39204ef77fd",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "253",
+          "createdAt": "8642131239144053957",
+          "depositIndex": "0",
+          "depositor": "8HL7aeJxMg1YQTUoM8HuAcTNiHUtPwLymDSziXCvRUmi",
+          "interestBps": "65535",
+          "mint": "2MApW6H1hGwbm2CFuxuazvppi6GvSTmDGHCY95aiitF8",
+          "principal": "16771743953842639430",
+          "term": "NineMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "localnet"
+    },
+    {
+      "address": "7cHrKDJ2aBva4AZkA89G5Vgpby28PKcUAFXjLMU6HWrT",
+      "bump": 255,
+      "data": "d283734428424db3b9412c8dccf492f2e2aaa0d4efd71a0118dccb276ff0843c572299ae8842672cffffffffffffffffe9d068ca69d58115a42aedf9564b906c32dec49b35ced618974f77148236dee4000000000000000000f8c70000000000000080ff",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "255",
+          "createdAt": "-9223372036854775808",
+          "depositIndex": "18446744073709551615",
+          "depositor": "DUA4jRjhWwqbt2BUDGGRSEjwhL7w6TS9yTPW8VCRxgYs",
+          "interestBps": "51192",
+          "mint": "GjiK65SeCSqCGZnBkQUJdeatFnxSLgbFxMwFy7ENKd1M",
+          "principal": "0",
+          "term": "SixMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "default"
+    },
+    {
+      "address": "7o62uatGsugo2h3T9T2y45cwwTU9AQXEmLk64G335xBy",
+      "bump": 255,
+      "data": "d283734428424db331fe19dd749eb9d961b63bde661da0e77b51d0989ddd9595a16d5e5a6a9c500452589d06f815dccd146c8f13683dcc560d5b190e0dbf4578e57c947528aa5f64619c15d95cd83937ffffffffffffffff010000ffffffffffffff7fff",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "255",
+          "createdAt": "9223372036854775807",
+          "depositIndex": "14833755427658618962",
+          "depositor": "4N9hv5fbk7Z9kFLi5uiGRutjSMW78zCJRY6UPGuc9U3M",
+          "interestBps": "0",
+          "mint": "2NjAWeyr1jVhGLyFgHgDVTWmJwV2pe9uQAy8czL3mD4z",
+          "principal": "18446744073709551615",
+          "term": "NineMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "localnet"
+    },
+    {
+      "address": "7fiKDyqpmvoWVbgHDdG6NahfBDPmjeB5rqT7ymusxNCG",
+      "bump": 254,
+      "data": "d283734428424db3c9268e6246103c64d0b014a9eb1c6423a721aad52c5bd5d3187eaf1b1e67ec6e000000000000000017283c79aa26cbb62f695cbb02e1869b40edec992987d0e9a444b93b2959f80745417bde2ed3391300ffff2d94f596cb4e25e0fe",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "254",
+          "createdAt": "-2295341798757395411",
+          "depositIndex": "0",
+          "depositor": "EYD3hYyyWDUhiQd6vVuCA2XpsHiTuThYDfhsM2gVNu33",
+          "interestBps": "65535",
+          "mint": "2ZPxom17H5Ysa2REvbYo1n4nvJXJrtLFrGhHzVt1wL7p",
+          "principal": "1385370558647714117",
+          "term": "SixMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "default"
+    },
+    {
+      "address": "EzuHvbw6mBg8v8pWCs3LF1Gg8MaZoNz5qaG7zTdgSZ3y",
+      "bump": 254,
+      "data": "d283734428424db3a155e797ff1d5f56483d3e7eab929a8e3326ee6e537c449fca3fea2f0d7d5cc2ffffffffffffffff0251701fac1f819f771d98f647637a91d779573cca0fd3754775a8923e7e98ee000000000000000001bf970000000000000080fe",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "254",
+          "createdAt": "-9223372036854775808",
+          "depositIndex": "18446744073709551615",
+          "depositor": "Brncc2GGWecS5Ho776kB7aGaEnvsSBg4meeLvGevKz6V",
+          "interestBps": "38847",
+          "mint": "A3qhHPB8EWygZPdruktpde6uv1Q9Xbv6sqoAPApFSHB",
+          "principal": "0",
+          "term": "NineMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "localnet"
+    },
+    {
+      "address": "FUEmcs7rJE6RTd13nXZLWRRrBhznmbJsBZ3PqApomSsQ",
+      "bump": 254,
+      "data": "d283734428424db37d491aed8182a54da5a13a61dccf45031a1a5f593a0f4b1f89863b2a3b6f0d6d133a96e8b7d23c70c0efda991c2188d54ace20473d68229279339657b3d9b6a468170e7663c3dc0cffffffffffffffff000000ffffffffffffff7ffe",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "254",
+          "createdAt": "9223372036854775807",
+          "depositIndex": "8087570718173575699",
+          "depositor": "9S4cmyYVu8LE2uFcRKjFmCd3GXSdHNtmJdVxTJc6Trgt",
+          "interestBps": "0",
+          "mint": "Dz9QYhRmqFRU8U4fboCwLPTvd1BhWtuKLxyXdak1PGsD",
+          "principal": "18446744073709551615",
+          "term": "SixMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "default"
+    },
+    {
+      "address": "AhGBxwYg7aPjNfdX1Y9wDciD3hG6MhtDLKLPn77ayWcW",
+      "bump": 254,
+      "data": "d283734428424db3a2b468b971aa0b2560b9c17e02da6263915ed08003683cadbe44b6ebb05b7a130000000000000000cf761599c5189ff1e6373642daa619fca9304f28982d50480f5b38920152f6864b5e9c03fa81032501ffffe54dfcc7ddc44fd4fe",
+      "expected": {
+        "kind": "BondPosition",
+        "value": {
+          "bump": "254",
+          "createdAt": "-3148081157686669851",
+          "depositIndex": "0",
+          "depositor": "Bx8buG57nSsdfnjJhfFpZfsnEksXx6ZyANizjPhNypDp",
+          "interestBps": "65535",
+          "mint": "Exqq1vB5CzRw3LipMBfeMunWitnwXAMeiGiAuMTctiLD",
+          "principal": "2667118315135852107",
+          "term": "NineMonths"
+        }
+      },
+      "kind": "BondPosition",
+      "profile": "localnet"
+    },
+    {
+      "address": "7hVrCF5UAC3su2cosoLhuNAyw7qFqbd9rjX5Doch5DmB",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f62c0c10f71ddf99d23754cc364596a72be9430ad248c4a875c256bce8d3d33f413ffffffffffffffff451939d4b3c9068cff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "DyS2FM3BygthUNeojLYNL92CFzKo4nrvxuvMGC1L6PbG",
+          "nextDepositIndex": "10089973789367015749",
+          "openPrincipalTotal": "18446744073709551615"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "default"
+    },
+    {
+      "address": "8N6TEpQnaTT5kHyFKd9R5VT16iaCBViabFVqaupPCHGJ",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f62a6164ee740da6e149a6e4d0d890097cd101018a13b2fc22331a973c88284011bdd70a6def854c3600000000000000000ff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "CBLQdFYbS3TtU2bmfvZZkwjUJ8zuviaY5stf172nnSxi",
+          "nextDepositIndex": "0",
+          "openPrincipalTotal": "6972510075963732189"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "localnet"
+    },
+    {
+      "address": "AFXVrV8mgSNiBoUiYeu6mkU96L8kN7R4aGtm3JVrotgF",
+      "bump": 253,
+      "data": "2ad0d17dc37d4f628970be97b1d47d4afa2cc8194c3ebd239e326c3ceae5f313771a05cbc2c622a60000000000000000fffffffffffffffffd",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "253",
+          "depositor": "AFWZrNwKA4LundWzuugAd5TpgtFoxp5rWZLrGskLce9T",
+          "nextDepositIndex": "18446744073709551615",
+          "openPrincipalTotal": "0"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "default"
+    },
+    {
+      "address": "8mSbkwexL8KSASNZiW1ZtwzDkKibVgxZGKLA7ynFjMza",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f62666efa4e53070940661f7729025de537a4e6ae580b614243e7ac48c62eca78a4ffffffffffffffff3ed163a839142e5eff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "7trjbjZbNZSqmzu7zkH27u7umSSaTBPgPaZwm1ygiBLP",
+          "nextDepositIndex": "6786383926364721470",
+          "openPrincipalTotal": "18446744073709551615"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "localnet"
+    },
+    {
+      "address": "fXNEjfahqT3HiKMDofn25bURa1xuwPzu8YYHRziJ43s",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f6265e5f7b48f66e9806a57f993fdaa03d687e823d59e1102b7969770f64a39e6420b6f64c8d7a2246d0000000000000000ff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "7rmZbWr93Ko2sgCMUNCLbT6aQ4vemncqssrjeTwageAV",
+          "nextDepositIndex": "0",
+          "openPrincipalTotal": "7864589896959422219"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "default"
+    },
+    {
+      "address": "3kiNj6FV4n5qkhyCdpJNFptKvn9bHkR1S3reTK8BhNqh",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f62dc760486cccddc31486b93f4d299d5a84d3ecdb5fd6d7b8988139702faa9048a0000000000000000ffffffffffffffffff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "Fqb4zvj69joD7SJ3Z7c9Uo4vLccbLzkGX4Uu4gkGMFnq",
+          "nextDepositIndex": "18446744073709551615",
+          "openPrincipalTotal": "0"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "localnet"
+    },
+    {
+      "address": "EfxMadMZDD1m4UCM4BwsGPV5vxFr99A1XdU7pvBuGGXd",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f62da221a353d8d130b71ccfcc8d732a714c29608b591e09ce62df8ec61db09a560ffffffffffffffff369de3633af3abf6ff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "FgW3EGDNaaMJYtJuwXtW4HuKcHkCTCpwz7yijhccPVuh",
+          "nextDepositIndex": "17774567786457308470",
+          "openPrincipalTotal": "18446744073709551615"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "default"
+    },
+    {
+      "address": "57PhuRi34tYSeeDxmnPv93EDqxzzu1pnTVatBwo2K8nV",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f625a688b253f9c3f6dce051d8f23ac55623c11c6d71ed9d79cd9ddd67cf5c82554c093df20fa74e97b0000000000000000ff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "75v9o6Mwx6BR1sC2LYQRMiNRJDqJ1emonZQNPsTFD2Cs",
+          "nextDepositIndex": "0",
+          "openPrincipalTotal": "8928796353880888256"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "localnet"
+    },
+    {
+      "address": "A3GYrWhSxJXPhcwkvFgwokuYqucZAKFB31ya5EpxEMAE",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f62d77ff601da299eef23ec157bfad0f9be83cc98ea87d5f0a7c7a75a36b3af81090000000000000000ffffffffffffffffff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "FWDpp6hEFS8kffSqtNt45wcGKtDMQ7HjM5LnYdjm1mBN",
+          "nextDepositIndex": "18446744073709551615",
+          "openPrincipalTotal": "0"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "default"
+    },
+    {
+      "address": "HBneRgxxHGg9WDYVnpgHcH8mJ7LpAWQJU4ip8KiUCrVE",
+      "bump": 253,
+      "data": "2ad0d17dc37d4f62c4fd6ecadc5c0170011deeda83438f367e06febdc6ea68adaa15dbeb261a64feffffffffffffffffb3b707a920864872fd",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "253",
+          "depositor": "EFy3fjzH8EdRCXseogW5AkpshUtJFsYKGw5Y1fWTLj4q",
+          "nextDepositIndex": "8234979393479882675",
+          "openPrincipalTotal": "18446744073709551615"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "localnet"
+    },
+    {
+      "address": "9ZQmg5DqtC5RHAPTYUFxce9mk32sLa5Bn64uSXyr1svw",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f62a2c88cba41b5d9c1f998bec4a05a19197b89b605197d32d5a110bc04792cc6f2f8cb2e6126bfcbb00000000000000000ff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "BxSR2T2McdnY8FzrxmaBiNRAYTk8N9DLweQvvoMJtq3w",
+          "nextDepositIndex": "0",
+          "openPrincipalTotal": "12739486142507699192"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "default"
+    },
+    {
+      "address": "5Khqv7LdqKEZ1temrASB1yWhJGU4tB1PMp4XVMZ6vunE",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f622d5ace39cbbdf069cc30698e7be4c682553a11fe7735235d52736653f473b4e50000000000000000ffffffffffffffffff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "443f1SuBtjWYNvRawnEoGLWWH6weU8WRB7qGRq5Lkm2L",
+          "nextDepositIndex": "18446744073709551615",
+          "openPrincipalTotal": "0"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "localnet"
+    },
+    {
+      "address": "bKruNfxbKTgRNNDz5KkHwD1ycJxyHe9UntncYEZcXZM",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f62275fa7d2640659a989205b4ef6cde071782d4705ff63b13236a45c50fbd9879effffffffffffffffd23c7cd0c05064b7ff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "3ehVurQNDgfmCepv56cVH9ZuJJLAGMewxVgzrD2wqWaH",
+          "nextDepositIndex": "13214775995673623762",
+          "openPrincipalTotal": "18446744073709551615"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "default"
+    },
+    {
+      "address": "CtyL9aPiwPqn8a6VhMLiurKmsWgwXucQVDCYqRKLs2MC",
+      "bump": 255,
+      "data": "2ad0d17dc37d4f62bce4b8ec72b9da6e92b1b5e974eeadcdf8347ad33aeae757059942713351b0a310add4fc66918e7c0000000000000000ff",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "255",
+          "depositor": "DiMvxqdb5AsBnjRzzuETkh5ZrViZo3CoRgiZ9KqHnPzS",
+          "nextDepositIndex": "0",
+          "openPrincipalTotal": "8975270978910465296"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "localnet"
+    },
+    {
+      "address": "HFtUAiynaov4iPqPonMtwzfqJPLgjZ7XhYx6RnyUUveV",
+      "bump": 252,
+      "data": "2ad0d17dc37d4f62d13e792135a17fb25967a5ca428c4faf3141f2850ce4674a21d4c2314a72145a0000000000000000fffffffffffffffffc",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "252",
+          "depositor": "F5oThqKr96fSNKymhom33GMZsC1Z973BqDUdK37GwXLu",
+          "nextDepositIndex": "18446744073709551615",
+          "openPrincipalTotal": "0"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "default"
+    },
+    {
+      "address": "GTnhq95jgZDhs1Tf6XmFd98GXW1iwbhpZyXDPMN9QZXD",
+      "bump": 253,
+      "data": "2ad0d17dc37d4f62cb0a76ea25e7435b9053b244c29ffe611b438d9bae6f44722f06ce40fa868ff3ffffffffffffffff3a8cf1d5489225abfd",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "253",
+          "depositor": "Efb21uht2n6yyUSiWD4iJXGAXwGVYrUTdSUfeVKJXAmx",
+          "nextDepositIndex": "12332423996148649018",
+          "openPrincipalTotal": "18446744073709551615"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "localnet"
+    },
+    {
+      "address": "C6qLVfofVmQseLCvDTdRrSej9EyF9h6PmBBVyZdjzU7D",
+      "bump": 254,
+      "data": "2ad0d17dc37d4f62fc83f3ae62013bc839aa228f85bd8bc5c0cb98abe90b76fdacfbf03e2d0a517a724171d1a27ce9960000000000000000fe",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "254",
+          "depositor": "HziSSwpdxk9yStWH44fVbe2RFxomxFJ8kraQ2nCHgnVP",
+          "nextDepositIndex": "0",
+          "openPrincipalTotal": "10874359814003179890"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "default"
+    },
+    {
+      "address": "7y9teH4rsdYcowxJDooTBRReBnzyK9sa2nrsXqjBqecs",
+      "bump": 253,
+      "data": "2ad0d17dc37d4f6214efcb7a46dcda345673094a3c85f29d2cb76b980e3f634f68d15e96222a638b0000000000000000fffffffffffffffffd",
+      "expected": {
+        "kind": "BondCapTracker",
+        "value": {
+          "bump": "253",
+          "depositor": "2QjEKncrG3bCn2gAF6mVGM9MqTiFZkw8pAVw4xUk7kWn",
+          "nextDepositIndex": "18446744073709551615",
+          "openPrincipalTotal": "0"
+        }
+      },
+      "kind": "BondCapTracker",
+      "profile": "localnet"
+    }
+  ],
+  "provenance": "SDK synthetic source-layout records; nonzero allocation padding retained in registry fixtures; not live chain captures."
+}

@@ -1,0 +1,8 @@
+/target/
+/node_modules/
+/packages/typescript/dist/
+/work/
+.DS_Store
+__pycache__/
+*.pyc
+

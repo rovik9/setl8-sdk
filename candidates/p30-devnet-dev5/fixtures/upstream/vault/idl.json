@@ -1,0 +1,3495 @@
+{
+  "address": "2Z6WNsj4hNhKhmK9Cj3sXV5San9VYhh8gwtyvBfpP6ft",
+  "metadata": {
+    "name": "core_vault",
+    "version": "0.1.0",
+    "spec": "0.1.0",
+    "description": "Setl8 core vault program — payout vault + bond vault"
+  },
+  "instructions": [
+    {
+      "name": "admin_withdraw_marketing_funds",
+      "docs": [
+        "DOCUMENTED EXCEPTION to \"no admin key on money\": both admins together move up to",
+        "75% of one pool's live balance (25% reserve) to the SL8 wallet's token account,",
+        "with no deduction for claims or bonds. See",
+        "`instructions::admin::admin_withdraw_marketing_funds` and the README's security model."
+      ],
+      "discriminator": [
+        149,
+        0,
+        251,
+        20,
+        103,
+        248,
+        17,
+        186
+      ],
+      "accounts": [
+        {
+          "name": "sl8_admin",
+          "signer": true
+        },
+        {
+          "name": "rov_admin",
+          "signer": true,
+          "address": "RovSQZxURnNgNkf7WkzRJTnhSBuN6tdfG2CQxp3rzKZ"
+        },
+        {
+          "name": "vault_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "mint",
+          "docs": [
+            "The mint of the chosen side."
+          ]
+        },
+        {
+          "name": "pool_token_account",
+          "docs": [
+            "The payout pool of the chosen side."
+          ],
+          "writable": true
+        },
+        {
+          "name": "sl8_token_account",
+          "docs": [
+            "The ONLY possible destination: a `mint` token account owned by",
+            "`vault_state.sl8_wallet` (validated exactly as `deposit_fee` validates SL8's",
+            "destination; a frozen account fails inside the token program). There is no",
+            "destination argument and no remaining account."
+          ],
+          "writable": true
+        },
+        {
+          "name": "token_program",
+          "docs": [
+            "Classic SPL Token only: Token-2022 fails the program-id check."
+          ],
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      ],
+      "args": [
+        {
+          "name": "pool",
+          "type": {
+            "defined": {
+              "name": "PoolSide"
+            }
+          }
+        },
+        {
+          "name": "amount",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "begin_heartbeat",
+      "docs": [
+        "Permissionless. Opens a heartbeat cycle (at most one at a time, at least 5",
+        "days between starts) and snapshots what is owed and what is available. See",
+        "`instructions::permissionless::begin_heartbeat`."
+      ],
+      "discriminator": [
+        38,
+        124,
+        157,
+        86,
+        152,
+        121,
+        160,
+        149
+      ],
+      "accounts": [
+        {
+          "name": "caller",
+          "docs": [
+            "Anyone. Pays the transaction fee and nothing else."
+          ],
+          "signer": true
+        },
+        {
+          "name": "vault_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "usdc_pool"
+        },
+        {
+          "name": "usdt_pool"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "deposit_bond",
+      "docs": [
+        "Opens a bond (6 or 9 months). The depositor pays principal plus a 0.2% fee;",
+        "the principal is split 50/50 between the same-mint pool and the SL8 wallet.",
+        "See `instructions::permissionless::deposit_bond`."
+      ],
+      "discriminator": [
+        120,
+        89,
+        18,
+        253,
+        112,
+        125,
+        87,
+        255
+      ],
+      "accounts": [
+        {
+          "name": "depositor",
+          "docs": [
+            "The bond holder. Pays the principal and the fee from their own token",
+            "account, and the rent of the position and (first time) the tracker."
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "vault_state",
+          "docs": [
+            "Holds the global open-principal counter."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "depositor_token_account",
+          "docs": [
+            "The depositor's own token account for `mint` (source of the payment)."
+          ],
+          "writable": true
+        },
+        {
+          "name": "mint",
+          "docs": [
+            "The stablecoin of the bond: exactly one of the vault's two mints."
+          ]
+        },
+        {
+          "name": "pool_token_account",
+          "docs": [
+            "The vault's payout pool for `mint` (validated exactly as `deposit_fee` does)."
+          ],
+          "writable": true
+        },
+        {
+          "name": "sl8_token_account",
+          "docs": [
+            "SL8's destination: any `mint` token account owned by `vault_state.sl8_wallet`",
+            "(validated exactly as `deposit_fee` does)."
+          ],
+          "writable": true
+        },
+        {
+          "name": "bond_position",
+          "docs": [
+            "check has passed (so a rejected deposit leaves nothing behind)."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  111,
+                  110,
+                  100
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "depositor"
+              },
+              {
+                "kind": "arg",
+                "path": "deposit_index"
+              }
+            ]
+          }
+        },
+        {
+          "name": "bond_cap_tracker",
+          "docs": [
+            "created by the wallet's first deposit and must not use `init_if_needed`,",
+            "which is not safe against a pre-funded address."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  111,
+                  110,
+                  100,
+                  95,
+                  99,
+                  97,
+                  112
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "depositor"
+              }
+            ]
+          }
+        },
+        {
+          "name": "token_program",
+          "docs": [
+            "Classic SPL Token only: Token-2022 fails the program-id check."
+          ],
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "deposit_index",
+          "type": "u64"
+        },
+        {
+          "name": "principal",
+          "type": "u64"
+        },
+        {
+          "name": "term",
+          "type": {
+            "defined": {
+              "name": "BondTerm"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "deposit_fee",
+      "docs": [
+        "Creates the `TraderState` for a new challenge and takes the payment",
+        "(split between the payout pool and the SL8 wallet). See",
+        "`instructions::sector::deposit_fee`."
+      ],
+      "discriminator": [
+        11,
+        51,
+        105,
+        140,
+        198,
+        229,
+        7,
+        77
+      ],
+      "accounts": [
+        {
+          "name": "sector_authority",
+          "docs": [
+            "CPI-auth identity: the calling sector program's own PDA. See",
+            "`assert_sector_authority` for what a valid signature here proves."
+          ],
+          "signer": true
+        },
+        {
+          "name": "product_registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "trader_state",
+          "docs": [
+            "The new challenge's record. `init` rejects a reused `challenge_id`."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  116,
+                  114,
+                  97,
+                  100,
+                  101,
+                  114,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              },
+              {
+                "kind": "arg",
+                "path": "trader_wallet"
+              },
+              {
+                "kind": "arg",
+                "path": "challenge_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "payer",
+          "docs": [
+            "Pays rent for `trader_state`. The sector authority PDA holds no",
+            "lamports, so the sector passes a funded signer here."
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "vault_state",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "trader",
+          "docs": [
+            "The paying trader. Must sign and must be the `trader_wallet` argument."
+          ],
+          "signer": true
+        },
+        {
+          "name": "trader_token_account",
+          "docs": [
+            "The trader's own token account for `mint` (source of the payment)."
+          ],
+          "writable": true
+        },
+        {
+          "name": "mint",
+          "docs": [
+            "The stablecoin being paid: exactly one of the vault's two mints."
+          ]
+        },
+        {
+          "name": "pool_token_account",
+          "docs": [
+            "The vault's payout pool for `mint`."
+          ],
+          "writable": true
+        },
+        {
+          "name": "sl8_token_account",
+          "docs": [
+            "SL8's destination: any `mint` token account owned by `vault_state.sl8_wallet`."
+          ],
+          "writable": true
+        },
+        {
+          "name": "token_program",
+          "docs": [
+            "Classic SPL Token only: Token-2022 fails the program-id check."
+          ],
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u64"
+        },
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        },
+        {
+          "name": "challenge_id",
+          "type": "u64"
+        },
+        {
+          "name": "trader_wallet",
+          "type": "pubkey"
+        },
+        {
+          "name": "account_size",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "deposit_reset",
+      "docs": [
+        "Phase-specific reset of a `Failed` record, priced at `ceil(tier cost * reset_price_bps[phase] / 10_000)`:",
+        "basis points of the TIER PRICE, not of the account size. See `instructions::sector::deposit_reset`."
+      ],
+      "discriminator": [
+        25,
+        27,
+        129,
+        85,
+        180,
+        120,
+        189,
+        155
+      ],
+      "accounts": [
+        {
+          "name": "sector_authority",
+          "signer": true
+        },
+        {
+          "name": "product_registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "prev_trader_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  116,
+                  114,
+                  97,
+                  100,
+                  101,
+                  114,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              },
+              {
+                "kind": "arg",
+                "path": "trader_wallet"
+              },
+              {
+                "kind": "arg",
+                "path": "prev_challenge_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "new_trader_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  116,
+                  114,
+                  97,
+                  100,
+                  101,
+                  114,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              },
+              {
+                "kind": "arg",
+                "path": "trader_wallet"
+              },
+              {
+                "kind": "arg",
+                "path": "new_challenge_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "payer",
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        },
+        {
+          "name": "vault_state",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "trader",
+          "docs": [
+            "The paying trader. Must sign and must be the `trader_wallet` argument."
+          ],
+          "signer": true
+        },
+        {
+          "name": "trader_token_account",
+          "docs": [
+            "The trader's own token account for `mint` (source of the payment)."
+          ],
+          "writable": true
+        },
+        {
+          "name": "mint",
+          "docs": [
+            "The stablecoin being paid: exactly one of the vault's two mints."
+          ]
+        },
+        {
+          "name": "pool_token_account",
+          "docs": [
+            "The vault's payout pool for `mint`."
+          ],
+          "writable": true
+        },
+        {
+          "name": "sl8_token_account",
+          "docs": [
+            "SL8's destination: any `mint` token account owned by `vault_state.sl8_wallet`."
+          ],
+          "writable": true
+        },
+        {
+          "name": "token_program",
+          "docs": [
+            "Classic SPL Token only: Token-2022 fails the program-id check."
+          ],
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      ],
+      "args": [
+        {
+          "name": "amount",
+          "type": "u64"
+        },
+        {
+          "name": "trader_wallet",
+          "type": "pubkey"
+        },
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        },
+        {
+          "name": "prev_challenge_id",
+          "type": "u64"
+        },
+        {
+          "name": "new_challenge_id",
+          "type": "u64"
+        },
+        {
+          "name": "reset_phase",
+          "type": "u8"
+        }
+      ]
+    },
+    {
+      "name": "finalize_heartbeat",
+      "docs": [
+        "Permissionless. Ends the cycle once every eligible claim was processed and",
+        "sets the 25% reserve floors. See `instructions::permissionless::finalize_heartbeat`."
+      ],
+      "discriminator": [
+        53,
+        156,
+        100,
+        192,
+        145,
+        238,
+        80,
+        255
+      ],
+      "accounts": [
+        {
+          "name": "caller",
+          "docs": [
+            "Anyone. Pays the transaction fee and nothing else."
+          ],
+          "signer": true
+        },
+        {
+          "name": "vault_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "usdc_pool"
+        },
+        {
+          "name": "usdt_pool"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "flag_trader_failed",
+      "docs": [
+        "Marks a challenge `Failed`. See `instructions::sector::flag_trader_failed`."
+      ],
+      "discriminator": [
+        60,
+        230,
+        114,
+        103,
+        27,
+        235,
+        37,
+        129
+      ],
+      "accounts": [
+        {
+          "name": "sector_authority",
+          "docs": [
+            "CPI-auth identity: the calling sector program's own PDA. See",
+            "`assert_sector_authority` for what a valid signature here proves."
+          ],
+          "signer": true
+        },
+        {
+          "name": "product_registry",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "trader_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  116,
+                  114,
+                  97,
+                  100,
+                  101,
+                  114,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              },
+              {
+                "kind": "arg",
+                "path": "trader_wallet"
+              },
+              {
+                "kind": "arg",
+                "path": "challenge_id"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "trader_wallet",
+          "type": "pubkey"
+        },
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        },
+        {
+          "name": "challenge_id",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "init_vault",
+      "docs": [
+        "One-time vault setup: records the USDC/USDT mints and creates the two",
+        "payout-pool token accounts. See `instructions::admin::init_vault`."
+      ],
+      "discriminator": [
+        77,
+        79,
+        85,
+        150,
+        33,
+        217,
+        52,
+        106
+      ],
+      "accounts": [
+        {
+          "name": "sl8_admin",
+          "docs": [
+            "SL8's half of the 2-of-2 admin multisig. Pays rent for `vault_state`",
+            "and both pool token accounts."
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "rov_admin",
+          "signer": true,
+          "address": "RovSQZxURnNgNkf7WkzRJTnhSBuN6tdfG2CQxp3rzKZ"
+        },
+        {
+          "name": "vault_state",
+          "docs": [
+            "`init` means a second `init_vault` fails as \"account already in use\"."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "usdc_mint",
+          "docs": [
+            "every failure is a precise `VaultError` rather than an Anchor or token",
+            "program error raised mid-way through account creation."
+          ]
+        },
+        {
+          "name": "usdt_mint"
+        },
+        {
+          "name": "usdc_pool",
+          "docs": [
+            "initialised as a token account by the handler."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  111,
+                  111,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "vault_state"
+              },
+              {
+                "kind": "account",
+                "path": "usdc_mint"
+              }
+            ]
+          }
+        },
+        {
+          "name": "usdt_pool",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  111,
+                  111,
+                  108
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "vault_state"
+              },
+              {
+                "kind": "account",
+                "path": "usdt_mint"
+              }
+            ]
+          }
+        },
+        {
+          "name": "token_program",
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "usdc_mint",
+          "type": "pubkey"
+        },
+        {
+          "name": "usdt_mint",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "mark_abandoned",
+      "docs": [
+        "Permissionless. See `instructions::permissionless::mark_abandoned`."
+      ],
+      "discriminator": [
+        2,
+        20,
+        252,
+        203,
+        247,
+        72,
+        6,
+        175
+      ],
+      "accounts": [
+        {
+          "name": "caller",
+          "docs": [
+            "Anyone. Pays the transaction fee and nothing else."
+          ],
+          "signer": true
+        },
+        {
+          "name": "product_registry",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "trader_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  116,
+                  114,
+                  97,
+                  100,
+                  101,
+                  114,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              },
+              {
+                "kind": "arg",
+                "path": "trader_wallet"
+              },
+              {
+                "kind": "arg",
+                "path": "challenge_id"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "trader_wallet",
+          "type": "pubkey"
+        },
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        },
+        {
+          "name": "challenge_id",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "pause_product",
+      "docs": [
+        "Manual planned pause, 2-of-2. See `instructions::admin::pause_product`."
+      ],
+      "discriminator": [
+        146,
+        44,
+        126,
+        129,
+        251,
+        223,
+        185,
+        185
+      ],
+      "accounts": [
+        {
+          "name": "sl8_admin",
+          "signer": true
+        },
+        {
+          "name": "rov_admin",
+          "signer": true,
+          "address": "RovSQZxURnNgNkf7WkzRJTnhSBuN6tdfG2CQxp3rzKZ"
+        },
+        {
+          "name": "product_registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "reactivate_product",
+      "discriminator": [
+        111,
+        53,
+        231,
+        254,
+        125,
+        104,
+        3,
+        193
+      ],
+      "accounts": [
+        {
+          "name": "sl8_admin",
+          "signer": true
+        },
+        {
+          "name": "rov_admin",
+          "signer": true,
+          "address": "RovSQZxURnNgNkf7WkzRJTnhSBuN6tdfG2CQxp3rzKZ"
+        },
+        {
+          "name": "product_registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "reconcile_product",
+      "docs": [
+        "Permissionless. Compares the sector's payout tally with the vault's books",
+        "and pauses the product on any mismatch. See",
+        "`instructions::permissionless::reconcile_product`."
+      ],
+      "discriminator": [
+        196,
+        97,
+        47,
+        23,
+        32,
+        65,
+        106,
+        50
+      ],
+      "accounts": [
+        {
+          "name": "caller",
+          "docs": [
+            "Anyone. Pays the transaction fee and nothing else."
+          ],
+          "signer": true
+        },
+        {
+          "name": "product_registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "payout_tally",
+          "docs": [
+            "`derive_payout_tally(product_program_id)`, and its owner and contents are",
+            "interpreted by `utils::read_tally`, which never trusts them."
+          ]
+        }
+      ],
+      "args": [
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        }
+      ]
+    },
+    {
+      "name": "record_activity",
+      "docs": [
+        "Refreshes a challenge's inactivity clock. See `instructions::sector::record_activity`."
+      ],
+      "discriminator": [
+        199,
+        86,
+        104,
+        65,
+        200,
+        211,
+        71,
+        50
+      ],
+      "accounts": [
+        {
+          "name": "sector_authority",
+          "signer": true
+        },
+        {
+          "name": "product_registry",
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "trader_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  116,
+                  114,
+                  97,
+                  100,
+                  101,
+                  114,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              },
+              {
+                "kind": "arg",
+                "path": "trader_wallet"
+              },
+              {
+                "kind": "arg",
+                "path": "challenge_id"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "trader_wallet",
+          "type": "pubkey"
+        },
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        },
+        {
+          "name": "challenge_id",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "register_product",
+      "docs": [
+        "Registers a sector program. `reset_price_bps` is basis points of the TIER PRICE",
+        "(`10_000` = 100%, rounded up). See `instructions::admin::register_product`."
+      ],
+      "discriminator": [
+        224,
+        97,
+        195,
+        220,
+        124,
+        218,
+        78,
+        43
+      ],
+      "accounts": [
+        {
+          "name": "sl8_admin",
+          "docs": [
+            "SL8's half of the 2-of-2 admin multisig. Also pays for the new",
+            "`ProductRegistry` account."
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "rov_admin",
+          "docs": [
+            "Rov's half of the 2-of-2 admin multisig. Never a fund destination on",
+            "any instruction — its role is strictly this second required",
+            "signature."
+          ],
+          "signer": true,
+          "address": "RovSQZxURnNgNkf7WkzRJTnhSBuN6tdfG2CQxp3rzKZ"
+        },
+        {
+          "name": "product_registry",
+          "docs": [
+            "One PDA per sector program. `init` means Anchor itself rejects a",
+            "second `register_product` for the same `product_program_id` at the",
+            "runtime level (account already in use) before this handler ever",
+            "runs — see `VaultError::ProductAlreadyRegistered`'s doc comment."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        },
+        {
+          "name": "fee_split_bps",
+          "type": "u16"
+        },
+        {
+          "name": "challenge_sizes",
+          "type": {
+            "vec": {
+              "defined": {
+                "name": "ChallengeSize"
+              }
+            }
+          }
+        },
+        {
+          "name": "max_payout_count",
+          "type": "u64"
+        },
+        {
+          "name": "reset_price_bps",
+          "type": {
+            "vec": "u16"
+          }
+        }
+      ]
+    },
+    {
+      "name": "request_bond_payout",
+      "docs": [
+        "Withdraws a bond: closes the position and queues its worth (principal, plus",
+        "interest at maturity, minus the 0.2% withdrawal fee) as a claim settled by the",
+        "heartbeat. Depositor only. See `instructions::permissionless::request_bond_payout`."
+      ],
+      "discriminator": [
+        5,
+        44,
+        214,
+        232,
+        231,
+        74,
+        97,
+        219
+      ],
+      "accounts": [
+        {
+          "name": "depositor",
+          "docs": [
+            "The bond holder. Must sign. Receives the closed position's rent and pays",
+            "the new claim's rent."
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "vault_state",
+          "docs": [
+            "Holds the global counters and the current cycle id."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "bond_position",
+          "docs": [
+            "(missing, closed, someone else's, wrong index, forged) is one clean",
+            "`InvalidBondPosition`. Closed by the handler."
+          ],
+          "writable": true
+        },
+        {
+          "name": "bond_cap_tracker",
+          "docs": [
+            "same reason."
+          ],
+          "writable": true
+        },
+        {
+          "name": "payout_claim",
+          "docs": [
+            "check, safe against a pre-funded address."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  98,
+                  111,
+                  110,
+                  100,
+                  95,
+                  99,
+                  108,
+                  97,
+                  105,
+                  109
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "depositor"
+              },
+              {
+                "kind": "arg",
+                "path": "deposit_index"
+              }
+            ]
+          }
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "deposit_index",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "request_payout",
+      "docs": [
+        "Books one payout against the challenge cap and queues it as a",
+        "`PayoutClaim`; no tokens move (a heartbeat cycle pays it later). See",
+        "`instructions::sector::request_payout`."
+      ],
+      "discriminator": [
+        5,
+        176,
+        110,
+        197,
+        172,
+        177,
+        64,
+        200
+      ],
+      "accounts": [
+        {
+          "name": "sector_authority",
+          "docs": [
+            "CPI-auth identity: the calling sector program's own PDA. See",
+            "`assert_sector_authority` for what a valid signature here proves."
+          ],
+          "signer": true
+        },
+        {
+          "name": "product_registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "trader_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  116,
+                  114,
+                  97,
+                  100,
+                  101,
+                  114,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              },
+              {
+                "kind": "arg",
+                "path": "trader_wallet"
+              },
+              {
+                "kind": "arg",
+                "path": "challenge_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "vault_state",
+          "docs": [
+            "Holds the open-claims counters and the current cycle id."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "payout_claim",
+          "docs": [
+            "`init` would create it before the handler runs, and the stale path",
+            "returns Ok (so `Abandoned` persists), which would leave an empty claim",
+            "account behind. The handler creates it by hand, only once every check",
+            "has passed."
+          ],
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  97,
+                  121,
+                  111,
+                  117,
+                  116,
+                  95,
+                  99,
+                  108,
+                  97,
+                  105,
+                  109
+                ]
+              },
+              {
+                "kind": "account",
+                "path": "trader_state"
+              },
+              {
+                "kind": "arg",
+                "path": "proposed_request_id"
+              }
+            ]
+          }
+        },
+        {
+          "name": "payer",
+          "docs": [
+            "Pays the claim account's rent. A sector program passes a signer it",
+            "controls (typically the same payer it uses for `deposit_fee`)."
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "system_program",
+          "address": "11111111111111111111111111111111"
+        }
+      ],
+      "args": [
+        {
+          "name": "trader_wallet",
+          "type": "pubkey"
+        },
+        {
+          "name": "amount",
+          "type": "u64"
+        },
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        },
+        {
+          "name": "challenge_id",
+          "type": "u64"
+        },
+        {
+          "name": "proposed_request_id",
+          "type": "u64"
+        }
+      ]
+    },
+    {
+      "name": "settle_claims",
+      "docs": [
+        "Permissionless. Pays one batch of queued payout claims pro rata (remaining",
+        "accounts: `[claim, trader_usdc_ata, trader_usdt_ata]` triples). See",
+        "`instructions::permissionless::settle_claims`."
+      ],
+      "discriminator": [
+        58,
+        91,
+        9,
+        15,
+        201,
+        59,
+        179,
+        94
+      ],
+      "accounts": [
+        {
+          "name": "caller",
+          "docs": [
+            "Anyone. Receives the rent of every claim this call closes."
+          ],
+          "writable": true,
+          "signer": true
+        },
+        {
+          "name": "vault_state",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  118,
+                  97,
+                  117,
+                  108,
+                  116,
+                  95,
+                  115,
+                  116,
+                  97,
+                  116,
+                  101
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  125,
+                  36,
+                  153,
+                  213,
+                  230,
+                  33,
+                  170,
+                  88,
+                  65,
+                  115,
+                  114,
+                  94,
+                  164,
+                  200,
+                  251,
+                  230,
+                  21,
+                  7,
+                  190,
+                  116,
+                  241,
+                  238,
+                  209,
+                  42,
+                  235,
+                  246,
+                  168,
+                  83,
+                  17,
+                  116,
+                  17
+                ]
+              },
+              {
+                "kind": "const",
+                "value": [
+                  6,
+                  90,
+                  254,
+                  89,
+                  113,
+                  252,
+                  42,
+                  228,
+                  152,
+                  253,
+                  54,
+                  129,
+                  219,
+                  76,
+                  222,
+                  131,
+                  12,
+                  45,
+                  19,
+                  142,
+                  58,
+                  159,
+                  76,
+                  110,
+                  8,
+                  159,
+                  200,
+                  195,
+                  117,
+                  147,
+                  95,
+                  160
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "name": "usdc_mint"
+        },
+        {
+          "name": "usdt_mint"
+        },
+        {
+          "name": "usdc_pool",
+          "writable": true
+        },
+        {
+          "name": "usdt_pool",
+          "writable": true
+        },
+        {
+          "name": "token_program",
+          "docs": [
+            "Classic SPL Token only."
+          ],
+          "address": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA"
+        }
+      ],
+      "args": []
+    },
+    {
+      "name": "update_product_config",
+      "docs": [
+        "Replaces a product's config. `reset_price_bps` is basis points of the TIER PRICE",
+        "(`10_000` = 100%, rounded up). See `instructions::admin::update_product_config`."
+      ],
+      "discriminator": [
+        148,
+        82,
+        249,
+        211,
+        243,
+        20,
+        93,
+        174
+      ],
+      "accounts": [
+        {
+          "name": "sl8_admin",
+          "signer": true
+        },
+        {
+          "name": "rov_admin",
+          "signer": true,
+          "address": "RovSQZxURnNgNkf7WkzRJTnhSBuN6tdfG2CQxp3rzKZ"
+        },
+        {
+          "name": "product_registry",
+          "writable": true,
+          "pda": {
+            "seeds": [
+              {
+                "kind": "const",
+                "value": [
+                  112,
+                  114,
+                  111,
+                  100,
+                  117,
+                  99,
+                  116,
+                  95,
+                  114,
+                  101,
+                  103,
+                  105,
+                  115,
+                  116,
+                  114,
+                  121
+                ]
+              },
+              {
+                "kind": "arg",
+                "path": "product_program_id"
+              }
+            ]
+          }
+        }
+      ],
+      "args": [
+        {
+          "name": "product_program_id",
+          "type": "pubkey"
+        },
+        {
+          "name": "challenge_sizes",
+          "type": {
+            "vec": {
+              "defined": {
+                "name": "ChallengeSize"
+              }
+            }
+          }
+        },
+        {
+          "name": "fee_split_bps",
+          "type": "u16"
+        },
+        {
+          "name": "max_payout_count",
+          "type": "u64"
+        },
+        {
+          "name": "reset_price_bps",
+          "type": {
+            "vec": "u16"
+          }
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "name": "ProductRegistry",
+      "discriminator": [
+        111,
+        200,
+        47,
+        24,
+        234,
+        152,
+        75,
+        133
+      ]
+    },
+    {
+      "name": "TraderState",
+      "discriminator": [
+        124,
+        33,
+        101,
+        17,
+        158,
+        79,
+        26,
+        140
+      ]
+    },
+    {
+      "name": "VaultState",
+      "discriminator": [
+        228,
+        196,
+        82,
+        165,
+        98,
+        210,
+        235,
+        152
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "code": 6000,
+      "name": "Unauthorized",
+      "msg": "sector_authority does not match the registered product's derived CPI authority"
+    },
+    {
+      "code": 6001,
+      "name": "ProductNotActive",
+      "msg": "product is not active"
+    },
+    {
+      "code": 6002,
+      "name": "MissingMultisigSignature",
+      "msg": "both sl8_admin and rov_admin must sign and match the configured admin pubkeys"
+    },
+    {
+      "code": 6003,
+      "name": "ProductAlreadyRegistered",
+      "msg": "a product with this product_program_id is already registered"
+    },
+    {
+      "code": 6004,
+      "name": "TooManyChallengeSizes",
+      "msg": "challenge_sizes exceeds MAX_CHALLENGE_SIZES"
+    },
+    {
+      "code": 6005,
+      "name": "InvalidTraderStatus",
+      "msg": "trader state is not in a status that allows this action"
+    },
+    {
+      "code": 6006,
+      "name": "InvalidChallengeTier",
+      "msg": "(account_size, amount) is not a challenge tier registered for this product"
+    },
+    {
+      "code": 6007,
+      "name": "WrongAmount",
+      "msg": "amount does not match the required price"
+    },
+    {
+      "code": 6008,
+      "name": "PayoutCapReached",
+      "msg": "payout cap for this challenge has been reached"
+    },
+    {
+      "code": 6009,
+      "name": "RequestIdMismatch",
+      "msg": "proposed_request_id does not match the vault's expected next request id"
+    },
+    {
+      "code": 6010,
+      "name": "NotAbandonable",
+      "msg": "challenge is not past its inactivity window"
+    },
+    {
+      "code": 6011,
+      "name": "ResetNotAllowed",
+      "msg": "this record cannot be reset (not Failed, or already reset once)"
+    },
+    {
+      "code": 6012,
+      "name": "InvalidResetPhase",
+      "msg": "reset_phase is outside the product's reset price table"
+    },
+    {
+      "code": 6013,
+      "name": "TooManyResetPhases",
+      "msg": "reset_price_bps exceeds MAX_RESET_PHASES"
+    },
+    {
+      "code": 6014,
+      "name": "ProductAlreadyPaused",
+      "msg": "product is already paused"
+    },
+    {
+      "code": 6015,
+      "name": "ZeroAmount",
+      "msg": "amount must be greater than zero"
+    },
+    {
+      "code": 6016,
+      "name": "MathOverflow",
+      "msg": "arithmetic overflow"
+    },
+    {
+      "code": 6017,
+      "name": "InvalidMint",
+      "msg": "mint is not a valid classic-SPL Mint, or is not one of the vault's mints"
+    },
+    {
+      "code": 6018,
+      "name": "DuplicateMint",
+      "msg": "usdc_mint and usdt_mint must be two different mints"
+    },
+    {
+      "code": 6019,
+      "name": "InvalidDecimals",
+      "msg": "mint must have exactly 6 decimals"
+    },
+    {
+      "code": 6020,
+      "name": "WrongTokenProgram",
+      "msg": "account is not owned by the classic SPL Token program"
+    },
+    {
+      "code": 6021,
+      "name": "InvalidTokenAccount",
+      "msg": "token account has the wrong owner or mint for this payment"
+    },
+    {
+      "code": 6022,
+      "name": "TraderWalletMismatch",
+      "msg": "trader must be the same wallet as the trader_wallet argument"
+    },
+    {
+      "code": 6023,
+      "name": "InsufficientTokenBalance",
+      "msg": "trader's token account does not hold enough to pay this amount"
+    },
+    {
+      "code": 6024,
+      "name": "InvalidFeeSplit",
+      "msg": "the product's fee_split_bps is above 10_000"
+    },
+    {
+      "code": 6025,
+      "name": "CycleInProgress",
+      "msg": "a heartbeat cycle is already in progress"
+    },
+    {
+      "code": 6026,
+      "name": "NoCycleInProgress",
+      "msg": "no heartbeat cycle is in progress"
+    },
+    {
+      "code": 6027,
+      "name": "HeartbeatTooEarly",
+      "msg": "the minimum gap since the last heartbeat cycle started has not elapsed"
+    },
+    {
+      "code": 6028,
+      "name": "CycleIncomplete",
+      "msg": "not every eligible claim has been processed this cycle"
+    },
+    {
+      "code": 6029,
+      "name": "ClaimNotEligible",
+      "msg": "claim is not eligible for this cycle (created during it)"
+    },
+    {
+      "code": 6030,
+      "name": "ClaimAlreadySettled",
+      "msg": "claim was already processed this cycle"
+    },
+    {
+      "code": 6031,
+      "name": "InvalidClaim",
+      "msg": "not a valid payout claim: wrong owner, layout or address, or a malformed batch"
+    },
+    {
+      "code": 6032,
+      "name": "BatchTooLarge",
+      "msg": "too many claims in one settle_claims batch"
+    },
+    {
+      "code": 6033,
+      "name": "EmptyBatch",
+      "msg": "settle_claims needs at least one claim"
+    },
+    {
+      "code": 6034,
+      "name": "InvalidTally",
+      "msg": "the payout_tally account is not the product's canonical payout-tally address"
+    },
+    {
+      "code": 6035,
+      "name": "BondTermInvalid",
+      "msg": "not a valid bond term"
+    },
+    {
+      "code": 6036,
+      "name": "BondBelowMinimum",
+      "msg": "bond principal is below the minimum"
+    },
+    {
+      "code": 6037,
+      "name": "BondWalletCapExceeded",
+      "msg": "this deposit would take the wallet above its open-principal cap"
+    },
+    {
+      "code": 6038,
+      "name": "BondGlobalCapExceeded",
+      "msg": "this deposit would take the vault above its global open-principal cap"
+    },
+    {
+      "code": 6039,
+      "name": "BondLocked",
+      "msg": "the bond is still inside its hard lock period"
+    },
+    {
+      "code": 6040,
+      "name": "InvalidBondPosition",
+      "msg": "not a valid bond position for this depositor and index"
+    },
+    {
+      "code": 6041,
+      "name": "BondIndexMismatch",
+      "msg": "deposit_index does not match the wallet's next bond index"
+    },
+    {
+      "code": 6042,
+      "name": "WithdrawalExceedsReserve",
+      "msg": "withdrawal exceeds what the pool's 25% reserve leaves available"
+    },
+    {
+      "code": 6043,
+      "name": "ClaimsCeilingExceeded",
+      "msg": "this request would take the vault's open claims above the hard ceiling"
+    },
+    {
+      "code": 6044,
+      "name": "DuplicateChallengeSize",
+      "msg": "two challenge sizes in the list have the same size; each size may appear only once"
+    }
+  ],
+  "types": [
+    {
+      "name": "BondTerm",
+      "docs": [
+        "The two bond terms. Interest is not accrued over time: it is paid in full only",
+        "at maturity (see `utils::bond`)."
+      ],
+      "type": {
+        "kind": "enum",
+        "variants": [
+          {
+            "name": "SixMonths"
+          },
+          {
+            "name": "NineMonths"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ChallengeSize",
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "size",
+            "type": "u64"
+          },
+          {
+            "name": "cost",
+            "type": "u64"
+          }
+        ]
+      }
+    },
+    {
+      "name": "PoolSide",
+      "docs": [
+        "Which of the vault's two payout pools an instruction means. Pools are always",
+        "handled one at a time: USDC and USDT are never combined."
+      ],
+      "type": {
+        "kind": "enum",
+        "variants": [
+          {
+            "name": "Usdc"
+          },
+          {
+            "name": "Usdt"
+          }
+        ]
+      }
+    },
+    {
+      "name": "ProductRegistry",
+      "docs": [
+        "One per registered sector program (lev-trading, options, ...): its",
+        "configuration, its pause state and the request counters that",
+        "`reconcile_product` compares with the sector's payout tally."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "product_program_id",
+            "docs": [
+              "The sector program's own on-chain program ID. This is what",
+              "`derive_sector_authority` is checked against on every CPI-auth-context",
+              "instruction — see `utils::assert_sector_authority`."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "challenge_sizes",
+            "docs": [
+              "Challenge size/cost tiers this product offers. Bounded to",
+              "`MAX_CHALLENGE_SIZES` entries by the account's fixed on-chain space."
+            ],
+            "type": {
+              "vec": {
+                "defined": {
+                  "name": "ChallengeSize"
+                }
+              }
+            }
+          },
+          {
+            "name": "fee_split_bps",
+            "docs": [
+              "Basis points of every fee / reset payment that goes into the payout",
+              "pool (e.g. 6500 for 65%); the remainder goes to the SL8 wallet."
+            ],
+            "type": "u16"
+          },
+          {
+            "name": "max_payout_count",
+            "docs": [
+              "Cap on outstanding payouts the vault will allow for this product."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "active",
+            "type": "bool"
+          },
+          {
+            "name": "total_requests_emitted",
+            "docs": [
+              "Number of `request_payout` calls accepted and queued for this product",
+              "(the stale/Abandoned path does not count). Reconciled against the sector's",
+              "payout tally by `reconcile_product`."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "reset_price_bps",
+            "docs": [
+              "Phase-reset prices in basis points of the TIER PRICE (the `cost` of the",
+              "`challenge_sizes` entry whose `size` equals the failed record's account",
+              "size), `10_000` = 100%, rounded up, indexed by the 0-based phase a trader",
+              "failed in. Values above 10_000 are allowed (e.g. lev-trading",
+              "`[10000, 11500, 12000, 12750, 13000]`). Empty = no phase resets offered."
+            ],
+            "type": {
+              "vec": "u16"
+            }
+          },
+          {
+            "name": "pause_reason",
+            "docs": [
+              "Why the product is paused (`PAUSE_*`), `PAUSE_NONE` when active."
+            ],
+            "type": "u8"
+          },
+          {
+            "name": "paused_since",
+            "docs": [
+              "Unix time the current pause began; 0 when not paused."
+            ],
+            "type": "i64"
+          },
+          {
+            "name": "total_paused_secs",
+            "docs": [
+              "Total seconds spent paused in completed pauses. Together with",
+              "`paused_since` this lets the inactivity clock freeze during pauses."
+            ],
+            "type": "i64"
+          },
+          {
+            "name": "total_requested_amount",
+            "docs": [
+              "Sum of the `amount` of every accepted `request_payout`, bumped at the same",
+              "moment as `total_requests_emitted` (6-decimal dollar units). Only ever",
+              "grows. Reconciled against the sector's payout tally."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "docs": [
+              "Canonical PDA bump for `[PRODUCT_REGISTRY_SEED,",
+              "product_program_id.as_ref()]`, stored so later instructions can pass",
+              "`bump = product_registry.bump` instead of re-deriving."
+            ],
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TraderState",
+      "docs": [
+        "One per wallet + product + challenge. A new purchase always creates a",
+        "fresh record; an existing record is never reused or reopened."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "trader_wallet",
+            "type": "pubkey"
+          },
+          {
+            "name": "product_program_id",
+            "type": "pubkey"
+          },
+          {
+            "name": "challenge_id",
+            "type": "u64"
+          },
+          {
+            "name": "account_size",
+            "docs": [
+              "Tier size this challenge was bought at; used to price phase resets."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "payout_count",
+            "docs": [
+              "Payouts made so far. The vault, not the sector program, owns this."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "status",
+            "type": {
+              "defined": {
+                "name": "TraderStatus"
+              }
+            }
+          },
+          {
+            "name": "last_activity_timestamp",
+            "type": "i64"
+          },
+          {
+            "name": "paused_secs_snapshot",
+            "docs": [
+              "`ProductRegistry::paused_secs_at(now)` at the last activity, so time",
+              "the product spent paused since then is not counted as idle."
+            ],
+            "type": "i64"
+          },
+          {
+            "name": "reset_used",
+            "docs": [
+              "Set once a `Failed` record has been used as the base for a reset."
+            ],
+            "type": "bool"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    },
+    {
+      "name": "TraderStatus",
+      "type": {
+        "kind": "enum",
+        "variants": [
+          {
+            "name": "Active"
+          },
+          {
+            "name": "Graduated"
+          },
+          {
+            "name": "Failed"
+          },
+          {
+            "name": "Abandoned"
+          }
+        ]
+      }
+    },
+    {
+      "name": "VaultState",
+      "docs": [
+        "Singleton vault configuration: which two stablecoins the vault accepts",
+        "and where their payout pools live. One per deployment, created once by",
+        "`init_vault`."
+      ],
+      "type": {
+        "kind": "struct",
+        "fields": [
+          {
+            "name": "usdc_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "usdt_mint",
+            "type": "pubkey"
+          },
+          {
+            "name": "usdc_pool",
+            "docs": [
+              "Payout-pool token accounts (PDAs, token authority = this account)."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "usdt_pool",
+            "type": "pubkey"
+          },
+          {
+            "name": "sl8_wallet",
+            "docs": [
+              "Owner of the SL8-side destination token accounts (`SL8_ADMIN_PUBKEY`)."
+            ],
+            "type": "pubkey"
+          },
+          {
+            "name": "usdc_floor",
+            "docs": [
+              "Pool floors; written when a heartbeat cycle finalizes. Zero until then."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "usdt_floor",
+            "type": "u64"
+          },
+          {
+            "name": "floor_updated_at",
+            "docs": [
+              "Time of the last `finalize_heartbeat`. Informational: never read on-chain."
+            ],
+            "type": "i64"
+          },
+          {
+            "name": "open_claims_count",
+            "docs": [
+              "Number of open `PayoutClaim` accounts."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "open_claims_total",
+            "docs": [
+              "Sum of `owed` over all open claims (6-decimal dollar units)."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "marketing_withdrawn_usdc",
+            "docs": [
+              "Cumulative USDC taken by `admin_withdraw_marketing_funds`."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "marketing_withdrawn_usdt",
+            "docs": [
+              "Cumulative USDT taken by `admin_withdraw_marketing_funds`."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "bond_principal_open_total",
+            "docs": [
+              "Principal across ALL open bond positions (the global cap counter)."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "bond_withdrawal_fees_retained",
+            "docs": [
+              "Cumulative bond withdrawal fees kept in the pools (informational): no tokens",
+              "move when a withdrawal is requested, so the fee is simply not owed."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "cycle_id",
+            "docs": [
+              "Id of the most recently BEGUN cycle; 0 = none yet."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "cycle_started_at",
+            "docs": [
+              "Start time of that cycle; 0 = never started. The minimum gap between",
+              "cycles is measured from here."
+            ],
+            "type": "i64"
+          },
+          {
+            "name": "cycle_active",
+            "type": "bool"
+          },
+          {
+            "name": "cycle_owed_snapshot",
+            "docs": [
+              "`open_claims_total` when the cycle began."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "cycle_available_snapshot",
+            "docs": [
+              "USDC pool + USDT pool balance when the cycle began."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "cycle_eligible_count",
+            "docs": [
+              "`open_claims_count` when the cycle began: how many claims must be",
+              "processed before the cycle may finalize."
+            ],
+            "type": "u64"
+          },
+          {
+            "name": "cycle_processed_count",
+            "type": "u64"
+          },
+          {
+            "name": "bump",
+            "type": "u8"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "P30 one-account settlement history transport v1",
+  "description": "Admitted receipt mapping. All integer fields use decimal strings. Finality, raw receipt authentication and durable evidence associations are consumer responsibilities.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["profileId","account","trader","claim","requestId","cycleId","owedBefore","owedAfter","paidUsdc","paidUsdt","outcome","signature","slot","blockTime","rawTransactionSha256","outerIndex"],
+  "properties": {
+    "profileId": {"type":"string","const":"p30-devnet-actions-2026-11-02-v1"},
+    "account": {"type":"string","pattern":"^[1-9A-HJ-NP-Za-km-z]{32,44}$"},
+    "trader": {"type":"string","pattern":"^[1-9A-HJ-NP-Za-km-z]{32,44}$"},
+    "claim": {"type":"string","pattern":"^[1-9A-HJ-NP-Za-km-z]{32,44}$"},
+    "requestId": {"type":"string","pattern":"^[1-9][0-9]*$"},
+    "cycleId": {"type":["string","null"],"pattern":"^[1-9][0-9]*$"},
+    "owedBefore": {"type":"string","pattern":"^[1-9][0-9]*$"},
+    "owedAfter": {"type":"string","pattern":"^(0|[1-9][0-9]*)$"},
+    "paidUsdc": {"type":"string","pattern":"^(0|[1-9][0-9]*)$"},
+    "paidUsdt": {"type":"string","pattern":"^(0|[1-9][0-9]*)$"},
+    "outcome": {"type":"string","enum":["ClosedPaid","Partial","ProcessedUnpaid"]},
+    "signature": {"type":"string","pattern":"^[0-9a-f]{128}$"},
+    "slot": {"type":"string","pattern":"^[1-9][0-9]*$"},
+    "blockTime": {"type":"string","pattern":"^(0|[1-9][0-9]*)$"},
+    "rawTransactionSha256": {"type":"string","pattern":"^[0-9a-f]{64}$"},
+    "outerIndex": {"type":"string","pattern":"^(0|[1-9][0-9]*)$"}
+  }
+}

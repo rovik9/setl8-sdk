@@ -1,0 +1,2 @@
+import assert from 'node:assert/strict';import{readFileSync}from'node:fs';import{spawnSync}from'node:child_process';
+const r=spawnSync(process.execPath,['tools/p30-actions-public.mjs'],{encoding:'utf8',maxBuffer:1024*1024});assert.equal(r.status,0,r.stderr);assert.deepEqual(JSON.parse(r.stdout),JSON.parse(readFileSync('fixtures/p30-day2/normalized.json')));console.log('Archived P30 history PASS: 2 operators, 5 matching signed finalized receipts each, actual direct 200000000 micro-USDC transfer and token delta. No network.');
